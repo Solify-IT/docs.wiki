@@ -43,5 +43,4 @@ Al ser este un nuevo modo de trabajo y siendo conscientes de que la
 situación de cada uno de nosotros es diferente, tenemos el
 compromiso de escuchar, ser pacientes y ponernos en el lugar de la
 persona.
-## Objetivos
 
