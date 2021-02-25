@@ -3,7 +3,7 @@
 * [Home](https://github.com/Solify-IT/docs/wiki)
 ## Políticas
 
-* [Políticas](https://github.com/Solify-IT/docs/wiki/P00---Plantilla-para-procesos)
+* [Políticas](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
 
 ## Procesos
 
