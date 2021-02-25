@@ -42,8 +42,12 @@
       <td>Encargado 3</td>
     </tr>
     <tr>
-      <td></td>
-      <td></td>
+      <td rowspan=2>Etapa 2</td>
+      <td>Actividad 2.1 con buena descripción</td>
+    </tr>
+    <tr>
+      <td>Actividad 2.2 con buena descripción</td>
+      <td>Encargado 3</td>
     </tr>
   </tbody>
 </table>
