@@ -20,6 +20,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
+      <th>Área CMMI</th> 
     </tr>
   </thead>
   <tbody>
@@ -39,6 +40,10 @@
     <tr>
       <td>Actividad 2.2 con buena descripción</td>
       <td>Encargado 3</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
     </tr>
   </tbody>
 </table>
