@@ -8,7 +8,7 @@
 
 ## Recursos generales
 
-* [RE00 Recursos educativos](https://github.com/Solify-IT/docs/wiki/Recursos-educativos) 
+* [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
 
 ## Plantillas
 
