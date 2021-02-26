@@ -1,6 +1,9 @@
 # \<ID del proceso\> : \<Nombre del proceso\>
 
 ## Involucrados
+  1. \<Persona1\>
+  2. \<Persona2\>
+  ...
 
 ## Objetivos
 
