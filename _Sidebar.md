@@ -10,7 +10,7 @@
 * [P01 Crear procesos](https://github.com/Solify-IT/docs/wiki/P01---Crear-procesos)
 * [P02 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P02---Realizar-juntas-con-socios-formadores)
 * [P04 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P04---Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
-
+* [P05 Crear presentacion para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentacion-para-stakeholders)
 ## Recursos generales
 
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
