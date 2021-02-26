@@ -20,6 +20,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
+      <th>Área del CMMI</th>
     </tr>
   </thead>
   <tbody>
@@ -27,19 +28,24 @@
       <td rowspan=2>Etapa 1</td>
       <td>Actividad 1.1 con buena descripción</td>
       <td>Encargado 1</td>
+      <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
       <td>Actividad 1.2 con buena descripción</td>
       <td rowspan=2>Encargado 2</td>
+      <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
       <td rowspan=2>Etapa 2</td>
       <td>Actividad 2.1 con buena descripción</td>
+      <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
       <td>Actividad 2.2 con buena descripción</td>
       <td>Encargado 3</td>
+      <td>Siglas del Area de CMMI</td>
     </tr>
+
   </tbody>
 </table>
 
