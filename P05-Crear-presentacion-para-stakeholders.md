@@ -1,4 +1,4 @@
-# P05 : Crear presentacion para stakeholders
+# P05 : Crear presentación para stakeholders
 
 ## Objetivos
 
@@ -9,7 +9,7 @@
 ## Entradas
 
   1. Estado actual del proyecto a presentar
-  2. Encargados de la presentacion
+  2. Encargados de la presentación 
   4. Cita agendada con los stakeholders
   5. Plantilla de presentaciones de Solify
   
@@ -33,18 +33,18 @@
       <td></td>
     </tr>
        <tr>
-      <td>Definir el lenguaje y tono de la presentación considerando a la audiencia que se tendra.</td>
+      <td>Definir el lenguaje y tono de la presentación considerando a la audiencia que se tendrá.</td>
       <td>Miembros</td>
       <td></td>
     </tr>
     <tr>
-      <td rowspan=5>Desarollo</td>
+      <td rowspan=5>Desarrollo</td>
       <td>Crear el bosquejo de la presentación utilizando la plantilla del departamento</td>
       <td>Miembros</td>
       <td></td>
     </tr>
     <tr>
-      <td>Compilar la información</td>
+      <td>Recopilar la información</td>
       <td>Miembros</td>
       <td></td>
     </tr>
@@ -64,7 +64,7 @@
       <td></td>
     </tr>
     <tr>
-      <td rowspan=2>Preparacion</td>
+      <td rowspan=2>Preparación</td>
       <td>Asignar los roles de los presentadores </td>
       <td>Miembros</td>
       <td></td>
@@ -79,7 +79,7 @@
 
 ## Salidas
 
-  1. Presentacion completa y practicada
+  1. Presentación completa y practicada
   
 
 ## Referencias
