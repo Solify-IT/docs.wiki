@@ -1,5 +1,7 @@
 # \<ID del proceso\> : \<Nombre del proceso\>
 
+## Involucrados
+
 ## Objetivos
 
   1. \<Objetivo 1 del proceso\>
