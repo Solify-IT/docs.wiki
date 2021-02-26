@@ -8,6 +8,7 @@
 ## Procesos
 
 * [P01 Crear procesos](https://github.com/Solify-IT/docs/wiki/P01---Crear-procesos)
+* [P02 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P02---Realizar-juntas-con-socios-formadores)
 
 ## Recursos generales
 
