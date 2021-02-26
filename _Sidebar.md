@@ -7,7 +7,7 @@
 
 ## Procesos
 
-* [P00 Plantilla para procesos](https://github.com/Solify-IT/docs/wiki/P00---Plantilla-para-procesos)
+* [P01 Crear procesos](https://github.com/Solify-IT/docs/wiki/P01---Crear-procesos)
 
 ## Recursos generales
 
