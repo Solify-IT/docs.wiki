@@ -1,5 +1,9 @@
 # P05 : Crear presentación para stakeholders
 
+## Involucrados
+  1. Presentadores
+  2. Stakeholders
+
 ## Objetivos
 
   1. Preparar material para mostrar el estado actual de un proyecto.
@@ -29,49 +33,49 @@
     <tr>
       <td rowspan=2>Análisis</td>
       <td>Delimitar lo que se va a presentar </td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
        <tr>
       <td>Definir el lenguaje y tono de la presentación considerando a la audiencia que se tendrá.</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
     <tr>
       <td rowspan=5>Desarrollo</td>
       <td>Crear el bosquejo de la presentación utilizando la plantilla del departamento</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
     <tr>
       <td>Recopilar la información</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
        <tr>
       <td>Asegurar que todos los puntos sean tocados</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
        <tr>
       <td>Tomar el tiempo de duración de la presentación. Si excede el tiempo limite eliminar elementos de la presentación</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
        <tr>
       <td>Hacer ajustes y mejorar el diseño de la presentación</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
     <tr>
       <td rowspan=2>Preparación</td>
       <td>Asignar los roles de los presentadores </td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
        <tr>
       <td>Ensayar la presentación mínimo una vez</td>
-      <td>Miembros</td>
+      <td>Presentadores</td>
       <td></td>
     </tr>
   </tbody>
