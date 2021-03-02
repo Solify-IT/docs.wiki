@@ -20,9 +20,12 @@
 ### 2. (Opcional) Agregar tiempos fuera de oficina
 #### 2.1 Seleccionar 'Create' en Google Calendar
 ![](https://i.imgur.com/6uMeHjz.png)
-#### 2.2 Seleccionar pestaña 'Out of office'
-![](https://i.imgur.com/zgUAbg5.png)
-#### 2.3 Llenar tiempos en los que no se encuentra disponible. Los tiempos se podrán ver en el calendario del departamento y seran considerados al momento de agendar juntas.
+#### 2.2 Seleccionar pestaña 'Event'
+![](https://i.imgur.com/6UdOCHE.png)
+#### 2.3 Llenar tiempos en los que no se encuentra disponible. Estos puede configurarse para que se repitan a su gusto. 
+![](https://i.imgur.com/70qvtXa.png)
+
+* Nota: También se puede utilizar la pestaña 'Out of office', pero esta no permite que se repita el evento en días hábiles automáticamente.
 
 ## Crear evento de junta
 
