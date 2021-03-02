@@ -11,7 +11,11 @@
 * [P02 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P02---Realizar-juntas-con-socios-formadores)
 * [P03 Junta Interna](https://github.com/Solify-IT/docs/wiki/P03---Junta-Interna)
 * [P04 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P04---Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
-* [P05 Crear presentacion para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentacion-para-stakeholders)
+* [P05 Crear presentacion para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentacion-para-stakeholders)'
+
+## Guias
+* [G1 Uso de Google Calendar de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Google-Calendar-de-Solify)
+
 ## Recursos generales
 
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
