@@ -4,6 +4,8 @@ En este sitio podrás encontrar documentación importante acerca de nuestras pol
 
 Para poder navegar rápidamente, al lado derecho encontrarás nuestro menú con todos los enlaces a las páginas importantes.
 
+[Wiki de Equipo Patronato](https://github.com/Solify-IT/psyche/wiki)
+
 
 ## Misión
 Solucionar problemas y facilitar la vida de nuestros clientes.
