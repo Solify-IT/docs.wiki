@@ -1,10 +1,5 @@
 # \<ID del proceso\> : \<Nombre del proceso\>
 
-## Involucrados
-  1. \<Persona1\>
-  2. \<Persona2\>
-  ...
-
 ## Objetivos
 
   1. \<Objetivo 1 del proceso\>
@@ -15,6 +10,11 @@
 
   1. <Entrada 1>
   2. <Entrada 2>
+  ...
+
+## Involucrados
+  1. \<Persona1\>
+  2. \<Persona2\>
   ...
 
 ## Etapas y descripciones
