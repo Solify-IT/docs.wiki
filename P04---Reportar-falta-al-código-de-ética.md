@@ -20,7 +20,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Área del CMMI</th>
+      <th>Practica del CMMI</th>
     </tr>
   </thead>
   <tbody>
