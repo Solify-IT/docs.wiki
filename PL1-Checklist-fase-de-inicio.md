@@ -1,0 +1,11 @@
+# Fase de inicio
+- [x] Formar el equipo inicial
+- [x] Desarrollar una visión común
+- [x] Alinear el proyecto con la dirección de la empresa
+- [x] Explorar el alcance inicial
+- [x] Identificar la estrategia técnica inicial
+- [x] Desarrollar el plan inicial de liberaciones
+- [x] Asegurar el financiamiento
+- [x] Formar el ambiente de trabajo
+- [x] Identificar riesgos
+- [x] Desarrollar la estrategia inicial
