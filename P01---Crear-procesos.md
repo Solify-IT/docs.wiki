@@ -61,7 +61,7 @@
       <td>OPD</td>
     </tr>
            <tr>
-      <td>Notificar al departamento vía Slack </td>
+      <td>Notificar al departamento vía el canal de Slack #﻿solify-centro-de-notificaciones</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
