@@ -9,7 +9,7 @@
 
 ## Entradas
 
-  1. Actividad/necesidad que se debe estandarizar
+  1. Actividad/necesidad 
   2. 
 ## Etapas y descripciones
 
@@ -71,8 +71,8 @@
       <td>OPD</td>
     </tr>
 <tr>
-<td rowspan=1>Exploracion</td>
-      <td>Medicion de proceso</td>
+<td rowspan=1>Exploración</td>
+      <td>Medición de proceso</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
