@@ -30,7 +30,6 @@
       <td>OPD</td>
     </tr>
 <tr>
-
       <td>Definir los objetivos</td>
       <td>Miembro</td>
       <td>OPD</td>
