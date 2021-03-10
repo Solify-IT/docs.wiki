@@ -8,12 +8,13 @@ Para poder navegar rápidamente, al lado derecho encontrarás nuestro menú con 
 
 
 ## Misión
-Solucionar problemas y facilitar la vida de nuestros clientes.
+Facilitar e impulsar el desarrollo de organizaciones que impactan
+positivamente en la sociedad.
 
 ## Visión
-Mejorar la industria del desarrollo de software a través de procesos y
-productos con altos estándares de calidad y competitivos a nivel
-internacional.
+Mejorar la industrial del desarrollo de software, forjando ingenieros
+felices, generando procesos y productos con altos estándares de 
+calidad y competitivos a nivel internacional.
 
 ## Valores
 
