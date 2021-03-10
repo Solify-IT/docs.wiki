@@ -10,7 +10,7 @@
 ## Entradas
 
   1. Actividad/necesidad que se debe estandarizar
-
+  2. 
 ## Etapas y descripciones
 
 <table>
@@ -23,14 +23,20 @@
     </tr>
   </thead>
   <tbody>
+  <tr>
+<td rowspan=3>Análisis</td>
+      <td>Auditar los pasos </td>
+      <td>Miembro</td>
+      <td>OPD</td>
+    </tr>
 <tr>
-<td rowspan=2>Análisis</td>
+
       <td>Definir los objetivos</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
     <tr>
-      <td>Análisis de actividad a estandarizar y documentar. </td>
+      <td>Análisis de actividad </td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
@@ -46,7 +52,7 @@
       <td>OPD</td>
     </tr>
        <tr>
-      <td>Definir etapas y describirlas. Identificar área/áreas del CMMI.</td>
+      <td>Definir etapas y describirlas. Identificar practicas del CMMI.</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
