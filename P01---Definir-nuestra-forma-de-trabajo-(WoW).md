@@ -3,14 +3,13 @@
 
 ## Objetivos
 
-  1. Estandarizar la creación de procesos para que cualquier miembro tenga la capacidad de documentar.
-  2. Comunicar la creación de nuevos procesos.
+  1. Adoptar prácticas que permitan lograr nuestros objetivos
+  2. Mejorar la forma de trabajo
  
-
 ## Entradas
 
   1. Actividad/necesidad 
-  2. 
+  2. Propuesta de forma de trabajo
 ## Etapas y descripciones
 
 <table>
