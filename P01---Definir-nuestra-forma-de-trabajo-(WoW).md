@@ -5,11 +5,15 @@
 
   1. Adoptar prácticas que permitan lograr nuestros objetivos
   2. Mejorar la forma de trabajo
+
+## Involucrados
+  1. Miembros del equipo
  
 ## Entradas
 
   1. Actividad/necesidad 
-  2. Propuesta de forma de trabajo
+  2. Área de oportunidad 
+
 ## Etapas y descripciones
 
 <table>
@@ -18,23 +22,23 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Practica del CMMI</th>
+      <th>Práctica del CMMI</th>
     </tr>
   </thead>
   <tbody>
   <tr>
 <td rowspan=3>Análisis</td>
-      <td>Auditar los pasos </td>
+      <td>Desglose de los pasos </td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
 <tr>
-      <td>Definir los objetivos</td>
+      <td>Discutir viabilidad </td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
     <tr>
-      <td>Análisis de actividad </td>
+      <td>Definir los objetivos </td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
@@ -45,12 +49,12 @@
       <td>OPD</td>
     </tr>
        <tr>
-      <td>Definir las entradas</td>
+      <td>Definir las entradas e involucrados </td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
        <tr>
-      <td>Definir etapas y describirlas. Identificar practicas del CMMI.</td>
+      <td>Definir etapas y describirlas. Identificar prácticas del CMMI.</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
@@ -71,7 +75,7 @@
     </tr>
 <tr>
 <td rowspan=1>Exploración</td>
-      <td>Medición de proceso</td>
+      <td>Medir el impacto y valor que genera</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
@@ -80,7 +84,7 @@
 
 ## Salidas
 
-  1. Un proceso estandarizado y documentado.
+  1. Una nueva propuesta de forma de trabajo.
 
 ## Referencias
 
