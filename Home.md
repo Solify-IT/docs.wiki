@@ -6,7 +6,7 @@ Para poder navegar rápidamente, al lado derecho encontrarás nuestro menú con 
 
 [Wiki de Equipo Patronato](https://github.com/Solify-IT/psyche/wiki)
 
-
+[Wiki de Equipo Reli](https://github.com/Solify-IT/snorlax/wiki)
 ## Misión
 Implementar soluciones informáticas que faciliten e impulsen el desarrollo de organizaciones que impactan positivamente en la sociedad.
 
