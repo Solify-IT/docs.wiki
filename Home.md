@@ -8,8 +8,7 @@ Para poder navegar rápidamente, al lado derecho encontrarás nuestro menú con 
 
 
 ## Misión
-Facilitar e impulsar el desarrollo de organizaciones que impactan
-positivamente en la sociedad.
+Implementar soluciones informáticas que faciliten e impulsen el desarrollo de organizaciones que impactan positivamente en la sociedad.
 
 ## Visión
 Formar una comunidad de ingenieros felices 
