@@ -16,6 +16,8 @@ que sea un ejemplo para la industria del software,
 desarrollando productos a través de procesos 
 y estándares de calidad competitivos a nivel internacional.
 
+
+## Objetivos
 ## Valores
 
 #### Sociabilidad
