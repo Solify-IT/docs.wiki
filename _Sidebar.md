@@ -5,9 +5,6 @@
 
 * [Políticas](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
 
-# Roles
-* [Architecture Owner](https://github.com/Solify-IT/docs/wiki/Architecture-Owner)
-
 ## Procesos
 
 * [P01 Definir nuestra forma de trabajo (WoW)](https://github.com/Solify-IT/docs/wiki/P01---Definir-nuestra-forma-de-trabajo-(WoW))
