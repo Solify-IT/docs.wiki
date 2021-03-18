@@ -5,6 +5,9 @@
 
 * [Políticas](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
 
+## Ética
+* [Código de Ética](https://drive.google.com/file/d/1c7z5rHN5rwLAT8tL74jsHMQQBJlrXi3e/view?usp=sharing)
+
 ## Procesos
 
 * [P01 Definir nuestra forma de trabajo (WoW)](https://github.com/Solify-IT/docs/wiki/P01---Definir-nuestra-forma-de-trabajo-(WoW))
@@ -18,9 +21,7 @@
 * [G1 Uso de Google Calendar de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Google-Calendar-de-Solify)
 * [G2 Guía para ser PM](https://github.com/Solify-IT/docs/wiki/G2-Gu%C3%ADa-para-ser-PM)
 ## Recursos generales
-
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
-* [RE02 Código de Ética](https://drive.google.com/file/d/1c7z5rHN5rwLAT8tL74jsHMQQBJlrXi3e/view?usp=sharing)
 
 ## Plantillas
 
