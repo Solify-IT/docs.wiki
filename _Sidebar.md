@@ -20,7 +20,8 @@
 ## Guías
 * [G1 Uso de Google Calendar de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Google-Calendar-de-Solify)
 * [G2 Guía para ser PM](https://github.com/Solify-IT/docs/wiki/G2-Gu%C3%ADa-para-ser-PM)
-* [G3 Guía para ser Planning Owner](https://github.com/Solify-IT/docs/wiki/G2-Gu%C3%ADa-para-ser-PM)
+* [G3 Guía para ser Planning Owner](https://github.com/Solify-IT/docs/wiki/G3-Gu%C3%ADa-para-ser-Planning-owner)
+
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
