@@ -25,6 +25,7 @@
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
+* [RE02 Reportes de control de tiempo](https://drive.google.com/drive/u/0/folders/13mFtArgzKB4AsKdUU8UagVPfflGuJdoZ) 
 
 ## Plantillas
 
