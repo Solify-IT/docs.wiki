@@ -1,4 +1,3 @@
-
 # P01 : Definir nuestra forma de trabajo (WoW)
 
 ## Objetivos
@@ -43,7 +42,7 @@
       <td>OPD</td>
     </tr>
     <tr>
-      <td rowspan=6>Definición</td>
+      <td rowspan=7>Definición</td>
       <td>Nombrar proceso</td>
       <td>Miembro</td>
       <td>OPD</td>
@@ -55,11 +54,6 @@
     </tr>
        <tr>
       <td>Definir etapas y describirlas. Identificar prácticas del CMMI.</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-    <tr>
-      <td>Identificar áreas del CMMI.</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
