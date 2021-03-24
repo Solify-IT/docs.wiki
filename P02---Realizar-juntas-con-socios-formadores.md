@@ -30,43 +30,36 @@
       <td rowspan=3>Planeación</td>
       <td>Discutir o acordar la necesidad de reunión.</td>
       <td rowspan=2>PO</td>
-      <td></td>
+      <td rowspan=8>PP, PMC</td>
     </tr>
     <tr>
       <td>Decidir fecha y hora de la reunión.</td>
-      <td></td>
     </tr>
     <tr>
       <td>Preparar Minuta y agenda de reunión.</td>
       <td>TL</td>
-      <td></td>
     </tr>
     <tr>
       <td rowspan=3>Desarrollo</td>
       <td>Entrar puntualmente a la reunión con 5 minutos de tolerancia para iniciar la reunión.</td>
       <td>Todos los participantes</td>
-      <td></td>
     </tr>
     <tr>
       <td>Llevar a cabo la agenda previamente establecida.</td>
       <td>TL</td>
-      <td></td>
     </tr>
     <tr>
       <td>Llevar registro de la reunión en la minuta previamente establecida.</td>
       <td>Miembros</td>
-      <td></td>
     </tr>
     <tr>
       <td rowspan=2>Conclusión</td>
       <td>Resolver posibles dudas que hayan surgido durante el desarrollo de la reunión.</td>
       <td>Miembros</td>
-      <td></td>
     </tr>
     <tr>
       <td>Establecer fecha y hora de la próxima reunión.</td>
       <td>PO</td>
-      <td></td>
     </tr>
   </tbody>
 </table>
