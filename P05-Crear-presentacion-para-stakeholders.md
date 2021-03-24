@@ -7,13 +7,14 @@
 ## Objetivos
 
   1. Preparar material para mostrar el estado actual de un proyecto.
-  2. Estandarizar el formato de las presentaciones del departamento.
+  2. Establecer el formato de las presentaciones del departamento.
   
 
 ## Entradas
 
   1. Estado actual del proyecto a presentar
-  2. Encargados de la presentación 
+  2. Presentadores
+  3. Encargados de diseño
   4. Cita agendada con los stakeholders
   5. Plantilla de presentaciones de Solify
   
@@ -26,57 +27,54 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Practica del CMMI</th>
+      <th>Práctica del CMMI</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td rowspan=2>Análisis</td>
-      <td>Delimitar lo que se va a presentar </td>
-      <td>Presentadores</td>
-      <td></td>
-    </tr>
-       <tr>
-      <td>Definir el lenguaje y tono de la presentación considerando a la audiencia que se tendrá.</td>
-      <td>Presentadores</td>
-      <td></td>
+      <td rowspan=6>Planificación</td>
+      <td>Definir cómo vamos a presentar el material </td>
+      <td rowspan=6>Presentadores</td>
+      <td rowspan=6> PP, PMC</td>
     </tr>
     <tr>
-      <td rowspan=5>Desarrollo</td>
-      <td>Crear el bosquejo de la presentación utilizando la plantilla del departamento</td>
-      <td>Presentadores</td>
-      <td></td>
+    <td> Establecer el propósito de la presentación </td>
     </tr>
     <tr>
-      <td>Recopilar la información</td>
-      <td>Presentadores</td>
-      <td></td>
-    </tr>
-       <tr>
-      <td>Asegurar que todos los puntos sean tocados</td>
-      <td>Presentadores</td>
-      <td></td>
-    </tr>
-       <tr>
-      <td>Tomar el tiempo de duración de la presentación. Si excede el tiempo limite eliminar elementos de la presentación</td>
-      <td>Presentadores</td>
-      <td></td>
-    </tr>
-       <tr>
-      <td>Hacer ajustes y mejorar el diseño de la presentación</td>
-      <td>Presentadores</td>
-      <td></td>
+    <td> Identificar al público </td>
     </tr>
     <tr>
-      <td rowspan=2>Preparación</td>
-      <td>Asignar los roles de los presentadores </td>
-      <td>Presentadores</td>
-      <td></td>
+    <td> Definir el tiempo disponible para la presentación </td>
     </tr>
-       <tr>
-      <td>Ensayar la presentación mínimo una vez</td>
-      <td>Presentadores</td>
-      <td></td>
+    <tr>
+    <td> Establecer qué se va a presentar </td>
+    </tr>
+    <tr>
+    <td> Definir el espacio en donde se llevará a cabo la presentación</td>
+    </tr>
+    <tr>
+      <td rowspan=7>Preparación</td>
+      <td> Concentrar los datos de planificación en el diseño Canvan establecido </td>
+      <td>Encargados de Diseño</td>
+      <td rowspan=6> PP, PMC</td>
+    </tr>
+    <tr>
+    <td> Verificar y compartir el progreso por diapositiva con el resto</td>
+    </tr>
+    <tr>
+    <td> Escribir el diálogo por diapositiva</td>
+    </tr>
+    <tr>
+    <td> Hacer una revisión general del material</td>
+    </tr>
+    <tr>
+    <td> Asignar a los presentadores la sección correspondiente</td>
+    </tr>
+    <tr>
+    <td> Practicar con los compañeros</td>
+    </tr>
+    <tr>
+    <td> Obtener retroalimentación y hacer correcciones </td>
     </tr>
   </tbody>
 </table>
