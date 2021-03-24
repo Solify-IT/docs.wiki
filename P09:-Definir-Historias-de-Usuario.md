@@ -33,27 +33,29 @@
       <td rowspan=4>Análisis</td>
       <td>Definir requerimiento a analizar</td>
       <td rowspan=4>Product Owner</td>
-      <td>-</td>
+      <td rowspan=6>REQM, PP</td>
     </tr>
     <tr>
       <td>Identificar actores que realizarán dicho requerimiento</td>
-      <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
       <td>Identificar acción que el actor o actores realizarán</td>
-      <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
       <td>Identificar finalidad con la que el actor o actores realizarán dicha acción</td>
-      <td>Siglas del Area de CMMI</td>
+    </tr>
+    <tr>
+      <td>Definición</td>
+      <td>Redactar declaración con actores, acción y finalidad de la historia de usuario.</td>
+      <td>Team member</td>
+    </tr>
+    <tr>
+      <td>Repetición</td>
+      <td>Repetir proceso con cada requerimiento establecido del proyecto</td>
+      <td>Equipo</td>
     </tr>
 
-<tr>
-<td>Redacción</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
+
     
 
   </tbody>
@@ -61,8 +63,7 @@
 
 ## Salidas
 
-  1. \<Salida 1\>
-  2. \<Salida 2\>
-  ...
+  1. Declaraciones de requerimientos del proyecto con actores, acción y finalidad.
 
 ## Referencias
+
