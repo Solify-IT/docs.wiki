@@ -16,6 +16,9 @@
 * [P04 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P04---Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
 * [P05 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentacion-para-stakeholders)
 * [P06 Resolución de conflictos](https://github.com/Solify-IT/docs/wiki/P06-Resoluci%C3%B3n-de-conflictos)
+* [P07 Planificación de la Iteración](https://github.com/Solify-IT/docs/wiki/P07-Planificación-de-la-Iteración)
+* [P08 Juntas de Coordinación](https://github.com/Solify-IT/docs/wiki/P06-Resoluci%C3%B3n-de-conflictos)
+
 
 ## Guías
 * [G1 Uso de Google Calendar de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Google-Calendar-de-Solify)
