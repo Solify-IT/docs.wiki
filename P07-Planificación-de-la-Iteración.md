@@ -1,5 +1,4 @@
 
-
 # P07 : Planificación de la Iteración
 
 ## Involucrados
@@ -38,49 +37,40 @@
       <td rowspan=6>Definición de Ítem de Trabajo</td>
       <td>Seleccionar un ítem de trabajo.</td>
       <td>Product Owner</td>
-      <td></td>
+   </tr>
       <tr>
-      <td>Obtener los detalles del ítem de trabajo.</td>
-      <td>Product Owner</td>
-      <td></td>
-    </tr>
+	      <td>Obtener los detalles del ítem de trabajo.</td>
+	      <td>Product Owner</td>
+	   </tr>
     <tr>
       <td>Modelar una solución potencial.</td>
       <td>Miembros del equipo</td>
-      <td></td>
-    </tr>
+   </tr>
     <tr>
       <td>Descomponer el ítem de trabajo en tareas.</td>
       <td>Miembros del equipo</td>
-      <td></td>
-    </tr>
+   </tr>
     <tr>
       <td>Enrolarse en las tareas.</td>
       <td>Miembros del equipo</td>
-      <td></td>
-    </tr>
+   </tr>
     <tr>
       <td>Actualización de la estimación.</td>
       <td>Miembro del departamento involucrado</td>
-      <td></td>
-    </tr>
-    </tr>
-      <tr>
-      <td rowspan=3>Sanity Check</td>
-      <td>Revisar la sensatez del plan (sanity check).</td>
-      <td>Miembros del equipo</td>
-      <td></td> 
-    </tr>
+   </tr>
+   <tr>
+    <td rowspan=3>Sanity Check</td>
+    <td>Revisar la sensatez del plan (sanity check).</td>
+    <td>Miembros del equipo</td>
+  </tr>
     <tr>
-      <td>Los miembros del equipo deben enrolarse (de manera voluntaria) en las tareas</td>
+      <td>Los miembros del equipo deben enrolarse (de manera voluntaria) en las 	tareas</td>
       <td>Miembro del departamento involucrado</td>
-       <td></td>
-    </tr>
+   </tr>
     <tr>
       <td>Verificar si los miembros del equipo se compromenten a completar sus tareas.</td>
       <td>Team Leader</td>
-       <td></td>
-    </tr>
+   </tr>
   </tbody>
 </table>
 
