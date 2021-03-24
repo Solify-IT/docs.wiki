@@ -9,12 +9,12 @@
 
 ## Objetivos
 
-  1. Establecer historias de usuario que componen al proyecto
+  1. Definir el qué, quiénes y para qué de los requerimientos del proyecto
 
 
 ## Entradas
 
-  1. Objetivos del proyecto
+  1. Requerimientos del proyecto
 
 
 ## Etapas y descripciones
@@ -25,31 +25,31 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Practica del CMMI</th>
+      <th>Práctica del CMMI</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td rowspan=2>Etapa 1</td>
-      <td>Actividad 1.1 con buena descripción</td>
-      <td>Encargado 1</td>
+      <td rowspan=4>Análisis</td>
+      <td>Definir requerimiento a analizar</td>
+      <td rowspan=4>Product Owner</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Identificar actores que realizarán dicho requerimiento</td>
       <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
-      <td>Actividad 1.2 con buena descripción</td>
-      <td rowspan=2>Encargado 2</td>
+      <td>Identificar acción que el actor o actores realizarán</td>
       <td>Siglas del Area de CMMI</td>
     </tr>
     <tr>
-      <td rowspan=2>Etapa 2</td>
-      <td>Actividad 2.1 con buena descripción</td>
+      <td>Identificar finalidad con la que el actor o actores realizarán dicha acción</td>
       <td>Siglas del Area de CMMI</td>
     </tr>
-    <tr>
-      <td>Actividad 2.2 con buena descripción</td>
-      <td>Encargado 3</td>
-      <td>Siglas del Area de CMMI</td>
-    </tr>
+
+
+    
 
   </tbody>
 </table>
