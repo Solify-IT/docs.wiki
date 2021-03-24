@@ -1,4 +1,4 @@
-# P07 : Juntas de Coordinación
+# P08 : Juntas de Coordinación
 
 ## Involucrados
   1. Miembro del departamento involucrado
