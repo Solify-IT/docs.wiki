@@ -42,7 +42,7 @@
       <td>OPD</td>
     </tr>
     <tr>
-      <td rowspan=6>Definición</td>
+      <td rowspan=7>Definición</td>
       <td>Nombrar proceso</td>
       <td>Miembro</td>
       <td>OPD</td>
@@ -53,7 +53,12 @@
       <td>OPD</td>
     </tr>
        <tr>
-      <td>Definir etapas y describirlas. Identificar prácticas del CMMI.</td>
+      <td>Definir etapas y describirlas.</td>
+      <td>Miembro</td>
+      <td>OPD</td>
+    </tr>
+    <tr>
+      <td>Identificar prácticas del CMMI.</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
