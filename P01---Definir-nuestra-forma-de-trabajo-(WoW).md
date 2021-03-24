@@ -29,7 +29,7 @@
 <td rowspan=3>Análisis</td>
       <td>Desglose de los pasos </td>
       <td>Miembro</td>
-      <td>OPD</td>
+      <td rowspan=3>OPD</td>
     </tr>
 <tr>
       <td>Discutir viabilidad </td>
@@ -53,7 +53,7 @@
       <td>OPD</td>
     </tr>
        <tr>
-      <td>Definir etapas y describirlas. Identificar prácticas del CMMI.</td>
+      <td>Definir etapas y describirlas.</td>
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
@@ -72,7 +72,7 @@
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
-           <tr>
+    <tr>
       <td>Notificar al departamento vía el canal de Slack #﻿solify-centro-de-notificaciones</td>
       <td>Miembro</td>
       <td>OPD</td>
