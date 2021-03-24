@@ -34,7 +34,7 @@
     <tr>
       <td rowspan=6>Planificación</td>
       <td>Definir cómo vamos a presentar el material </td>
-      <td rowspan=6>Presentadores</td>
+      <td rowspan=6>Miembros</td>
       <td rowspan=6> PP, PMC</td>
     </tr>
     <tr>
@@ -53,13 +53,14 @@
     <td> Definir el espacio en donde se llevará a cabo la presentación</td>
     </tr>
     <tr>
-      <td rowspan=7>Preparación</td>
+      <td rowspan=5>Preparación</td>
       <td> Concentrar los datos de planificación en el diseño Canvan establecido </td>
       <td>Encargados de Diseño</td>
       <td rowspan=6> PP, PMC</td>
     </tr>
     <tr>
     <td> Verificar y compartir el progreso por diapositiva con el resto</td>
+    <td rowspan=4> Miembros </td>
     </tr>
     <tr>
     <td> Escribir el diálogo por diapositiva</td>
@@ -71,11 +72,11 @@
     <td> Asignar a los presentadores la sección correspondiente</td>
     </tr>
     <tr>
-    <td> Practicar con los compañeros</td>
-    </tr>
-    <tr>
-    <td> Obtener retroalimentación y hacer correcciones </td>
-    </tr>
+      <td>Retroalimentación</td>
+      <td> Practicar con los compañeros </td>
+      <td>Presentadores</td>
+  </tr>
+
   </tbody>
 </table>
 
