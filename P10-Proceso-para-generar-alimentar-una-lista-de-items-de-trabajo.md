@@ -37,7 +37,7 @@
       <td>PP2.2, RKM2.1, RKM3.1</td>
     </tr>
     <tr>
-      <td>Genera un item de trabajo de las necesidades, tomando en cuenta las prioridades definidas.</td>
+      <td>Genera un item de trabajo de las necesidades, tomando en cuenta las prioridades definidas (si el item es una historia de usuario, revisa el [proceso para generar una historia de usuario](https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-Usuario)).</td>
       <td>PP2.7</td>
     </tr>
     <tr>
