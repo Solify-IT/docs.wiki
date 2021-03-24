@@ -34,12 +34,12 @@
 <tr>
       <td>Discutir viabilidad </td>
       <td>Miembro</td>
-      <td>OPD</td>
+     
     </tr>
     <tr>
       <td>Definir los objetivos </td>
       <td>Miembro</td>
-      <td>OPD</td>
+  
     </tr>
     <tr>
       <td rowspan=7>Definición</td>
@@ -88,7 +88,7 @@
 
 ## Salidas
 
-  1. Una nueva propuesta de forma de trabajo.
+  1. Una nueva propuesta de mejora en la forma de trabajo.
 
 ## Referencias
 
