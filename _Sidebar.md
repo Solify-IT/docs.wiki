@@ -18,6 +18,7 @@
 * [P06 Resolución de conflictos](https://github.com/Solify-IT/docs/wiki/P06-Resoluci%C3%B3n-de-conflictos)
 * [P07 Planificación de la Iteración](https://github.com/Solify-IT/docs/wiki/P07-Planificación-de-la-Iteración)
 * [P08 Juntas de Coordinación](https://github.com/Solify-IT/docs/wiki/P08-Juntas-de-Coordinación)
+* [P09 Definir Historias de Usuario](https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-Usuario)
 
 
 ## Guías
