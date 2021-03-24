@@ -33,7 +33,7 @@
       <td rowspan=4>Análisis</td>
       <td>Definir requerimiento a analizar</td>
       <td rowspan=4>Product Owner</td>
-      <td rowspan=6>REQM, PP</td>
+      <td rowspan=6>RM, PP</td>
     </tr>
     <tr>
       <td>Identificar actores que realizarán dicho requerimiento</td>
