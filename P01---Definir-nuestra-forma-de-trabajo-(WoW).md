@@ -57,6 +57,11 @@
       <td>Miembro</td>
       <td>OPD</td>
     </tr>
+    <tr>
+      <td>Identificar prácticas del CMMI.</td>
+      <td>Miembro</td>
+      <td>OPD</td>
+    </tr>
        <tr>
       <td>Definir salidas </td>
       <td>Miembro</td>
