@@ -34,7 +34,7 @@
       <td>Coordinación de Actividades</td>
       <td>Cada miembro responde a las preguntas: <br>¿Qué hice ayer? <br>¿Qué voy a hacer hoy?<br>¿Qué me detiene?</td>
       <td>Miembro del Equipo</td>
-      <td rowspan=5>PP, MA, REQM</td>
+      <td rowspan=5>PP, MA, REQM, M&A</td>
     </tr>
     <tr>
       <td rowspan=3>Actualizar Herramientas de seguimiento de Tareas</td>
