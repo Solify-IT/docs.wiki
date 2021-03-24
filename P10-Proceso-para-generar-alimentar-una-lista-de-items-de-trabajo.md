@@ -41,11 +41,11 @@
       <td>PP2.7</td>
     </tr>
     <tr>
-      <td>Identifica la prioridad, valor y tamaño (story points) del item de trabajo.</td>
+      <td>Identifica y registra la prioridad, valor y tamaño (story points) del item de trabajo.</td>
       <td>PP1.2</td>
     </tr>
     <tr>
-      <td>Estima el esfuerzo necesario para completar el item.</td>
+      <td>Estima el esfuerzo necesario para completar el item y regístralo.</td>
       <td>PP1.4</td>
     </tr>
     <tr>
