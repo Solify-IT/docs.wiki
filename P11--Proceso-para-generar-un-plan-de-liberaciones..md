@@ -1,4 +1,4 @@
-# P11 : Proceso para generar un plan de liberaciones. 
+# P11: Proceso para generar un plan de liberaciones. 
 
 ## Objetivos
 
