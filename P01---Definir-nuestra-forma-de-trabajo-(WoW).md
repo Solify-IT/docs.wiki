@@ -26,63 +26,39 @@
   </thead>
   <tbody>
   <tr>
-<td rowspan=3>Análisis</td>
-      <td>Desglose de los pasos </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-<tr>
-      <td>Discutir viabilidad </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-    <tr>
-      <td>Definir los objetivos </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-    <tr>
-      <td rowspan=7>Definición</td>
-      <td>Nombrar proceso</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-       <tr>
-      <td>Definir las entradas e involucrados </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-       <tr>
-      <td>Definir etapas y describirlas.</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-    <tr>
-      <td>Identificar prácticas del CMMI.</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-       <tr>
-      <td>Definir salidas </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-     <tr>
-      <td>Adjuntar referencias </td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-           <tr>
-      <td>Notificar al departamento vía el canal de Slack #﻿solify-centro-de-notificaciones</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
-<tr>
-<td rowspan=1>Exploración</td>
-      <td>Medir el impacto y valor que genera</td>
-      <td>Miembro</td>
-      <td>OPD</td>
-    </tr>
+  <td rowspan=2> Análisis </td>
+  <td> Discutir viabilidad </td>
+  <td rowspan=10> Miembro del Equipo </td>
+  <td rowspan=10> PPQA </td>
+  </tr>
+  <tr>
+  <td> Definir los objetivos </td>
+  </tr>
+  <tr>
+  <td rowspan=8> Definición </td>
+  <td> Nombrar el proceso </td>
+  </tr>
+  <tr>
+  <td> Nombrar el proceso </td>
+  </tr>
+  <tr>
+  <td> Definir las entradas e involucrados </td>
+  </tr>
+  <tr>
+  <td> Definir las etapas </td>
+  </tr>
+  <tr>
+  <td> Listar las actividades de cada etapa </td>
+  </tr>
+  <tr>
+  <td> Identificar las prácticas de CMMI </td>
+  </tr>
+  <tr>
+  <td> Definir salidas del proceso </td>
+  </tr>
+  <tr>
+  <td> Adjuntar referencias</td>
+  </tr>
   </tbody>
 </table>
 
@@ -91,4 +67,3 @@
   1. Una nueva propuesta de mejora en la forma de trabajo.
 
 ## Referencias
-
