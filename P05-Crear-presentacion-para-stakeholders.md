@@ -56,7 +56,7 @@
       <td rowspan=5>Preparación</td>
       <td> Concentrar los datos de planificación en el diseño Canvan establecido </td>
       <td>Encargados de Diseño</td>
-      <td rowspan=6> PP, PMC</td>
+      <td rowspan=7> PP, PMC</td>
     </tr>
     <tr>
     <td> Verificar y compartir el progreso por diapositiva con el resto</td>
