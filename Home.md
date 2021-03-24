@@ -4,9 +4,9 @@ En este sitio podrás encontrar documentación importante acerca de nuestras pol
 
 Para poder navegar rápidamente, al lado derecho encontrarás nuestro menú con todos los enlaces a las páginas importantes.
 
-[Wiki de Equipo Patronato](https://github.com/Solify-IT/psyche/wiki)
+[Wiki de Equipo Soolers](https://github.com/Solify-IT/psyche/wiki)
 
-[Wiki de Equipo Reli](https://github.com/Solify-IT/snorlax/wiki)
+[Wiki de Equipo Rocket](https://github.com/Solify-IT/snorlax/wiki)
 
 ## Misión
 Implementar soluciones informáticas que faciliten e impulsen el desarrollo de organizaciones que impactan positivamente en la sociedad.
