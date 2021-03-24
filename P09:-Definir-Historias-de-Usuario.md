@@ -48,7 +48,12 @@
       <td>Siglas del Area de CMMI</td>
     </tr>
 
-
+<tr>
+<td>Redacción</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
     
 
   </tbody>
