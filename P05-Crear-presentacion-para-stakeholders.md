@@ -72,10 +72,14 @@
     <td> Asignar a los presentadores la sección correspondiente</td>
     </tr>
     <tr>
-      <td>Retroalimentación</td>
+      <td rowspan=2>Retroalimentación</td>
       <td> Practicar con los compañeros </td>
-      <td>Presentadores</td>
-  </tr>
+      <td rowspan=2>Presentadores</td>
+   </tr>
+    <tr>
+      <td> Escuchar los comentarios y hacer las correcciones </td>
+      
+   </tr>
 
   </tbody>
 </table>
