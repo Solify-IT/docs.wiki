@@ -34,10 +34,11 @@
 <tr>
       <td>Discutir viabilidad </td>
       <td>Miembro</td>
-     
+      <td>Miembro</td>
     </tr>
     <tr>
       <td>Definir los objetivos </td>
+      <td>Miembro</td>
       <td>Miembro</td>
   
     </tr>
