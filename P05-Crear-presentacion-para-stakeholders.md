@@ -2,7 +2,8 @@
 
 ## Involucrados
   1. Presentadores
-  2. Stakeholders
+  2. Miembros del equipo
+  4. Encargados de diseño
 
 ## Objetivos
 
@@ -13,8 +14,6 @@
 ## Entradas
 
   1. Estado actual del proyecto a presentar
-  2. Presentadores
-  3. Encargados de diseño
   4. Cita agendada con los stakeholders
   5. Plantilla de presentaciones de Solify
   
