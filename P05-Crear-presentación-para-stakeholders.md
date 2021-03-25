@@ -7,8 +7,8 @@
 
 ## Objetivos
 
-  1. Preparar material para mostrar el estado actual de un proyecto.
-  2. Establecer el formato de las presentaciones del departamento.
+  1. Preparar material para mostrar el estado actual de un proyecto
+  2. Establecer el formato de las presentaciones del departamento
   
 
 ## Entradas
