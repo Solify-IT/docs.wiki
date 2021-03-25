@@ -1,4 +1,4 @@
-# P01 : Definir nuestra forma de trabajo (WoW)
+
 
 ## Objetivos
 
