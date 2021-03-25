@@ -1,13 +1,12 @@
 
-
-## Involucrados
-  1. Miembro del departamento involucrado
-  2. Persona del conflicto
-
 ## Objetivos
 
   1. Mantener un ambiente de tranquilidad y amistad en el departamento
   2. Fortalecer la relación entre miembros del equipo involucrados en el conflicto
+
+## Involucrados
+  1. Miembro del departamento involucrado
+  2. Persona del conflicto
 
 ## Entradas
   1. Conflicto
