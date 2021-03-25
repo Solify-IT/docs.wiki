@@ -1,4 +1,8 @@
+## Objetivos
 
+  1. Planear las actividades a realizar durante el día
+  2. Poder tener un estado real y preciso del estado del proyecto
+  3. Poder mitigar retrasos de tareas y actualizar el plan de actividades a realizar durante la iteración
 
 ## Involucrados
   1. Team Leader
@@ -7,12 +11,6 @@
   4. Team Members
   5. Planning Owner (si aplica)
   6. Stakeholder o Mentor (si aplica y participa como observador)
-
-## Objetivos
-
-  1. Planear las actividades a realizar durante el día
-  2. Poder tener un estado real y preciso del estado del proyecto
-  3. Poder mitigar retrasos de tareas y actualizar el plan de actividades a realizar durante la iteración
 
 ## Entradas
   1. Lista de tareas realizadas con sus respectivos puntos ágiles y tiempos de realización
