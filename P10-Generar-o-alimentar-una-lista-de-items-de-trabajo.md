@@ -33,7 +33,7 @@
     <tr>
       <td>Identifica cualquier riesgo relacionado al plan actual del proyecto y documéntalo con su posible mitigación.</td>
       <td rowspan=5>Miembros del equipo</td>
-      <td>PP, RKM, RKM3.1</td>
+      <td>PP, RKM, RKM</td>
     </tr>
     <tr>
       <td>Genera un item de trabajo de las necesidades, tomando en cuenta las prioridades definidas (si el item es una historia de usuario, revisa el <a href="https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-Usuario">proceso para generar una historia de usuario</a>).</td>
