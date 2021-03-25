@@ -6,8 +6,8 @@
 
 ## Objetivos
 
-  1. Mantener un ambiente de tranquilidad y amistad en el departamento.
-  2. Fortalecer la relación entre miembros del equipo involucrados en el conflicto.
+  1. Mantener un ambiente de tranquilidad y amistad en el departamento
+  2. Fortalecer la relación entre miembros del equipo involucrados en el conflicto
 
 ## Entradas
   1. Conflicto
