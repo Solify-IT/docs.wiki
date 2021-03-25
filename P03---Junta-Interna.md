@@ -25,11 +25,10 @@
     <tr>
       <td rowspan=2>Introducción</td>
       <td>Esperar a todos los integrantes de la reunión</td>
-      <td></td>
+      <td rowspan=4>Team Leader</td>
     </tr>
     <tr>
       <td>Presentar tema/introducción de la reunión</td>
-      <td rowspan=2>Miembro del departamento</td>
     </tr>
     <tr>
       <td rowspan=9>Desarrollo</td>
@@ -37,35 +36,29 @@
     </tr>
     <tr>
       <td>Se genera la documentación de la minuta</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Análisis de la actividad o problemática</td>
-      <td>Miembro del departamento</td>
+      <td rowspan=6>Equipo</td>
     </tr>
         <tr>
       <td>Se abre espacio a que todos den una opinión</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Identificar y explicar posibles alternativas de solución</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Evaluar cada alternativa</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Decidir cuál es la mejor alternativa</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Plantear las debilidades de dicha solución</td>
-      <td>Miembro del departamento</td>
     </tr>
         <tr>
       <td>Se ingresa en la minuta los datos</td>
-      <td>Miembro del departamento</td>
+      <td>Team Leader</td>
     </tr>
   </tbody>
 </table>
