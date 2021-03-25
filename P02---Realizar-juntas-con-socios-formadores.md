@@ -8,6 +8,10 @@
   3. Presentar avances
   4. Resolver dudas
 
+## Involucrados 
+ 1. Socios Formadores
+ 2. Equipo
+
 ## Entradas
 
   1. Necesidad del departamento o del socio formador a resolver
