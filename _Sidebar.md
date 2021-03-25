@@ -18,7 +18,7 @@
 * [P06 Resolver conflictos](https://github.com/Solify-IT/docs/wiki/P06-Resolver-conflictos)
 * [P07 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P07-Planificar-Iteración)
 * [P08 Conducir juntas de coordinación](https://github.com/Solify-IT/docs/wiki/P08-Conducir-juntas-de-Coordinación)
-* [P09 Definir historias de usuario](https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-usuario)
+* [P09 Definir historias de usuario](https://github.com/Solify-IT/docs/wiki/P09-Definir-historias-de-usuario)
 * [P10 Generar o alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Generar-o-alimentar-una-lista-de-items-de-trabajo)
 * [P11 Generar o actualizar un plan de liberaciones](https://github.com/Solify-IT/docs/wiki/P11--Generar-o-actualizar-un-plan-de-liberaciones)
 
