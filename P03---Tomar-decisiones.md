@@ -3,7 +3,7 @@
 ## Objetivos
 
   1. Reunirnos para resolver discusiones y soluciones a cualquier situación o problemas
-  2. Delegar tareas para cumplir requisitos, trabajo y problemas.
+  2. Delegar tareas para cumplir requisitos, trabajo y problemas
   3. Aclarar algún tema interno
 
 ## Entradas
