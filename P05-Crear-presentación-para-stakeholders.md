@@ -1,15 +1,14 @@
 
 
-## Involucrados
-  1. Presentadores
-  2. Miembros del equipo
-  4. Encargados de diseño
-
 ## Objetivos
 
   1. Preparar material para mostrar el estado actual de un proyecto
   2. Establecer el formato de las presentaciones del departamento
-  
+
+## Involucrados
+  1. Presentadores
+  2. Miembros del equipo
+  4. Encargados de diseño
 
 ## Entradas
 
