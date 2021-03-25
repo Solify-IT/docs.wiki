@@ -1,4 +1,6 @@
+## Objetivos
 
+  1. Establecer y mantener planes que definan las actividades de la iteración
 
 ## Involucrados
   1. Team members
@@ -6,10 +8,6 @@
   3. Architecture Owner
   4. Team Leader
   5. Planning Owner (si aplica)
-
-## Objetivos
-
-  1. Establecer y mantener planes que definan las actividades de la iteración
 
 ## Entradas
   1. Ítems de trabajo
