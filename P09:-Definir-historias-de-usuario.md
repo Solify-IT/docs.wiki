@@ -1,16 +1,12 @@
+## Objetivos
 
-
+  1. Definir el qué, quiénes y para qué de los requerimientos del proyecto
 
 ## Involucrados
   1. Team Leader
   2. Product Owner
   3. Architecture Owner
   4. Team Member(s)
-
-## Objetivos
-
-  1. Definir el qué, quiénes y para qué de los requerimientos del proyecto
-
 
 ## Entradas
 
