@@ -1,4 +1,4 @@
-# P06 : Resolución de conflictos
+
 
 ## Involucrados
   1. Miembro del departamento involucrado
