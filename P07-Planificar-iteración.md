@@ -9,10 +9,10 @@
 
 ## Objetivos
 
-  1. Establecer y mantener planes que definan las actividades de la iteración.
+  1. Establecer y mantener planes que definan las actividades de la iteración
 
 ## Entradas
-  1. Ítems de trabajo.
+  1. Ítems de trabajo
 
 ## Etapas y descripciones
 
