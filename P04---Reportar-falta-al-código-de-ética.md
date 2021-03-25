@@ -1,7 +1,5 @@
 
 
-# P04 : Reportar falta al código de ética
-
 ## Objetivos
 
   1. Dar a conocer al comité de ética una falta al código.
