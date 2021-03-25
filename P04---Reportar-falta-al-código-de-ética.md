@@ -6,6 +6,10 @@
   2. Recibir protección durante el proceso de la denuncia
   3. Velar por la integridad del departamento Solify
 
+## Involucrados
+  1. Afectados
+  2. Comité de ética
+
 ## Entradas
 
   1. Dilema ético
