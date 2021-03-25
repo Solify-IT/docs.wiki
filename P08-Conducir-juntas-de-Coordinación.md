@@ -1,4 +1,4 @@
-# P08 : Juntas de Coordinación
+
 
 ## Involucrados
   1. Team Leader
