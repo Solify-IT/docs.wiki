@@ -19,7 +19,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Áreas del CMMI</th>
+      <th>Área del CMMI</th>
     </tr>
   </thead>
   <tbody>
