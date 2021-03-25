@@ -61,8 +61,6 @@
 
 ## Salidas
 
-  1. \<Salida 1\>
-  2. \<Salida 2\>
-  ...
+  1. Plan de liberaciones terminado
 
 ## Referencias
