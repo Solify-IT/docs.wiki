@@ -1,5 +1,4 @@
 
-# P07 : Planificación de la Iteración
 
 ## Involucrados
   1. Team members
