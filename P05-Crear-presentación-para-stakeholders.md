@@ -1,4 +1,4 @@
-# P05 : Crear presentación para stakeholders
+
 
 ## Involucrados
   1. Presentadores
