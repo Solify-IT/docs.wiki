@@ -10,13 +10,13 @@
 
 ## Objetivos
 
-  1. Planear las actividades a realizar durante el día.
-  2. Poder tener un estado real y preciso del estado del proyecto.
-  3. Poder mitigar retrasos de tareas y actualizar el plan de actividades a realizar durante la iteración.
+  1. Planear las actividades a realizar durante el día
+  2. Poder tener un estado real y preciso del estado del proyecto
+  3. Poder mitigar retrasos de tareas y actualizar el plan de actividades a realizar durante la iteración
 
 ## Entradas
-  1. Lista de tareas realizadas con sus respectivos puntos ágiles y tiempos de realización.
-  2. Lista de tareas no realizadas y el blocker de las mismas. (si aplica)
+  1. Lista de tareas realizadas con sus respectivos puntos ágiles y tiempos de realización
+  2. Lista de tareas no realizadas y el blocker de las mismas (si aplica)
 
 ## Etapas y descripciones
 
@@ -55,7 +55,7 @@
 
 ## Salidas
 
-  1. Tareas a realizar durante el día.
-  2. Posibles blockers.
-  3. Tablero de tareas actualizado.
-  4. Tabla y gráfica de valor ganado actualizado.
+  1. Tareas a realizar durante el día
+  2. Posibles blockers
+  3. Tablero de tareas actualizado
+  4. Tabla y gráfica de valor ganado actualizado
