@@ -21,6 +21,8 @@
 * [P09 Definir Historias de Usuario](https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-Usuario)
 * [P10 Proceso para generar alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Proceso-para-generar-alimentar-una-lista-de-items-de-trabajo)
 * [P11 Proceso para generar un plan de liberaciones.](https://github.com/Solify-IT/docs/wiki/P11--Proceso-para-generar-un-plan-de-liberaciones.)
+* [P12 Proceso para Comprender el proyecto.](https://github.com/Solify-IT/docs/wiki/P12-Comprender-el-proyecto)
+
 
 
 ## Guías
