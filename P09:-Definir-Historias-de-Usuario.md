@@ -1,21 +1,15 @@
-# P09: Definir Historias de Usuario
-
-
-## Involucrados
-  1. Team Leader
-  2. Product Owner
-  3. Architecture Owner
-  4. Team Member(s)
+# P03 : Junta Interna
 
 ## Objetivos
 
-  1. Definir el qué, quiénes y para qué de los requerimientos del proyecto
-
+  1. Reunirnos para resolver discuciones y soluciones a cualquier situación o problemas
+  2. Delegar tareas para cumplir requisitos, trabajo y problemas.
+  3. Aclarar algún tema interno
 
 ## Entradas
 
-  1. Requerimientos del proyecto
-
+  1. Actividad a resolver en equipo
+  2. Tareas pendientes
 
 ## Etapas y descripciones
 
@@ -30,40 +24,49 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan=4>Análisis</td>
-      <td>Definir requerimiento a analizar</td>
-      <td rowspan=4>Product Owner</td>
-      <td rowspan=6>RM, PP</td>
+      <td rowspan=2>Introducción</td>
+      <td>Esperar a todos los integrantes de la reunión</td>
+      <td rowspan=4>Team Leader</td>
+      <td rowspan = 12> PMC,PP </td>
     </tr>
     <tr>
-      <td>Identificar actores que realizarán dicho requerimiento</td>
+      <td>Presentar tema/introducción de la reunión</td>
     </tr>
     <tr>
-      <td>Identificar acción que el actor o actores realizarán</td>
+      <td rowspan=9>Desarrollo</td>
+      <td>Se crea la minuta en el apartado correcto en Drive</td>
     </tr>
     <tr>
-      <td>Identificar finalidad con la que el actor o actores realizarán dicha acción</td>
+      <td>Se genera la documentación de la minuta</td>
     </tr>
-    <tr>
-      <td>Definición</td>
-      <td>Redactar declaración con actores, acción y finalidad de la historia de usuario.</td>
-      <td>Team member</td>
+        <tr>
+      <td>Análisis de la actividad o problemática</td>
+      <td rowspan=6>Equipo</td>
     </tr>
-    <tr>
-      <td>Repetición</td>
-      <td>Repetir proceso con cada requerimiento establecido del proyecto</td>
-      <td>Equipo</td>
+        <tr>
+      <td>Se abre espacio a que todos den una opinión</td>
     </tr>
-
-
-    
-
+        <tr>
+      <td>Identificar y explicar posibles alternativas de solución</td>
+    </tr>
+        <tr>
+      <td>Evaluar cada alternativa</td>
+    </tr>
+        <tr>
+      <td>Decidir cuál es la mejor alternativa</td>
+    </tr>
+        <tr>
+      <td>Plantear las debilidades de dicha solución</td>
+    </tr>
+        <tr>
+      <td>Se ingresa en la minuta los datos</td>
+      <td>Team Leader</td>
+    </tr>
   </tbody>
 </table>
 
 ## Salidas
 
-  1. Declaraciones de requerimientos del proyecto con actores, acción y finalidad.
+  1. Se llegó a un acuerdo para la solución
 
 ## Referencias
-
