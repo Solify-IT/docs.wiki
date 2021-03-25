@@ -1,4 +1,3 @@
-# P10: Generar/alimentar una lista de items de trabajo
 
 ## Objetivos
 
