@@ -32,7 +32,7 @@
       <td rowspan=3>Identificación</td>
       <td>Decide el número de liberaciones necesarias para poder validar la mayor cantidad de veces tu solución con el socio formador</td>
       <td rowspan=3>Product Owner</td>
-      <td>Siglas del Area de CMMI</td>
+      <td>PP</td>
     </tr>
     <tr>
       <td>Identifica los milestones necesarios para completar el proyecto.</td>
