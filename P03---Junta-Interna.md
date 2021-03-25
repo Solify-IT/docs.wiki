@@ -1,4 +1,4 @@
-# P03 : Junta Interna
+
 
 ## Objetivos
 
