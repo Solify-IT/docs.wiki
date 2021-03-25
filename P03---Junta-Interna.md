@@ -19,6 +19,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
+      <th>Practica del CMMI</th>
     </tr>
   </thead>
   <tbody>
@@ -26,6 +27,7 @@
       <td rowspan=2>Introducción</td>
       <td>Esperar a todos los integrantes de la reunión</td>
       <td rowspan=4>Team Leader</td>
+      <td rowspan=12>PP, PMC</td>
     </tr>
     <tr>
       <td>Presentar tema/introducción de la reunión</td>
