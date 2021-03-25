@@ -2,13 +2,13 @@
 
 ## Objetivos
 
-  1. Dar a conocer al comité de ética una falta al código.
-  2. Recibir protección durante el proceso de la denuncia.
-  3. Velar por la integridad del departamento Solify.
+  1. Dar a conocer al comité de ética una falta al código
+  2. Recibir protección durante el proceso de la denuncia
+  3. Velar por la integridad del departamento Solify
 
 ## Entradas
 
-  1. Dilema ético.
+  1. Dilema ético
 
 ## Etapas y descripciones
 
@@ -45,8 +45,8 @@
 
 ## Salidas
 
-  1. Reporte de una denuncia.
-  2. Comité enterado.
+  1. Reporte de una denuncia
+  2. Comité enterado
 
 ## Referencias
 
