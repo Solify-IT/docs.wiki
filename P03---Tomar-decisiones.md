@@ -6,6 +6,11 @@
   2. Delegar tareas para cumplir requisitos, trabajo y problemas
   3. Aclarar algún tema interno
 
+## Involucrados
+
+  1. Equipo
+  3. Socios formadores
+
 ## Entradas
 
   1. Actividad a resolver en equipo
