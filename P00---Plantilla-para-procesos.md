@@ -6,16 +6,18 @@
   2. \<Objetivo 2 del proceso\>
   ...
 
+## Involucrados
+  1. \<Persona1\>
+  2. \<Persona2\>
+  ...
+
 ## Entradas
 
   1. <Entrada 1>
   2. <Entrada 2>
   ...
 
-## Involucrados
-  1. \<Persona1\>
-  2. \<Persona2\>
-  ...
+
 
 ## Etapas y descripciones
 
