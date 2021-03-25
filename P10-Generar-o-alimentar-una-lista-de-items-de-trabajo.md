@@ -4,13 +4,13 @@
   1. Tener una lista con los items de trabajo de un proyecto 
   2. Conocer a un mayor detalle los requisitos de un proyecto
 
+## Involucrados
+  1. Todos los miembros del equipo de trabajo
+
 ## Entradas
 
   1. Lista de necesidades del socio formador
   2. WBS
-
-## Involucrados
-  1. Todos los miembros del equipo de trabajo
 
 ## Etapas y descripciones
 
