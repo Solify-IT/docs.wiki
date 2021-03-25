@@ -63,7 +63,7 @@
 
 ## Salidas
 
-  1. Declaraciones de requerimientos del proyecto con actores, acción y finalidad.
+  1. Declaraciones de requerimientos del proyecto con actores, acción y finalidad
 
 ## Referencias
 
