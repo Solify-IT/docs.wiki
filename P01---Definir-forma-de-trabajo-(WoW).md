@@ -64,6 +64,6 @@
 
 ## Salidas
 
-  1. Una nueva propuesta de mejora en la forma de trabajo.
+  1. Una nueva propuesta de mejora en la forma de trabajo
 
 ## Referencias
