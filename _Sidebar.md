@@ -17,7 +17,7 @@
 * [P05 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentación-para-stakeholders)
 * [P06 Resolver conflictos](https://github.com/Solify-IT/docs/wiki/P06-Resolver-conflictos)
 * [P07 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P07-Planificar-Iteración)
-* [P08 Conducir juntas de Coordinación](https://github.com/Solify-IT/docs/wiki/P08-Conducir-juntas-de-Coordinación)
+* [P08 Conducir juntas de coordinación](https://github.com/Solify-IT/docs/wiki/P08-Conducir-juntas-de-Coordinación)
 * [P09 Definir Historias de Usuario](https://github.com/Solify-IT/docs/wiki/P09:-Definir-Historias-de-Usuario)
 * [P10 Generar alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Generar-alimentar-una-lista-de-items-de-trabajo)
 * [P11 Proceso para generar un plan de liberaciones.](https://github.com/Solify-IT/docs/wiki/P11--Proceso-para-generar-o-actualizar-un-plan-de-liberaciones.)
