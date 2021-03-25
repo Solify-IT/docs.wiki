@@ -1,5 +1,5 @@
 
-# P02 : Realizar juntas con socios formadores
+
 
 ## Objetivos
 
