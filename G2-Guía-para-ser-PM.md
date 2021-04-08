@@ -38,7 +38,6 @@ El rol de Program Manager principalmente apoya a los equipos para que trabajen d
 * Inspira a tus equipos
 * Perder el miedo a equivocarse, de todo se aprende.
 * Ser transparente 
-* 
 
 
 ## Labores para con las personas
