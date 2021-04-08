@@ -3,6 +3,44 @@
 ## Qué es el PM
 El rol de Program Manager principalmente apoya a los equipos para que trabajen de la mejor forma posible, colaborando mucho con los equipos de liderazgo de cada equipo y también con los miembros, remueve impedimentos y asegura el éxito de todos los proyectos.
 
+## Responsabilidades
+* Diseñar el plan de acción del proyecto de Departamento. 
+* Monitoreo del cumplimiento de los objetivos de todos los proyectos.
+* Definir fechas de plazo para las actividades por realizar.
+* Delegar responsabilidades a los miembros del equipo.
+* Supervisar las tareas delegadas.
+* Monitorear el control de desempeño del equipo.
+* Implementar cambios, soluciones o modificaciones en el plan de proyecto cuando sea necesario; y realizar la evaluación de los mismos.
+* Tomar decisiones a partir de las situaciones que se presenten en el Departamento.
+
+
+## Objetivos de ser PM
+1. Aprender a dirigir los proyectos.
+2. Alcanzar un mayor grado de confianza y seguridad al guiar los proyectos.
+3. Desarrollar las habilidades y competencias en Project Management.
+
+ 
+## Habilidades 
+* Buena organización 
+* Comunicación 
+* Actitud positiva
+* Trabajo en equipo 
+* Empatía con los compañeros
+* Liderazgo
+* Capacidad de delegar 
+* Atento 
+
+## Consejos 
+* Ser perseverante, NO te rindas 
+* Aprender a decir NO 
+* Trabajar de manera colaborativa
+* Aprender a escuchar 
+* Inspira a tus equipos
+* Perder el miedo a equivocarse, de todo se aprende.
+* Ser transparente 
+* 
+
+
 ## Labores para con las personas
 * Conocer a cada una de las personas que forman parte del equipo de trabajo.
 * Identificar las habilidades de cada miembro.
@@ -29,3 +67,5 @@ El rol de Program Manager principalmente apoya a los equipos para que trabajen d
 * Hacerles saber que estoy para ayudarlos.
 * Asegurar que se cuenta con la organización necesaria para cada fase.
 * Actuar de manera pronta y adecuada en la resolución de conflictos.
+
+
