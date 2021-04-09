@@ -39,6 +39,7 @@ El Product Owner (PO) es el representante del cliente en el equipo. A grandes ra
 
 
 ## Material adicional
+* http://www.agilemodeling.com/essays/productOwner.htm
 * https://project-management.info/what-is-the-product-owner-role-in-agile-projects/#7-product-owner-in-disciplined-agile-delivery-dad
 * https://280group.com/what-is-product-management/roles/product-owner/
 * https://www.youtube.com/watch?v=502ILHjX9EE
