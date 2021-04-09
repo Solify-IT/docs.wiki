@@ -1,0 +1,68 @@
+## ¿Que es el Product Owner?
+
+El Product Owner (PO) es el representante del cliente en el equipo; es el encargado de asegurar que el proyecto a desarrollar cumpla con los requerimientos de los stakeholders. 
+
+## Objetivos del PO
+1. Aprender a dirigir los proyectos.
+2. Alcanzar un mayor grado de confianza y seguridad al guiar los proyectos.
+3. Desarrollar las habilidades y competencias en Project Management.
+
+
+## Responsabilidades
+* Establecer prioridades para las tareas a realizar
+* Monitoreo del cumplimiento de los objetivos de todos los proyectos.
+* Definir fechas de plazo para las actividades por realizar.
+* Delegar responsabilidades a los miembros del equipo.
+* Supervisar las tareas delegadas.
+* Monitorear el control de desempeño del equipo.
+* Implementar cambios, soluciones o modificaciones en el plan de proyecto cuando sea necesario; y realizar la evaluación de los mismos.
+* Tomar decisiones a partir de las situaciones que se presenten en el Departamento.
+
+
+ 
+## Habilidades 
+* Buena organización 
+* Comunicación 
+* Actitud positiva
+* Trabajo en equipo 
+* Empatía con los compañeros
+* Liderazgo
+* Capacidad de delegar 
+* Atento 
+
+## Consejos
+* Aprender a decir NO 
+* Trabajar de manera colaborativa
+* Aprender a escuchar 
+* Inspira a tus equipos
+* Perder el miedo a equivocarse, de todo se aprende.
+* Ser transparente 
+
+
+## Labores para con las personas
+* Conocer a cada una de las personas que forman parte del equipo de trabajo.
+* Identificar las habilidades de cada miembro.
+* Potenciar las competencias de cada uno.
+* Empoderar al departamento de amigos Solify.
+
+## Labores para con el departamento
+* Llevar al equipo a trabajar por los mismos objetivos.
+* Cuidar y velar por la misión, visión y valores del departamento.
+* Generar un ambiente de trabajo de confianza.
+* Identificar áreas de oportunidad en el WoW.
+* Mantener la unión del departamento Solify.
+* Priorizar el trabajo y planificar las tareas.
+* Identificar riesgos en el proyecto del departamento.
+* Comunicar el estado de los proyectos y el departamento a los consultores.
+* Organizar y planificar las juntas del departamento.
+
+## Labores para con los equipos
+* Brindar las herramientas necesarias para sus actividades.
+* Dar seguimiento y monitorear el estado del proyecto.
+* Generar propuestas de mejora en la forma de trabajo.
+* Delegar tareas y actividades.
+* Organizar juntas de seguimiento con los líderes de cada equipo.
+* Hacerles saber que estoy para ayudarlos.
+* Asegurar que se cuenta con la organización necesaria para cada fase.
+* Actuar de manera pronta y adecuada en la resolución de conflictos.
+
