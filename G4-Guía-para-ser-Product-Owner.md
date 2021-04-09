@@ -11,15 +11,15 @@ El Product Owner (PO) es el representante de los stakeholders en el equipo y del
 ## Responsabilidades
 * Da a entender al equipo el negocio del cliente
 * Da a entender a los stakeholders el proceso de desarrollo
-* Participa activamente en las pruebas de usuario
-* Comunica el estado del equipo
 * Evaluar riesgos y costos
 * Establecer prioridades para las tareas a realizar
-* Reevaluar y reorganizar las prioridades en caso de ser necesario durante el proceso de desarrollo del proyecto
+* Revaluar y reorganizar las prioridades en caso de ser necesario durante el proceso de desarrollo del proyecto
+* Comunica el estado del equipo
 * Estar disponible para el equipo de desarrollo en todo momento para resolver dudas con respecto a las necesidades del cliente
 * Mantener al equipo enfocado en que el trabajo cumpla con la misión, la visión y los valores
 * Actualizar al cliente con la información del progreso en el desarrollo
 * Agendar juntas y demostraciones con cualquier stakeholder
+* Participa activamente en las pruebas de usuario
 
 
 ## Habilidades 
