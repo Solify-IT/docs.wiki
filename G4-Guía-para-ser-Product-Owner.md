@@ -1,42 +1,35 @@
-## ¿Que es el Product Owner?
+## ¿Qué es el Product Owner?
 
-El Product Owner (PO) es el representante del cliente en el equipo; es el encargado de asegurar que el proyecto a desarrollar cumpla con los requerimientos de los stakeholders. 
+El Product Owner (PO) es el representante del cliente en el equipo. A grandes rasgos, es aquel que se asegura de que el proyecto a desarrollar cumpla con las necesidades de los stakeholders. Es importante notar que el PO no se encarga de pasar todo lo que el cliente quiera como requerimientos a desarrollar para el equipo, en vez de eso, su tarea es asegurarse de que todo el equipo entienda la visión.
 
 ## Objetivos del PO
-1. Aprender a dirigir los proyectos.
-2. Alcanzar un mayor grado de confianza y seguridad al guiar los proyectos.
-3. Desarrollar las habilidades y competencias en Project Management.
+1. Asegurar la satisfacción del cliente
+2. Asignar prioridades basadas en riesgo y costo
 
 
 ## Responsabilidades
+* Evaluar riesgos y costos
 * Establecer prioridades para las tareas a realizar
-* Monitoreo del cumplimiento de los objetivos de todos los proyectos.
-* Definir fechas de plazo para las actividades por realizar.
-* Delegar responsabilidades a los miembros del equipo.
-* Supervisar las tareas delegadas.
-* Monitorear el control de desempeño del equipo.
-* Implementar cambios, soluciones o modificaciones en el plan de proyecto cuando sea necesario; y realizar la evaluación de los mismos.
-* Tomar decisiones a partir de las situaciones que se presenten en el Departamento.
+* Estar disponible para el equipo de desarrollo en todo momento para resolver dudas con respecto a las necesidades del cliente
 
 
  
 ## Habilidades 
-* Buena organización 
-* Comunicación 
-* Actitud positiva
-* Trabajo en equipo 
-* Empatía con los compañeros
+* Amabilidad
+* Comunicación efectiva
 * Liderazgo
-* Capacidad de delegar 
-* Atento 
+* Trabajo en equipo
+* Empatía
+* Capacidad de estimación
 
 ## Consejos
-* Aprender a decir NO 
-* Trabajar de manera colaborativa
-* Aprender a escuchar 
-* Inspira a tus equipos
-* Perder el miedo a equivocarse, de todo se aprende.
-* Ser transparente 
+* Es muy importante aprender a decir NO
+* Entiende profundamente el flujo de trabajo del cliente
+* Empatiza con el cliente y el resto de los stakeholders
+* Acércate con todos los que puedas para entablar una relación de entendimiento
+* Aprende a escuchar
+* No tengas miedo a equivocarte
+* Se transparente 
 
 
 ## Labores para con las personas
