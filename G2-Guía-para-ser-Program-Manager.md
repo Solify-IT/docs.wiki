@@ -1,6 +1,4 @@
-# Guía para ser PM
-
-## Qué es el PM
+## ¿Qué es el Program Manager?
 El rol de Program Manager principalmente apoya a los equipos para que trabajen de la mejor forma posible, colaborando mucho con los equipos de liderazgo de cada equipo y también con los miembros, remueve impedimentos y asegura el éxito de todos los proyectos.
 
 
