@@ -1,4 +1,4 @@
-# Guía de Team Leader
+# G6 Guía para ser Team Leader
 
 ## ¿Quién es el Team Leader?
   
