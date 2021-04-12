@@ -30,6 +30,7 @@
 * [G3 Guía para ser Planning Owner](https://github.com/Solify-IT/docs/wiki/G3-Gu%C3%ADa-para-ser-Planning-owner)
 * [G4 Guía para ser Product Owner](https://github.com/Solify-IT/docs/wiki/G4-Gu%C3%ADa-para-ser-Product-Owner)
 * [G5 Guía para ser Architecture Owner](https://github.com/Solify-IT/docs/wiki/G5-Gu%C3%ADa-para-ser-Architecture-Owner)
+* [G6 Guía para ser Team Leader](https://github.com/Solify-IT/docs/wiki/G6-Gu%C3%ADa-para-ser-Team-Leader)
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
