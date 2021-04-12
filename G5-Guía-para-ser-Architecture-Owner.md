@@ -1,4 +1,3 @@
-# Guía para ser Architecture Owner (AO)
 ## ¿Qué es el AO?
 El rol de Architecture Owner es guiar la creación y la evolución de la arquitectura de la solución del proyecto de un equipo. El Architecture Owner **no** es el único responsable de la arquitectura, pero si es responsable de liderar las discusiones técnicas que brindaran las alternativas que existen para la solución del proyecto. El AO debe tener conocimiento sobre patrones, frameworks, así como un sólido entendimiento del dominio de negocio de las soluciones construidas.
 
