@@ -1,0 +1,41 @@
+- [ ] Arquitectura: 
+    - [ ] Solo importar módulos o código de niveles inferiores de la arquitectura.
+    - [ ] Los archivos estan colocados en la carpeta donde corresponden
+    - [ ] Patrones de diseño son utilizados apropiadamente
+    - [ ] Usar inyección de dependencias con dependencias de niveles superiores.
+- [ ] Casos especiales y limites:
+    - [ ] El programa esta protegido de overflows, underflows, y condiciones fuera de limites.
+    - [ ] Todos los casos especiales son atendidos.
+    - [ ] Todas las condiciones "imposibles" son absolutamente imposibles.
+- [ ] Uso funcional:
+    - [ ] Todas las funciones, metodos y clases se entienden completamente.
+    - [ ] Todas las funciones, metodos y clases son utilizados correctamente.
+    - [ ] Todas las implementaciones de abstracciones o interfaces estan definidas.
+- [ ] Consideraciones del sistema:
+    - [ ] El programa no causa errores de límite de memoria.
+    - [ ] El programa no permite inyección SQL.
+    - [ ] El programa no revela informacion confidencial
+    - [ ] Llaves secretas son guardadas en variables de entorno y no en codigo.
+- [ ] Nombres:
+    - [ ] Todos los nombres de clases, variables, objetos, tipos e interfaces están en inglés.
+    - [ ] Todos los nombres de variables, objetos están en camelCase.
+    - [ ] Todos los nombres de clases, tipos e interfaces están en PascalCase.
+    - [ ] Ningún nombre es una sola letra. 
+    - [ ] Todos los nombres de tablas y campos de tablas están en snake_case.
+    - [ ] No se usan trailing o leading underscores. 
+    - [ ] El default export debe tener el mismo nombre del archivo en el que se encuentra escrito. 
+- [ ] Estandares:
+    - [ ] No usar "leading commas".
+    - [ ] Usar "trailing commas" adicionales en arreglos, objetos y parámetros de funciones.
+    - [ ] No duplicar imports.
+    - [ ] Declaraciones `import` deben ir hasta el inicio del documento.
+    - [ ] `import`s multilínea deberían estar identados como un arreglo o objeto multilíneas. 
+    - [ ] No usar constructores en blanco. 
+    - [ ] Se sigue el estándar [AirBnB](https://github.com/airbnb/javascript).
+- [ ] Llamadas:
+    - [ ] Cuando se llama una función asíncrona, siempre manejar un posible error.
+    - [ ] Usar spreads `...` para copiar arreglos u objetos. 
+- [ ] Strings:
+    - [ ] Usar comillas sencillas (`''`) para cadenas de texto.
+    - [ ] Usar comillas dobles (`""`) para cadenas de texto en props de React.
+    - [ ] Cuando se construyen cadenas con "parámetros", usar template strings.
