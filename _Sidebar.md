@@ -44,5 +44,5 @@
 ## Inspecciones de código
 
 * [Checklist de código departamental](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental)
-* 
+* [Historial de inspecciones](https://github.com/Solify-IT/docs/wiki/Historial-de-inspecciones-de-c%C3%B3digo)
 
