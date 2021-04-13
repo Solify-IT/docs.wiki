@@ -43,5 +43,6 @@
 
 ## Inspecciones de código
 
-[Checklist de código departamental](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental)
+* [Checklist de código departamental](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental)
+* 
 
