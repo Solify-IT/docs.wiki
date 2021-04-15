@@ -4,7 +4,7 @@
 
 ## Commits convencionales
 
-Para los proyectos dentro de Solify se utilizará el estándar de Commits Convencionales 1.0.0 debido a sus especificaciones ligeras, legibles, y por su encaje con la convencion de [Versionamiento Semantico](https://semver.org/). Además, la sintaxis de los commits convencionales nos da la oportunidad de generar Changelogs de forma automatizada.
+Para los proyectos dentro de Solify se utilizará el estándar de Commits Convencionales 1.0.0 debido a sus especificaciones ligeras, legibles, y por su encaje con la convención de [Versionamiento Semántico](https://semver.org/). Además, la sintaxis de los commits convencionales nos da la oportunidad de generar Changelogs de forma automatizada.
 
 
 ### Formatos de un commit convencional:
