@@ -1,4 +1,3 @@
-# Guia - Uso de Google Calendar de Solify
 
 ## Objetivos
 * Visualizar los horarios disponibles de todos los miembros del equipo.
