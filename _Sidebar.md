@@ -32,6 +32,7 @@
 * [G5 Guía para ser Architecture Owner](https://github.com/Solify-IT/docs/wiki/G5-Gu%C3%ADa-para-ser-Architecture-Owner)
 * [G6 Guía para ser Team Leader](https://github.com/Solify-IT/docs/wiki/G6-Gu%C3%ADa-para-ser-Team-Leader)
 * [G7 Guía de convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-de-convenci%C3%B3n-de-commits)
+* [G08 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G08-Propuestas-de-mejora-continua)
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
