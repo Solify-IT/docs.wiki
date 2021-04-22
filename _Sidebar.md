@@ -34,6 +34,9 @@
 * [G7 Guía de convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-de-convenci%C3%B3n-de-commits)
 * [G08 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G08-Propuestas-de-mejora-continua)
 
+## Checklists
+* [Checklist de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Checklist-de-procesos)
+
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
 * [RE02 Reportes de control de tiempo](https://drive.google.com/drive/u/0/folders/13mFtArgzKB4AsKdUU8UagVPfflGuJdoZ) 
