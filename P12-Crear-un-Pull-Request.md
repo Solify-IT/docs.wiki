@@ -25,8 +25,7 @@
     <tr>
       <td rowspan=6>Creación del PR</td>
       <td>
-        Asigna un nombre al PR, siguiendo el siguiente formato
-        `<feat|fix|cualquier prefijo aceptado por <a href="https://www.conventionalcommits.org/en/v1.0.0/">CC<a>>/<jira ticket ID>/<nombre del cambio>`. Este formato permite tener un versionamiento semántico. 
+        Asigna un nombre al PR, siguiendo el siguiente formato <a href="https://www.conventionalcommits.org/en/v1.0.0/">CC<a>. Este formato permite tener un versionamiento semántico. 
       </td>
       <td rowspan=8>Desarrollador asignado del cambio</td>
       <td>VER1.1, CM2.1</td>
