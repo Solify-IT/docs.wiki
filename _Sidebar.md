@@ -35,7 +35,7 @@
 * [G08 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G08-Propuestas-de-mejora-continua)
 
 ## Checklists
-* [Checklist de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Checklist-de-procesos)
+* [CL1 Checklist de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Checklist-de-procesos)
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
