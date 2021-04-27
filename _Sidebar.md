@@ -45,7 +45,7 @@
 
 ## Plantillas
 
-* [PL0 Plantilla para procesos](https://github.com/Solify-IT/docs/wiki/P00---Plantilla-para-procesos)
+* [PL0 Plantilla para procesos](https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos)
 * [PL1 Checklist fase de inicio](https://github.com/Solify-IT/docs/wiki/PL1-Checklist-fase-de-inicio)
 
 ## Inspecciones de código
