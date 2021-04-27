@@ -1,5 +1,4 @@
 
-
 ## Descripción
 Esta guía existe con el propósito de establecer lineamientos a seguir para proponer mejoras a la forma de trabajo. Puede referirse a esta guía para mejora de:
 - Procesos
@@ -9,17 +8,17 @@ Esta guía existe con el propósito de establecer lineamientos a seguir para pro
 
 
 ## Objetivos
-  1. Mejorar continuamente la forma en que se llevan acabo las actividades del departamento
+  * Mejorar continuamente la forma en que se llevan acabo las actividades del departamento
 
 
 ## Involucrados
-  1. Dueño de la propuesta
-  2. SEPG
-  3. Quality Owners
+  * Dueño de la propuesta
+  * SEPG
+  * Quality Owners
 
 
 ## Entradas
-  1. Issue de propuesta
+  * Issue de propuesta
 
 
 ## Pasos
