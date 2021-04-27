@@ -32,7 +32,7 @@
 * [G4 Guía para ser Product Owner](https://github.com/Solify-IT/docs/wiki/G4-Gu%C3%ADa-para-ser-Product-Owner)
 * [G5 Guía para ser Architecture Owner](https://github.com/Solify-IT/docs/wiki/G5-Gu%C3%ADa-para-ser-Architecture-Owner)
 * [G6 Guía para ser Team Leader](https://github.com/Solify-IT/docs/wiki/G6-Gu%C3%ADa-para-ser-Team-Leader)
-* [G7 Guía de convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-de-convenci%C3%B3n-de-commits)
+* [G7 Convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Convención-de-commits)
 * [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua)
 
 ## Checklists
