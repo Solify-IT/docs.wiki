@@ -36,6 +36,7 @@
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
+* [CL2 Revisión de guías](https://github.com/Solify-IT/docs/wiki/CL2-Revisión-de-gu%C3%ADas)
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
