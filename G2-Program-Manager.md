@@ -39,7 +39,7 @@ El rol de Program Manager (PM) principalmente apoya a los equipos para que traba
 * Trabajar de manera colaborativa
 * Aprender a escuchar 
 * Inspira a tus equipos
-* Perder el miedo a equivocarse, de todo se aprende.
+* Perder el miedo a equivocarse, de todo se aprende
 * Ser transparente 
 
 
