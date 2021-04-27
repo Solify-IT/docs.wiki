@@ -58,5 +58,5 @@ Para mantener la integridad y la consistencia dentro de los repositorios del dep
 
 
 ## Referencias
-1. [Commits Convencionales](https://www.conventionalcommits.org/es/v1.0.0-beta.3/)
-1. [Versionamiento Semantico](https://semver.org/)
+* [Commits Convencionales](https://www.conventionalcommits.org/es/v1.0.0-beta.3/)
+* [Versionamiento Semantico](https://semver.org/)
