@@ -30,7 +30,7 @@
 * [G2 Guía para ser Program Manager](https://github.com/Solify-IT/docs/wiki/G2-Gu%C3%ADa-para-ser-Program-Manager)
 * [G3 Guía para ser Planning Owner](https://github.com/Solify-IT/docs/wiki/G3-Gu%C3%ADa-para-ser-Planning-owner)
 * [G4 Guía para ser Product Owner](https://github.com/Solify-IT/docs/wiki/G4-Gu%C3%ADa-para-ser-Product-Owner)
-* [G5 Guía para ser Architecture Owner](https://github.com/Solify-IT/docs/wiki/G5-Gu%C3%ADa-para-ser-Architecture-Owner)
+* [G5 Architecture Owner](https://github.com/Solify-IT/docs/wiki/G5-Architecture-Owner)
 * [G6 Team Leader](https://github.com/Solify-IT/docs/wiki/G6-Team-Leader)
 * [G7 Convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Convención-de-commits)
 * [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua)
