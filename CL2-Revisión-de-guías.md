@@ -9,7 +9,7 @@
 
 - [ ] Se puede agregar el apartado opcional de "Descripción" en el cual se da una breve descripción de la guía propuesta; dicho apartado se encuentra antes del apartado de objetivos.
 
-- [ ] En caso de ser una guía que propone mejora continua, esta sigue las especificaciones que describe la [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G08-Propuestas-de-mejora-continua).
+- [ ] En caso de ser una guía que propone mejora continua, esta sigue las especificaciones que describe la [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua).
 
 - [ ] El contenido de la guía es apropiado y cumple correctamente con los objetivos establecidos en el apartado de "Objetivos" de la misma.
 
