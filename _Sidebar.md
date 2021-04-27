@@ -26,7 +26,7 @@
 
 
 ## Guías
-* [G1 Uso de Google Calendar de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Google-Calendar-de-Solify)
+* [G1 Uso de Calendario de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
 * [G2 Program Manager](https://github.com/Solify-IT/docs/wiki/G2-Program-Manager)
 * [G3 Planning Owner](https://github.com/Solify-IT/docs/wiki/G3-Planning-owner)
 * [G4 Product Owner](https://github.com/Solify-IT/docs/wiki/G4-Product-Owner)
