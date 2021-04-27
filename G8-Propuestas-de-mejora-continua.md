@@ -28,3 +28,9 @@ Esta guía existe con el propósito de establecer lineamientos a seguir para pro
   4. Esperar comentarios o aprobación de personas encargadas de la revisión
   5. Si existen propuestas de cambios, hacer los correspondientes y solicitar revisión de nuevo hasta obtener aprobación final
   6. Como Quality Owners, verificar e integrar a Wiki, cerrar issue
+
+## Revisión
+En caso de que la propuesta que se está realizando sea para un proceso o una guía, favor de consultar las checklists respectivas para asegurarse de que se siga el estándar de documentación de Solify.
+
+* [Checklist para revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
+* [Checklist para revisión de guías](https://github.com/Solify-IT/docs/wiki/CL2-Revisión-de-gu%C3%ADas)
