@@ -1,13 +1,16 @@
+## Objetivos
+
+* Describir las cualidades y responsabilidades que deberá adoptar la persona que ocupe el rol de Team Leader.
+
 ## ¿Quién es el Team Leader?
   
-
-Un *Team Leader* es aquel que crea y mantiene las condiciones que permiten al equipo tener éxito. También, practica como un agile coach, ya que ayuda a mantener al equipo centrado en la entrega de trabajo y en cumplir el objetivo de la iteración. Se encarga de eliminar cualquier obstáculo para el cumplimiento de tareas. Busca el bienestar del equipo, buscando así el éxito del proyecto.
+Un *Team Leader* es aquel que crea y mantiene las condiciones que permiten al equipo tener éxito. También, ejerce como un agile coach, ya que ayuda a mantener al equipo centrado en la entrega de trabajo y en cumplir el objetivo de la iteración. Se encarga de eliminar cualquier obstáculo para el cumplimiento de tareas. Busca el bienestar del equipo, y con él, el éxito del proyecto.
 
 ## Cualidades Importantes
 
 -   *Comunicación*: La comunicación es sumamente importante para el rol, el poder comunicar efectivamente las ideas a los miembros del equipo y departamento es crucial para el rol.
     
--   *Planeación*: Aún si la planeación de todas las actividades del equipo no queda completamente en las manos del líder, éste debe hacerse responsable de la planeación de las juntas diarias, de actividades en equipo, y parcialmente las actividades y objetivos de iteraciones.
+-   *Planeación*: Aún cuando la planeación de todas las actividades del equipo no queda completamente en las manos del líder, éste debe hacerse responsable de la planeación de las juntas diarias, de actividades en equipo, y parcialmente las actividades y objetivos de iteraciones.
     
 -   *Dirección*: Se debe recordar que el rol de líder se diferencia de un puesto de jefe, es importante poder dirigir y encaminar el equipo en sus actividades y tareas. Se debe tener pendiente la delegación de las tareas y hacer a los miembros del equipo responsables por ellas.
   
