@@ -97,5 +97,3 @@
   * Posible aprobación de PR.
   * Posibles cambios solicitados al PR. 
   * Posibles nuevas entradas al Defect Log.
-
-## Referencias
