@@ -1,11 +1,15 @@
+## Objetivos
+
+* Describir las cualidades y responsabilidades que deberá adoptar la persona que ocupe el rol de Product Owner.
+
 ## ¿Qué es el Product Owner?
 
 El Product Owner (PO) es el representante de los stakeholders en el equipo y del equipo para los demás stakeholders. A grandes rasgos, es aquel que se asegura de que el proyecto a desarrollar cumpla con las necesidades de los stakeholders. Es importante notar que el PO no se encarga de pasar todo lo que el cliente quiera como requerimientos a desarrollar para el equipo, en vez de eso, su tarea es asegurarse de que todo el equipo entienda la visión.
 
 
 ## Objetivos del PO
-1. Asegurar la satisfacción del cliente
-2. Asignar prioridades basadas en riesgo y costo
+* Asegurar la satisfacción del cliente
+* Asignar prioridades basadas en riesgo y costo
 
 
 ## Responsabilidades
