@@ -1,11 +1,14 @@
+## Objetivos
+* Describir las cualidades y responsabilidades que deberá adoptar la persona que ocupe el rol de Product Owner.
+
 ## ¿Qué es el Program Manager?
-El rol de Program Manager principalmente apoya a los equipos para que trabajen de la mejor forma posible, colaborando mucho con los equipos de liderazgo de cada equipo y también con los miembros, remueve impedimentos y asegura el éxito de todos los proyectos.
+El rol de Program Manager (PM) principalmente apoya a los equipos para que trabajen de la mejor forma posible, colaborando mucho con los equipos de liderazgo de cada equipo y también con los miembros, remueve impedimentos y asegura el éxito de todos los proyectos.
 
 
-## Objetivos de ser PM
-1. Aprender a dirigir los proyectos.
-2. Alcanzar un mayor grado de confianza y seguridad al guiar los proyectos.
-3. Desarrollar las habilidades y competencias en Project Management.
+## Objetivos de un PM
+* Aprender a dirigir los proyectos.
+* Alcanzar un mayor grado de confianza y seguridad al guiar los proyectos.
+* Desarrollar las habilidades y competencias en Project Management.
 
 
 ## Responsabilidades
@@ -40,13 +43,13 @@ El rol de Program Manager principalmente apoya a los equipos para que trabajen d
 * Ser transparente 
 
 
-## Labores para con las personas
+## Labores con las personas
 * Conocer a cada una de las personas que forman parte del equipo de trabajo.
 * Identificar las habilidades de cada miembro.
 * Potenciar las competencias de cada uno.
 * Empoderar al departamento de amigos Solify.
 
-## Labores para con el departamento
+## Labores con el departamento
 * Llevar al equipo a trabajar por los mismos objetivos.
 * Cuidar y velar por la misión, visión y valores del departamento.
 * Generar un ambiente de trabajo de confianza.
@@ -57,7 +60,7 @@ El rol de Program Manager principalmente apoya a los equipos para que trabajen d
 * Comunicar el estado de los proyectos y el departamento a los consultores.
 * Organizar y planificar las juntas del departamento.
 
-## Labores para con los equipos
+## Labores con los equipos
 * Brindar las herramientas necesarias para sus actividades.
 * Dar seguimiento y monitorear el estado del proyecto.
 * Generar propuestas de mejora en la forma de trabajo.
