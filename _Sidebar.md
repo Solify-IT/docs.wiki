@@ -34,7 +34,7 @@
 * [G6 Team Leader](https://github.com/Solify-IT/docs/wiki/G6-Team-Leader)
 * [G7 Convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Convención-de-commits)
 * [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua)
-
+* [G9 Escribir una descripción de Pull Request](https://github.com/Solify-IT/docs/wiki/G9-Escribir-una-descripci%C3%B3n-de-Pull-Request)
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
 * [CL2 Revisión de guías](https://github.com/Solify-IT/docs/wiki/CL2-Revisión-de-gu%C3%ADas)
