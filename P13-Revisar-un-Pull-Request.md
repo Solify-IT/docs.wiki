@@ -2,6 +2,7 @@
 ## Objetivos
 
   * Verificar y validar los cambios del Pull Request (PR).
+  * Medir el estado de calidad del código que se quiere incorporar a través de defectos.
 
 ## Involucrados
   * Revisores del PR (miembros del equipo).
