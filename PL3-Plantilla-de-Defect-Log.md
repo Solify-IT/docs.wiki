@@ -1,0 +1,1 @@
+La plantilla está en Google Sheets, lo puedes encontrar en este enlace: https://docs.google.com/spreadsheets/d/1SYrfKhYIPDNIXDsgOz8nPtHheUVgPpZaMkgo7x1oqyk/edit?usp=sharing
