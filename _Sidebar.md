@@ -39,6 +39,7 @@
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
 * [CL2 Revisión de guías](https://github.com/Solify-IT/docs/wiki/CL2-Revisión-de-gu%C3%ADas)
+* [CL3 Revisión de código](https://github.com/Solify-IT/docs/wiki/Checklist-de-código-departamental)
 
 ## Recursos generales
 * [RE01 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE01-Recursos-educativos) 
@@ -51,6 +52,5 @@
 
 ## Inspecciones de código
 
-* [Checklist de código departamental](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental)
 * [Historial de inspecciones](https://github.com/Solify-IT/docs/wiki/Historial-de-inspecciones-de-c%C3%B3digo)
 
