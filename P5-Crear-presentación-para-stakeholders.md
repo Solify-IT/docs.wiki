@@ -2,19 +2,19 @@
 
 ## Objetivos
 
-  1. Preparar material para mostrar el estado actual de un proyecto
-  2. Establecer el formato de las presentaciones del departamento
+  * Preparar material para mostrar el estado actual de un proyecto
+  * Establecer el formato de las presentaciones del departamento
 
 ## Involucrados
-  1. Presentadores
-  2. Miembros del equipo
-  4. Encargados de diseño
+  * Presentadores
+  * Miembros del equipo
+  * Encargados de diseño
 
 ## Entradas
 
-  1. Estado actual del proyecto a presentar
-  4. Cita agendada con los stakeholders
-  5. Plantilla de presentaciones de Solify
+  * Estado actual del proyecto a presentar
+  * Cita agendada con los stakeholders
+  * Plantilla de presentaciones de Solify
   
 
 ## Etapas y descripciones
@@ -84,7 +84,6 @@
 
 ## Salidas
 
-  1. Presentación completa y practicada
+  * Presentación completa y practicada
   
 
-## Referencias
