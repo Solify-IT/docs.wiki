@@ -1,16 +1,16 @@
 
 ## Objetivos
 
-  1. Tener una lista con los items de trabajo de un proyecto 
-  2. Conocer a un mayor detalle los requisitos de un proyecto
+  * Tener una lista con los items de trabajo de un proyecto 
+  * Conocer a un mayor detalle los requisitos de un proyecto
 
 ## Involucrados
-  1. Todos los miembros del equipo de trabajo
+  * Todos los miembros del equipo de trabajo
 
 ## Entradas
 
-  1. Lista de necesidades del socio formador
-  2. WBS
+  * Lista de necesidades del socio formador
+  * WBS
 
 ## Etapas y descripciones
 
@@ -56,6 +56,5 @@
 
 ## Salidas
 
-  1. Una lista de items de trabajo priorizada
+  * Una lista de items de trabajo priorizada
 
-## Referencias
