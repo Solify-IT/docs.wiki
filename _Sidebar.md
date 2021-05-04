@@ -16,7 +16,7 @@
 * [P04 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P04---Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
 * [P05 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentación-para-stakeholders)
 * [P06 Resolver conflictos](https://github.com/Solify-IT/docs/wiki/P06-Resolver-conflictos)
-* [P07 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P07-Planificar-Iteración)
+* [P7 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P7-Planificar-Iteración)
 * [P8 Conducir juntas de coordinación](https://github.com/Solify-IT/docs/wiki/P8-Conducir-juntas-de-coordinación)
 * [P9 Definir historias de usuario](https://github.com/Solify-IT/docs/wiki/P9-Definir-historias-de-usuario)
 * [P10 Generar o alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Generar-o-alimentar-una-lista-de-items-de-trabajo)
