@@ -2,19 +2,19 @@
 
 ## Objetivos
 
-  1. Generar un plan de liberaciones para el proyecto
+  * Generar un plan de liberaciones para el proyecto
 
 ## Involucrados
-  1. Product Owner
-  2. Architecture Owner
-  3. Team Leader
-  4. Opcional: los otros miembros del equipo
+  * Product Owner
+  * Architecture Owner
+  * Team Leader
+  * Opcional: los otros miembros del equipo
 
 ## Entradas
 
-  1. Necesidades de un socio formador
-  2. Una fecha estimada de entrega final de proyecto
-  3. Forma de trabajo del equipo con respecto a las iteraciones de construcción
+  * Necesidades de un socio formador
+  * Una fecha estimada de entrega final de proyecto
+  * Forma de trabajo del equipo con respecto a las iteraciones de construcción
 
 ## Etapas y descripciones
 
@@ -61,6 +61,5 @@
 
 ## Salidas
 
-  1. Plan de liberaciones terminado
+  * Plan de liberaciones terminado
 
-## Referencias
