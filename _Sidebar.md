@@ -10,7 +10,7 @@
 
 ## Procesos
 
-* [P01 Definir forma de trabajo (WoW)](https://github.com/Solify-IT/docs/wiki/P01---Definir-forma-de-trabajo-(WoW))
+* [P1 Definir forma de trabajo (WoW)](https://github.com/Solify-IT/docs/wiki/P1-Definir-forma-de-trabajo-(WoW))
 * [P2 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P2-Realizar-juntas-con-socios-formadores)
 * [P3 Tomar decisiones](https://github.com/Solify-IT/docs/wiki/P3-Tomar-decisiones)
 * [P4 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P4-Reportar-falta-al-código-de-ética)
