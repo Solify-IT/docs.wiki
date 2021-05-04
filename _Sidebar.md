@@ -12,7 +12,7 @@
 
 * [P01 Definir forma de trabajo (WoW)](https://github.com/Solify-IT/docs/wiki/P01---Definir-forma-de-trabajo-(WoW))
 * [P02 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P02---Realizar-juntas-con-socios-formadores)
-* [P03 Tomar decisiones](https://github.com/Solify-IT/docs/wiki/P03---Tomar-decisiones)
+* [P3 Tomar decisiones](https://github.com/Solify-IT/docs/wiki/P3-Tomar-decisiones)
 * [P4 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P4-Reportar-falta-al-código-de-ética)
 * [P5 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P5-Crear-presentación-para-stakeholders)
 * [P6 Resolver conflictos](https://github.com/Solify-IT/docs/wiki/P6-Resolver-conflictos)
