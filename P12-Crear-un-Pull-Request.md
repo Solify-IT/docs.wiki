@@ -1,14 +1,14 @@
 ## Objetivos
 
-  1. Crear una solicitud de incorporación de código entendible por humanos y máquinas. 
+  * Crear una solicitud de incorporación de código entendible por humanos y máquinas. 
 
 ## Involucrados
-  1. Todo el equipo de desarrollo
+  * Todo el equipo de desarrollo
 
 ## Entradas
 
-  1. Cambios en el código
-  2. Necesidad de revisión de código. 
+  * Cambios en el código
+  * Necesidad de revisión de código. 
 
 ## Etapas y descripciones
 
@@ -65,8 +65,8 @@
 
 ## Salidas
 
-  1. Pull Request completo
-  2. Entorno de pruebas (ya sea en la nube o local). 
+  * Pull Request completo
+  * Entorno de pruebas (ya sea en la nube o local). 
 
 ## Referencias
 [Conventional Commits V1.0.0 (CC)][1]
