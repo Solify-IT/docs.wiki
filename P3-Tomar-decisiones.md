@@ -2,19 +2,19 @@
 
 ## Objetivos
 
-  1. Reunirnos para resolver discusiones y soluciones a cualquier situación o problemas
-  2. Delegar tareas para cumplir requisitos, trabajo y problemas
-  3. Aclarar algún tema interno
+  * Reunirnos para resolver discusiones y soluciones a cualquier situación o problemas
+  * Delegar tareas para cumplir requisitos, trabajo y problemas
+  * Aclarar algún tema interno
 
 ## Involucrados
 
-  1. Equipo
-  3. Socios formadores
+  * Equipo
+  * Socios formadores
 
 ## Entradas
 
-  1. Actividad a resolver en equipo
-  2. Tareas pendientes
+  * Actividad a resolver en equipo
+  * Tareas pendientes
 
 ## Etapas y descripciones
 
@@ -72,6 +72,4 @@
 
 ## Salidas
 
-  1. Se llegó a un acuerdo para la solución
-
-## Referencias
+  * Se llegó a un acuerdo para la solución
