@@ -14,7 +14,7 @@
 * [P02 Realizar juntas con socios formadores](https://github.com/Solify-IT/docs/wiki/P02---Realizar-juntas-con-socios-formadores)
 * [P03 Tomar decisiones](https://github.com/Solify-IT/docs/wiki/P03---Tomar-decisiones)
 * [P04 Reportar falta al código de ética](https://github.com/Solify-IT/docs/wiki/P04---Reportar-falta-al-c%C3%B3digo-de-%C3%A9tica)
-* [P05 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P05-Crear-presentación-para-stakeholders)
+* [P5 Crear presentación para stakeholders](https://github.com/Solify-IT/docs/wiki/P5-Crear-presentación-para-stakeholders)
 * [P6 Resolver conflictos](https://github.com/Solify-IT/docs/wiki/P6-Resolver-conflictos)
 * [P7 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P7-Planificar-Iteración)
 * [P8 Conducir juntas de coordinación](https://github.com/Solify-IT/docs/wiki/P8-Conducir-juntas-de-coordinación)
