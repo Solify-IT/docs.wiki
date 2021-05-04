@@ -2,16 +2,16 @@
 
 ## Objetivos
 
-  1. Adoptar prácticas que permitan lograr nuestros objetivos
-  2. Mejorar la forma de trabajo
+  * Adoptar prácticas que permitan lograr nuestros objetivos
+  * Mejorar la forma de trabajo
 
 ## Involucrados
-  1. Miembros del equipo
+  * Miembros del equipo
  
 ## Entradas
 
-  1. Actividad/necesidad 
-  2. Área de oportunidad 
+  * Actividad/necesidad 
+  * Área de oportunidad 
 
 ## Etapas y descripciones
 
@@ -64,6 +64,4 @@
 
 ## Salidas
 
-  1. Una nueva propuesta de mejora en la forma de trabajo
-
-## Referencias
+  * Una nueva propuesta de mejora en la forma de trabajo
