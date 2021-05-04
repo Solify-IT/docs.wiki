@@ -1,15 +1,15 @@
 
 ## Objetivos
 
-  1. Mantener un ambiente de tranquilidad y amistad en el departamento
-  2. Fortalecer la relación entre miembros del equipo involucrados en el conflicto
+  * Mantener un ambiente de tranquilidad y amistad en el departamento
+  * Fortalecer la relación entre miembros del equipo involucrados en el conflicto
 
 ## Involucrados
-  1. Miembro del departamento involucrado
-  2. Persona del conflicto
+  * Miembro del departamento involucrado
+  * Persona del conflicto
 
 ## Entradas
-  1. Conflicto
+  * Conflicto
 
 ## Etapas y descripciones
 
@@ -54,6 +54,6 @@
 
 ## Salidas
 
-  1. Resolución del conflicto
+  * Resolución del conflicto
 
 
