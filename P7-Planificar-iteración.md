@@ -1,16 +1,16 @@
 ## Objetivos
 
-  1. Establecer y mantener planes que definan las actividades de la iteración
+  * Establecer y mantener planes que definan las actividades de la iteración
 
 ## Involucrados
-  1. Team members
-  2. Product Owner
-  3. Architecture Owner
-  4. Team Leader
-  5. Planning Owner (si aplica)
+  * Team members
+  * Product Owner
+  * Architecture Owner
+  * Team Leader
+  * Planning Owner (si aplica)
 
 ## Entradas
-  1. Ítems de trabajo
+  * Ítems de trabajo
 
 ## Etapas y descripciones
 
@@ -73,5 +73,5 @@
 
 ## Salidas
 
-  1. Plan de la iteración
-  2. Sanity check
+  * Plan de la iteración
+  * Sanity check
