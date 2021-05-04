@@ -1,16 +1,16 @@
 ## Objetivos
 
-  1. Definir el qué, quiénes y para qué de los requerimientos del proyecto
+  * Definir el qué, quiénes y para qué de los requerimientos del proyecto
 
 ## Involucrados
-  1. Team Leader
-  2. Product Owner
-  3. Architecture Owner
-  4. Team Member(s)
+  * Team Leader
+  * Product Owner
+  * Architecture Owner
+  * Team Member(s)
 
 ## Entradas
 
-  1. Requerimientos del proyecto
+  * Requerimientos del proyecto
 
 
 ## Etapas y descripciones
@@ -59,7 +59,4 @@
 
 ## Salidas
 
-  1. Declaraciones de requerimientos del proyecto con actores, acción y finalidad
-
-## Referencias
-
+  * Declaraciones de requerimientos del proyecto con actores, acción y finalidad
