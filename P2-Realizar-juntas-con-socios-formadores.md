@@ -3,20 +3,20 @@
 
 ## Objetivos
 
-  1. Llevar a cabo una reunión entre socios formadores y el departamento
-  2. Llegar a un acuerdo con los socios formadores
-  3. Presentar avances
-  4. Resolver dudas
+  * Llevar a cabo una reunión entre socios formadores y el departamento
+  * Llegar a un acuerdo con los socios formadores
+  * Presentar avances
+  * Resolver dudas
 
 ## Involucrados 
- 1. Socios Formadores
- 2. Equipo
+ * Socios Formadores
+ * Equipo
 
 ## Entradas
 
-  1. Necesidad del departamento o del socio formador a resolver
-  2. Integrantes del departamento
-  3. Socios formadores
+  * Necesidad del departamento o del socio formador a resolver
+  * Integrantes del departamento
+  * Socios formadores
 
 ## Etapas y descripciones
 
@@ -70,7 +70,5 @@
 
 ## Salidas
 
-  1. Minuta de reunión
-  2. Próxima reunión agendada
-
-## Referencias
+  * Minuta de reunión
+  * Próxima reunión agendada
