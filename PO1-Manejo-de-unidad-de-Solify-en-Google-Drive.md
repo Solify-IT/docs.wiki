@@ -8,6 +8,6 @@
 2. Para agregar archivos nuevos a la unidad, hacerlo dentro del directorio apropiado. Para saber en cuál corresponde el archivo nuevo, consultar la [Guía de Manejo de Google Drive](faltaTerminarGuia)
 3. Evitar mover archivos de sus respectivas carpetas en la unidad, a menos que este se encuentre fuera de aquella que indica la estructura en la guía anteriormente mencionada.
 
-## Enlaces externos
+## Enlaces
 
 [G# Manejo de Google Drive](faltaTerminarGuía)
