@@ -35,6 +35,7 @@
 * [G7 Convención de commits](https://github.com/Solify-IT/docs/wiki/G7-Convención-de-commits)
 * [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua)
 * [G9 Descripción de Pull Request](https://github.com/Solify-IT/docs/wiki/G9-Descripci%C3%B3n-de-Pull-Request)
+* [G11 Guía de ambiente Windows](https://github.com/Solify-IT/docs/wiki/G11-Gu%C3%ADa-de-ambiente-Windows)
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
