@@ -1,9 +1,8 @@
 # Wiki
 
 * [Home](https://github.com/Solify-IT/docs/wiki)
-## Políticas
 
-* [Políticas](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
+## Políticas
 * [PO1 Manejo de unidad de Solify en Google Drive](https://github.com/Solify-IT/docs/wiki/PO1-Manejo-de-unidad-de-Solify-en-Google-Drive)
 
 ## Ética
