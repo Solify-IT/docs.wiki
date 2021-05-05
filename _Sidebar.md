@@ -4,6 +4,7 @@
 ## Políticas
 
 * [Políticas](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
+* [PO1 Manejo de Google Drive](https://github.com/Solify-IT/docs/wiki/PO1-Manejo-de-Google-Drive)
 
 ## Ética
 * [Código de Ética](https://drive.google.com/file/d/1c7z5rHN5rwLAT8tL74jsHMQQBJlrXi3e/view?usp=sharing)
