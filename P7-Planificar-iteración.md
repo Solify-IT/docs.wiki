@@ -28,15 +28,15 @@
       <td>Disponibilidad de Equipo</td>
       <td>Compartir la cantidad de horas disponibles para trabajar en el proyecto.</td>
       <td>Miembro del departamento involucrado</td>
-      <td rowspan=10>PP, PMC, RA, RM</td>
+      <td rowspan=11>PP, PMC, RA, RM</td>
     </tr>
     <tr>
-      <td rowspan=6>Definición de Ítem de Trabajo</td>
-      <td>Seleccionar un ítem de trabajo.</td>
+      <td rowspan=7>Definición de Elemento de Trabajo</td>
+      <td>Seleccionar un elemento de trabajo.</td>
       <td>Product Owner</td>
    </tr>
       <tr>
-	      <td>Obtener los detalles del ítem de trabajo.</td>
+	      <td>Obtener los detalles del elemento de trabajo.</td>
 	      <td>Product Owner</td>
 	   </tr>
     <tr>
@@ -44,11 +44,15 @@
       <td>Miembros del equipo</td>
    </tr>
     <tr>
-      <td>Descomponer el ítem de trabajo en tareas.</td>
+      <td>Descomponer el elemento de trabajo en tareas.</td>
       <td>Miembros del equipo</td>
    </tr>
     <tr>
-      <td>Enrolarse en las tareas.</td>
+      <td>Asignar responsable del cumplimiento del elemento de trabajo</td>
+      <td>Miembros del equipo</td>
+   </tr>
+    <tr>
+      <td>Agregar elemento de trabajo a la pila de tareas</td>
       <td>Miembros del equipo</td>
    </tr>
     <tr>
@@ -61,7 +65,7 @@
     <td>Miembros del equipo</td>
   </tr>
     <tr>
-      <td>Los miembros del equipo deben enrolarse (de manera voluntaria) en las 	tareas</td>
+      <td>Asignar de manera voluntaria una tarea a cada miembro para ser encargados de desarrollarla</td>
       <td>Miembro del departamento involucrado</td>
    </tr>
     <tr>
@@ -74,4 +78,5 @@
 ## Salidas
 
   * Plan de la iteración
+  * Pila de tareas
   * Sanity check
