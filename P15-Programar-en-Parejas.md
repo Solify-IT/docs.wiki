@@ -1,14 +1,14 @@
 ## Objetivos
 
-  1. Facilitar la transmisión de habilidades, conocimientos y técnicas.
-  2. Mejorar la calidad del código.
+  * Facilitar la transmisión de habilidades, conocimientos y técnicas.
+  * Mejorar la calidad del código.
 
 ## Involucrados
-  1. Team Members.
+  * Team Members
 
 ## Entradas
 
-  1. User Story a desarrollar. 
+  * User Story a desarrollar
 
 ## Etapas y descripciones
 
@@ -66,10 +66,10 @@
 
 ## Salidas
 
-  1. Funcionalidad completa de la User Story (Código)
-  2. Pruebas
-  3. Defect log actualizado 
+  * Funcionalidad completa de la User Story (Código)
+  * Pruebas
+  * Defect log actualizado 
 
 
 ## Referencias
-1. [Técnica de Pomodoro](https://github.com/Solify-IT/psyche-ing/wiki/Guia-para-el-manejo-del-tiempo-de-desarrollo)
+* [Técnica de Pomodoro](https://github.com/Solify-IT/psyche-ing/wiki/Guia-para-el-manejo-del-tiempo-de-desarrollo)
