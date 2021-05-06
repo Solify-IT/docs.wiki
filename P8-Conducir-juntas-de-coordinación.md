@@ -53,12 +53,12 @@
     <tr>
       <td>Actualizar Tabla de Valor Ganado ingresando los datos correspondientes de cada tarea. 
 </td>
-      <td>PP3.2, M&A2.3</td>
+      <td>PP3.2, M&A2.3, PMC 1.4</td>
     </tr>
        <tr>
       <td>Verificar que los valores de SPI y CPI no estén fuera de los valores normales, si sí seguir proceso para replanear tareas de la iteración. 
       </td>
-      <td>PP3.2, M&A2.2</td>
+      <td>PP3.2, M&A2.2, PMC 1.4</td>
     </tr>
 
   </tbody>
