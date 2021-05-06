@@ -74,5 +74,5 @@
   1. Matriz de Riesgos y planes de mitigación y contingencia.
 
 ## Referencias
-[Guía de plan de gestión de riesgos](https://github.com/Solify-IT/docs/wiki/Plan-de-Gesti%C3%B3n-de-Riesgos)
-[Plantilla de Matriz](https://docs.google.com/spreadsheets/d/1r24sFOnDGjIt0TvR-WsYcckXOIqTnW4pbiQfAV7dN-0/edit#gid=0)
+* [Guía de plan de gestión de riesgos](https://github.com/Solify-IT/docs/wiki/Plan-de-Gesti%C3%B3n-de-Riesgos)
+* [Plantilla de Matriz](https://docs.google.com/spreadsheets/d/1r24sFOnDGjIt0TvR-WsYcckXOIqTnW4pbiQfAV7dN-0/edit#gid=0)
