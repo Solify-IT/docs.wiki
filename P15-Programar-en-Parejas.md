@@ -35,7 +35,7 @@
     </tr>
     <tr>
      <td rowspan=4> Ejecución </td>
-     <td> Un miembro del equipo comienza con la programación, el otro dicta lo que se espera del código y registra los defectos en el defect log </td>
+     <td> Un miembro del equipo comienza con la programación, el otro dicta lo que se espera del código </td>
      <td> Team Member</td>
      <td> TS 3.1 </td>
     </tr>
