@@ -24,7 +24,7 @@
 * [P12 Crear un Pull Request](https://github.com/Solify-IT/docs/wiki/P12-Crear-un-Pull-Request)
 * [P13 Revisar un Pull Request](https://github.com/Solify-IT/docs/wiki/P13-Revisar-un-Pull-Request)
 * [P14 Monitorear Riesgos](https://github.com/Solify-IT/docs/wiki/P14-Monitorear-Riesgos)
-* [P15 Programar en Parejas](https://github.com/Solify-IT/psyche-ing/wiki/P15-Programar-en-Parejas)
+* [P15 Programar en Parejas](https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas)
 
 
 ## Guías
