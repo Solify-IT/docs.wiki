@@ -1,4 +1,3 @@
-# P15: Monitorear Riesgos
 
 ## Objetivos
 
