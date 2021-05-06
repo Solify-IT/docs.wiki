@@ -33,7 +33,7 @@
       <td rowspan=6>Planificación</td>
       <td> Identificar al público </td>
       <td rowspan=6>Miembros</td>
-      <td rowspan=6> PP, PMC</td>
+      <td rowspan=6> PP, PMC 1.5</td>
     </tr>
     <tr>
     <td> Establecer el propósito de la presentación </td>
@@ -54,7 +54,7 @@
       <td rowspan=5>Preparación</td>
       <td> Concentrar los datos de presentación  en un Canvan con la plantilla de presentaciones Solify establecido </td>
       <td>Encargados de Diseño</td>
-      <td rowspan=7> PP, PMC</td>
+      <td rowspan=7> PP, PMC 1.5</td>
     </tr>
     <tr>
     <td> Verificar y compartir el progreso por diapositiva con el resto</td>
