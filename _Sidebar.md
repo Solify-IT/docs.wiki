@@ -19,7 +19,7 @@
 * [P7 Planificar iteración](https://github.com/Solify-IT/docs/wiki/P7-Planificar-Iteración)
 * [P8 Conducir juntas de coordinación](https://github.com/Solify-IT/docs/wiki/P8-Conducir-juntas-de-coordinación)
 * [P9 Definir historias de usuario](https://github.com/Solify-IT/docs/wiki/P9-Definir-historias-de-usuario)
-* [P10 Generar o alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Generar-o-alimentar-una-lista-de-items-de-trabajo)
+* [P10 Generar o alimentar una lista de items de trabajo](https://github.com/Solify-IT/docs/wiki/P10-Generar-o-alimentar-una-lista-de-%C3%ADtems-de-trabajo)
 * [P11 Generar o actualizar un plan de liberaciones](https://github.com/Solify-IT/docs/wiki/P11--Generar-o-actualizar-un-plan-de-liberaciones)
 * [P12 Crear un Pull Request](https://github.com/Solify-IT/docs/wiki/P12-Crear-un-Pull-Request)
 * [P13 Revisar un Pull Request](https://github.com/Solify-IT/docs/wiki/P13-Revisar-un-Pull-Request)
