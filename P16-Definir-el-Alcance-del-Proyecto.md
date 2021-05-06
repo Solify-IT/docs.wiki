@@ -24,7 +24,7 @@
   <tr>
   <td> Entendimiento </td>
   <td> Comprender las necesidades del proyecto </td>
-  <td rowspan='10'> Team Member </td>
+  <td rowspan='11'> Team Member </td>
   <td> PP 2.1</td>
   </tr>
   <tr>
@@ -53,7 +53,7 @@
   <td> PP 2.1 </td>
   </tr>
   <tr>
-  <td rowspan='3'> Definición </td>
+  <td rowspan='4'> Definición </td>
   <td> Definir las fases del ciclo de vida del proyecto </td>
   <td> PP 1.3 </td>
   </tr>
