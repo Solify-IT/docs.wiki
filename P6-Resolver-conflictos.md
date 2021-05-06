@@ -30,7 +30,7 @@
       <td rowspan=6>PMC</td>
     </tr>
     <tr>
-      <td>Describir la situacion y el sentimiento que genera.</td>
+      <td>Describir la situación y el sentimiento que genera.</td>
       <td>Miembro del departamento involucrado</td>
     </tr>
     <tr>
