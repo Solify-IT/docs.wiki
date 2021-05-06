@@ -33,7 +33,7 @@
       <td>MA 2.4 PMC 1.3</td>
     </tr>
     <tr>
-      <td>1.2 Identificar los riegos nuevos y eliminados de acuerdo con la discusión.</td>
+      <td>1.2 Identificar los riesgos nuevos y eliminados de acuerdo con la discusión.</td>
       <td>Todos</td>
       <td> PMC 1.3 PMC 1.7 PMC 2.2 RSKM 2.2 RSKM 3.1 RSKM 3.2</td>
     </tr>
