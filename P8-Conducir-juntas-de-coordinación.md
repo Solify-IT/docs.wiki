@@ -48,7 +48,7 @@
       <td rowspan=3>Actualizar Herramientas de seguimiento de Tareas</td>
       <td>Identificar si hay Tareas nuevas fuera del plan, actualizar el tablero de Tareas, moviéndolas con base a su estado y asignando el responsable.</td>
       <td rowspan=4>Team Leader</td>
-      <td>PP3.2</td>
+      <td>PP3.2, PMC 1.2</td>
     </tr>
     <tr>
       <td>Actualizar Tabla de Valor Ganado ingresando los datos correspondientes de cada tarea. 
