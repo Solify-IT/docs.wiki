@@ -31,7 +31,7 @@
       <td rowspan=11>PP, PMC, RA, RM</td>
     </tr>
     <tr>
-      <td rowspan=7>Definición de Elemento de Trabajo</td>
+      <td rowspan=7>Definición de elemento de Trabajo</td>
       <td>Seleccionar un elemento de trabajo.</td>
       <td>Product Owner</td>
    </tr>
