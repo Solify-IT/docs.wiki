@@ -37,6 +37,8 @@
 * [G8 Propuestas de mejora continua](https://github.com/Solify-IT/docs/wiki/G8-Propuestas-de-mejora-continua)
 * [G9 Descripción de Pull Request](https://github.com/Solify-IT/docs/wiki/G9-Descripci%C3%B3n-de-Pull-Request)
 * [G10 Estructura y manejo de la unidad de Solify en Google Drive](https://github.com/Solify-IT/docs/wiki/G10-Estructura-y-manejo-de-la-unidad-de-Solify-en-Google-Drive)
+* [G11 Comunicación Efectiva](https://github.com/Solify-IT/docs/wiki/G11-Comunicaci%C3%B3n-Efectiva)
+
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
