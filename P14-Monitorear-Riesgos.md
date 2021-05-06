@@ -1,8 +1,8 @@
 
 ## Objetivos
 
-  * Validar la situación de los riesgos y el estado actual de ellos.
-  * Actualizar los riegos, documentar nuevos riesgos y quitar aquellos que han sido eliminados totalmente.
+  * Validar la situación de los riesgos y su estado actual.
+  * Semanalmente, actualizar los datos y métricas de los riegos, documentar los nuevos riesgos identificados y quitar aquellos que han sido eliminados totalmente.
 
 
 ## Involucrados
@@ -43,9 +43,9 @@
       <td>PMC 1.7 PMC 2.2 RSKM 2.2 </td>
     </tr>
     <tr>
-      <td>1.4 Registrar los datos de acuerdo con la información obtenida en la discusión  y elaborar el resumen del status global de acuerdo con los datos previos y actuales.</td>
+      <td>1.4 Actualizar y registrar los datos y métricas de acuerdo con la información obtenida en la discusión y elaborar el resumen del status global de acuerdo con los datos previos y actuales.</td>
       <td>Encargado</td>
-      <td>MA 2.1MA 2.2MA 2.3MA 2.4</td>
+      <td>MA 2.1MA 2.2MA 2.3MA 2.4, PMC 1.4</td>
     </tr>
     
   </tbody>
