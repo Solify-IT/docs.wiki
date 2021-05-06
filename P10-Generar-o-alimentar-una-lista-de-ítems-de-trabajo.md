@@ -44,7 +44,7 @@
       <td>PP</td>
     </tr>
     <tr>
-      <td>Estima el esfuerzo necesario para completar el item y regístralo.</td>
+      <td>Estima el esfuerzo necesario para completar el ítem y regístralo.</td>
       <td>PP</td>
     </tr>
     <tr>
@@ -56,5 +56,5 @@
 
 ## Salidas
 
-  * Una lista de items de trabajo priorizada
+  * Una lista de ítems de trabajo priorizada
 
