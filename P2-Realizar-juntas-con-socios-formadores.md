@@ -7,6 +7,7 @@
   * Identificar requisitos
   * Presentar progreso, validarlo.
   * Resolver dudas
+  * Tener un espacio para informar y actualizar a los socios formadores sobre el progreso del proyecto, para involucrarlos en el mismo.
 
 ## Involucrados 
  * Socios Formadores
@@ -37,7 +38,7 @@
       <td rowspan=8>PP, PMC 1.5</td>
     </tr>
     <tr>
-      <td>Decidir fecha y hora de la reunión.</td>
+      <td>Decidir fecha y hora de la reunión en el [Zoom de Solify](https://itesm.zoom.us/my/solify) </td>
     </tr>
     <tr>
       <td>Preparar minuta y agenda de reunión. La agenda se hace con base a la necesidad de la reunión. En la agenda se definen las etapas de la reunión para resolver lo que se va a atender.</td>
