@@ -1,0 +1,75 @@
+## Objetivos
+
+  * Definir el alcance del proyecto.
+ 
+## Involucrados
+  * Team Members
+ 
+## Entradas
+
+  * Proyecto ha desarrollar 
+
+## Etapas y descripciones
+
+<table>
+  <thead>
+    <tr>
+      <th>Etapa</th>
+      <th>Actividad</th>
+      <th>Encargado</th>
+      <th>Área del CMMI</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr>
+  <td> Entendimiento </td>
+  <td> Comprender las necesidades del proyecto </td>
+  <td rowspan='10'> Team Member </td>
+  <td> PP 2.1</td>
+  </tr>
+  <tr>
+  <td rowspan='6'> Identificación </td>
+  <td> Determinar el periodo de tiempo disponible para completar el proyecto  </td>
+  <td> PP 2.1 </td>
+  </tr>
+  <tr>
+  <td> Establecer las habilidades técnicas requeridas  </td>
+  <td> PP 2.5 </td>
+  </tr>
+  <tr>
+  <td> Determinar el equipamiento físico </td>
+  <td> PP 2.4 </td>
+  </tr>
+   <tr>
+  <td> Establecer los riesgos del proyecto </td>
+  <td> PP 2.2, RSKM </td>
+  </tr>
+  <tr>
+  <td> Identificar a los interesados en el proyecto </td>
+  <td> PP 2.6 </td>
+  </tr>
+  <tr>
+  <td> Identificar los principales hitos </td>
+  <td> PP 2.1 </td>
+  </tr>
+  <tr>
+  <td rowspan='3'> Definición </td>
+  <td> Definir las fases del ciclo de vida del proyecto </td>
+  <td> PP 1.3 </td>
+  </tr>
+  <tr>
+  <td>  Definir los objetivos del proyecto </td>
+  <td> PP 3.3 </td>
+  </tr>
+  <tr>
+  <td>  Proponer una solución que cubra las necesidades del proyecto y puntos
+   anteriores
+  </td>
+  <td> PP 2.7, TS 1.1 </td>
+  </tr>
+  </tbody>
+</table>
+
+## Salidas
+
+  * Plan de proyecto 
