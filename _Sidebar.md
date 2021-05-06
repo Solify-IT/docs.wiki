@@ -25,6 +25,7 @@
 * [P13 Revisar un Pull Request](https://github.com/Solify-IT/docs/wiki/P13-Revisar-un-Pull-Request)
 * [P14 Monitorear Riesgos](https://github.com/Solify-IT/docs/wiki/P14-Monitorear-Riesgos)
 * [P15 Programar en Parejas](https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas)
+* [P16 Definir el Alcance del Proyecto](https://github.com/Solify-IT/docs/wiki/P16-Definir-el-Alcance-del-Proyecto)
 
 
 ## Guías
