@@ -39,6 +39,7 @@
 * [G9 Descripción de Pull Request](https://github.com/Solify-IT/docs/wiki/G9-Descripci%C3%B3n-de-Pull-Request)
 * [G10 Estructura y manejo de la unidad de Solify en Google Drive](https://github.com/Solify-IT/docs/wiki/G10-Estructura-y-manejo-de-la-unidad-de-Solify-en-Google-Drive)
 * [G11 Comunicación Efectiva](https://github.com/Solify-IT/docs/wiki/G11-Comunicaci%C3%B3n-Efectiva)
+* [G12 Plan de Gestión de Riesgos](https://github.com/Solify-IT/docs/wiki/Plan-de-Gesti%C3%B3n-de-Riesgos)
 
 
 ## Checklists
