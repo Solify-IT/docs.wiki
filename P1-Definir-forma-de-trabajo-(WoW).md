@@ -39,9 +39,6 @@
   <td> Nombrar el proceso </td>
   </tr>
   <tr>
-  <td> Nombrar el proceso </td>
-  </tr>
-  <tr>
   <td> Definir las entradas e involucrados </td>
   </tr>
   <tr>
