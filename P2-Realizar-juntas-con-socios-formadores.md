@@ -1,11 +1,11 @@
 
 
-
 ## Objetivos
 
   * Llevar a cabo una reunión entre socios formadores y el departamento
   * Llegar a un acuerdo con los socios formadores
-  * Presentar avances
+  * Identificar requisitos
+  * Presentar progreso, validarlo.
   * Resolver dudas
 
 ## Involucrados 
@@ -34,13 +34,13 @@
       <td rowspan=3>Planeación</td>
       <td>Discutir o acordar la necesidad de reunión.</td>
       <td rowspan=2>PO</td>
-      <td rowspan=8>PP, PMC</td>
+      <td rowspan=8>PP, PMC 1.5</td>
     </tr>
     <tr>
       <td>Decidir fecha y hora de la reunión.</td>
     </tr>
     <tr>
-      <td>Preparar minuta y agenda de reunión.</td>
+      <td>Preparar minuta y agenda de reunión. La agenda se hace con base a la necesidad de la reunión. En la agenda se definen las etapas de la reunión para resolver lo que se va a atender.</td>
       <td>TL</td>
     </tr>
     <tr>
