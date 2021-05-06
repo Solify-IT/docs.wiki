@@ -1,5 +1,3 @@
-## G11 Guía para Comunicación Efectiva
-
   
 ## Objetivo
 
