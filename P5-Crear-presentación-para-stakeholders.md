@@ -2,7 +2,7 @@
 
 ## Objetivos
 
-  * Preparar material para mostrar el estado actual de un proyecto
+  * Preparar material para informar a los Stakeholders del estado actual del proyecto
   * Establecer el formato de las presentaciones del departamento
 
 ## Involucrados
@@ -31,7 +31,7 @@
   <tbody>
     <tr>
       <td rowspan=6>Planificación</td>
-      <td>Definir cómo vamos a presentar el material </td>
+      <td> Identificar al público </td>
       <td rowspan=6>Miembros</td>
       <td rowspan=6> PP, PMC</td>
     </tr>
@@ -39,20 +39,20 @@
     <td> Establecer el propósito de la presentación </td>
     </tr>
     <tr>
-    <td> Identificar al público </td>
+    <td> Definir cómo vamos a presentar el material </td>
     </tr>
     <tr>
-    <td> Definir el tiempo disponible para la presentación </td>
+    <td> Definir la duración de la presentación </td>
     </tr>
     <tr>
     <td> Establecer qué se va a presentar </td>
     </tr>
     <tr>
-    <td> Definir el espacio en donde se llevará a cabo la presentación</td>
+    <td> Definir cuándo y en dónde se llevará a cabo la presentación</td>
     </tr>
     <tr>
       <td rowspan=5>Preparación</td>
-      <td> Concentrar los datos de planificación en el diseño Canvan establecido </td>
+      <td> Concentrar los datos de presentación  en un Canvan con la plantilla de presentaciones Solify establecido </td>
       <td>Encargados de Diseño</td>
       <td rowspan=7> PP, PMC</td>
     </tr>
@@ -71,12 +71,11 @@
     </tr>
     <tr>
       <td rowspan=2>Retroalimentación</td>
-      <td> Practicar con los compañeros </td>
+      <td> Ensayar la presentación con los compañeros </td>
       <td rowspan=2>Presentadores</td>
    </tr>
     <tr>
-      <td> Escuchar los comentarios y hacer las correcciones </td>
-      
+      <td> Recibir retroalimentación de los compañeros, evaluar cuál nos sirve y aplicarla. </td>
    </tr>
 
   </tbody>
