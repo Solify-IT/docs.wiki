@@ -23,6 +23,7 @@
 * [P11 Generar o actualizar un plan de liberaciones](https://github.com/Solify-IT/docs/wiki/P11--Generar-o-actualizar-un-plan-de-liberaciones)
 * [P12 Crear un Pull Request](https://github.com/Solify-IT/docs/wiki/P12-Crear-un-Pull-Request)
 * [P13 Revisar un Pull Request](https://github.com/Solify-IT/docs/wiki/P13-Revisar-un-Pull-Request)
+* [P15 Monitorear Riesgos](https://github.com/Solify-IT/docs/wiki/P15-Monitorear-Riesgos)
 
 
 ## Guías
