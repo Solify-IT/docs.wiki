@@ -1,3 +1,6 @@
+
+
+
 ## Objetivos
 
   * Definir el alcance del proyecto.
@@ -57,13 +60,12 @@
   <td> Definir las fases del ciclo de vida del proyecto </td>
   <td> PP 1.3 </td>
   </tr>
-<tr>
-  <td> Definición </td>
-  <td> Descomponer las fases por paquetes de trabajo, [WBS](https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing) </td>
-  <td> PP 1.3 </td>
-  </tr>
   <tr>
   <td>  Definir los objetivos del proyecto </td>
+  <td> PP 3.3 </td>
+  </tr>
+  <tr>
+  <td>  Descomponer las fases por paquetes de trabajo, [WBS](https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing) </td>
   <td> PP 3.3 </td>
   </tr>
   <tr>
