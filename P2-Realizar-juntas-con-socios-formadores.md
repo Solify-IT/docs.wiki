@@ -40,7 +40,7 @@
       <td>Decidir fecha y hora de la reunión.</td>
     </tr>
     <tr>
-      <td>Preparar Minuta y agenda de reunión.</td>
+      <td>Preparar minuta y agenda de reunión.</td>
       <td>TL</td>
     </tr>
     <tr>
