@@ -61,13 +61,13 @@
     <td rowspan=4> Miembros </td>
     </tr>
     <tr>
-    <td> Escribir el diálogo por diapositiva</td>
+    <td> Escribir el diálogo de la presentación </td>
     </tr>
     <tr>
     <td> Hacer una revisión general del material</td>
     </tr>
     <tr>
-    <td> Asignar a los presentadores la sección correspondiente</td>
+    <td> Asignar a los presentadores las diapositivas correspondientes</td>
     </tr>
     <tr>
       <td rowspan=2>Retroalimentación</td>
