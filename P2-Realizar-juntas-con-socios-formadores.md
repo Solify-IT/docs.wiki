@@ -58,9 +58,9 @@
 <td > PP 2.6 </td>
     </tr>
     <tr>
-      <td>Llevar registro de la reunión en la minuta previamente establecida.</td>
+      <td>Llevar registro de la reunión junto con los cambios solicitados en la minuta previamente establecida.</td>
       <td>Miembros</td>
-<td >PMC 1.6, PMC 1.5</td>
+<td >PMC 1.6, PMC 1.5, PP 3.2</td>
     </tr>
     <tr>
       <td rowspan=2>Conclusión</td>
