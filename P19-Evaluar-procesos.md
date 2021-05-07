@@ -32,7 +32,7 @@
       <td>CM SP1.1, VER SP1.1</td>
     </tr>
     <tr>
-      <td>Leer detalladamente la [rúbrica de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961)
+      <td>Leer detalladamente la [rúbrica de evaluación](https://github.com/Solify-IT/docs/issues/31)
       <td>Evaluador</td>
       <td> CM SP1.1, VER SP1.3</td>
     </tr>
