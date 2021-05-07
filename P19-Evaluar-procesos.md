@@ -32,17 +32,17 @@
       <td>CM SP1.1, VER SP1.1</td>
     </tr>
     <tr>
-      <td>Leer detalladamente la rúbrica de evaluación
+      <td>Leer detalladamente la [rúbrica de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961)
       <td>Evaluador</td>
       <td> CM SP1.1, VER SP1.3</td>
     </tr>
     <tr>
-      <td> Crear un documento con el nombre "Evaluación de procesos (número de evaluación) <fecha de evaluación> </td>
+      <td> Crear un documento con el nombre "Evaluación de procesos (número de evaluación) <fecha de evaluación> en la carpeta de [evaluaciones de procesos](https://drive.google.com/drive/u/0/folders/1ug7GiHL97NK80Mk-7IylnY4ocXwQtWDh)</td>
       <td >Evaluador</td>
       <td> CM SP2.2, VER SP1.2</td>
    </tr>
  <tr>
-      <td> Copiar la plantilla de evaluación al documento creado para cada proceso </td>
+      <td> Copiar la [plantilla de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961) al documento creado para cada proceso </td>
       <td >Evaluador</td>
       <td> CM SP2.2,  VER SP1.2</td>
    </tr>
