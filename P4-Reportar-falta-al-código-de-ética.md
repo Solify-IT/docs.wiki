@@ -30,7 +30,7 @@
       <td>Redactar la denuncia</td>
       <td>Escribir la denuncia. Debe incluir a los involucrados y el dilema ético.</td>
       <td rowspan=4>Miembro</td>
-      <td rowspan=4>PP</td>
+      <td rowspan=4>RSKM</td>
     </tr>
     <tr>
       <td rowspan=3>Denunciar</td>
