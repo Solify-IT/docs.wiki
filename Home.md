@@ -58,5 +58,10 @@ compromiso de escuchar, ser pacientes y ponernos en el lugar de la
 persona.
 
 ## Nuestra Forma de Trabajo
-En Solify trabajamos bajo un esquema Ágil, que quiere decir que aprovechamos todo lo mejor de la gente, de nuestros procesos y de la tecnología para llevar a cabo nuestros proyectos. Nuestro trabajo tiene un flujo definido, y este esta definido en nuestro [mapa de procesos](https://drive.google.com/file/d/1Vw4NqLDtlB7-fGLxNPzkTtQP7NPWJrfx/view?usp=sharing).
+En Solify trabajamos bajo un esquema Ágil, que quiere decir que aprovechamos todo lo mejor de la gente, de nuestros procesos y de la tecnología para llevar a cabo nuestros proyectos. Nuestro trabajo tiene un flujo definido, y este está definido en nuestro mapa de procesos:
+
+
+![](https://i.imgur.com/c2LJcvt.png)
+
+
 
