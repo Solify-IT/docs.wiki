@@ -4,12 +4,13 @@
 
 ## ¿Qué es el Product Owner?
 
-El Product Owner (PO) es el representante de los stakeholders en el equipo y del equipo para los demás stakeholders. A grandes rasgos, es aquel que se asegura de que el proyecto a desarrollar cumpla con las necesidades de los stakeholders. Es importante notar que el PO no se encarga de pasar todo lo que el cliente quiera como requerimientos a desarrollar para el equipo, en vez de eso, su tarea es asegurarse de que todo el equipo entienda la visión.
+El Product Owner (PO) es el representante de los stakeholders en el equipo y del equipo para los demás stakeholders. A grandes rasgos, es aquel que se asegura de que el proyecto a desarrollar cumpla con las necesidades de los stakeholders. Es importante notar que el PO no se encarga de pasar todo lo que el cliente quiera como requerimientos a desarrollar para el equipo, en vez de eso, su tarea es asegurarse de que todo el equipo entienda la visión. Él es el puente de comunicación entre los miembros del equipo y los stakeholders y se asegura que siempre sea visible este puente. 
 
 
 ## Objetivos del PO
 * Asegurar la satisfacción del cliente
 * Asignar prioridades basadas en riesgo y costo
+* Encargarse que el equipo siempre entienda las tareas por realizar
 
 
 ## Responsabilidades
@@ -45,6 +46,7 @@ El Product Owner (PO) es el representante de los stakeholders en el equipo y del
 * Aprende a escuchar
 * No tengas miedo a equivocarte
 * Se transparente 
+* Para poder entender la necesidad, pregunta el ¿por qué quieren cambiar la forma de trabajo? ¿por qué quieren cambiar la forma en la que hacen ese proceso?  
 
 
 ## Material adicional
