@@ -69,6 +69,10 @@
   <td> PP 3.3 </td>
   </tr>
   <tr>
+  <td>  Identificar las tareas y estimaciones de los paquetes de trabajo</td>
+  <td> PP 1.2 </td>
+  </tr>
+  <tr>
   <td>  Proponer una solución que cubra las necesidades del proyecto y puntos
    anteriores
   </td>
