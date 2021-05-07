@@ -56,7 +56,7 @@
   <td> PP 2.1 </td>
   </tr>
   <tr>
-  <td rowspan='4'> Definición </td>
+  <td rowspan='5'> Definición </td>
   <td> Definir las fases del ciclo de vida del proyecto </td>
   <td> PP 1.3 </td>
   </tr>
