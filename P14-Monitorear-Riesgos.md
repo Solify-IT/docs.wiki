@@ -58,4 +58,4 @@
 
 
 ## Referencias
-G10 Plan de gestión de riesgos.
+[G10 - Estructura y manejo de la unidad de Solify en Google Drive ](https://github.com/Solify-IT/docs/wiki/G10-Estructura-y-manejo-de-la-unidad-de-Solify-en-Google-Drive)
