@@ -66,7 +66,7 @@
     </tr>
         <tr>
       <td>Decidir cuál es la mejor alternativa</td>
-<td >PMC 2.1 PMC 2.2</td>
+<td >PMC 2.1 PMC 2.2, PP 2.1</td>
     </tr>
         <tr>
       <td>Plantear las debilidades de dicha solución</td>
