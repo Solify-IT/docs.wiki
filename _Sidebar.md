@@ -33,6 +33,7 @@
 * [P18 Gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
 * [P19 Evaluar procesos](https://github.com/Solify-IT/docs/wiki/P19-Evaluar-procesos)
 * [P21 Actualizar o cambiar requerimientos del proyecto](https://github.com/Solify-IT/docs/wiki/P21-Actualizar-o-cambiar-requerimientos-del-proyecto)
+*[P20 Gestionar Requerimientos](https://github.com/Solify-IT/docs/wiki/P20-Gestionar-requerimientos)
 * [P23 Hacer un reporte de estado](https://github.com/Solify-IT/docs/wiki/P23-Hacer-un-reporte-de-estado)
 
 
