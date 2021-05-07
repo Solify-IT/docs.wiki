@@ -20,10 +20,16 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Área del CMMI</th>
+      <th>Práctica del CMMI</th>
     </tr>
   </thead>
   <tbody>
+   <tr>
+      <td>Retroalimentación</td>
+      <td>Tomar en cuenta el documento de lecciones aprendidas de la iteración anterior, para la nueva planeación.</td>
+      <td>Todos los miembros del equipo</td>
+      <td>PP 2.1</td>
+    </tr>
     <tr>
       <td>Disponibilidad de Equipo</td>
       <td>Compartir la cantidad de horas disponibles para trabajar en el proyecto.</td>
