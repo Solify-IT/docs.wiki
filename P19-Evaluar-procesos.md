@@ -1,4 +1,3 @@
-# P16 :  Evaluar procesos 
 
 ## Objetivos
 
