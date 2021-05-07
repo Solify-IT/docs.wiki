@@ -55,7 +55,7 @@
     <tr>
       <td>Llevar a cabo la agenda previamente establecida.</td>
       <td>TL</td>
-<td ></td>
+<td > PP 2.6 </td>
     </tr>
     <tr>
       <td>Llevar registro de la reunión en la minuta previamente establecida.</td>
@@ -71,7 +71,7 @@
     <tr>
       <td>Establecer fecha y hora de la próxima reunión.</td>
       <td>PO</td>
-<td >PMC 1.5, PMC 1.6</td>
+<td >PMC 1.5, PMC 1.6, PP 2.6</td>
     </tr>
   </tbody>
 </table>
