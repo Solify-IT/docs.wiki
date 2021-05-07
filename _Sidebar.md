@@ -3,7 +3,7 @@
 * [Home](https://github.com/Solify-IT/docs/wiki)
 
 ## Políticas
-* [Politicas del departamento](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
+* [PO0 Politicas del departamento](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
 * [PO1 Manejo de unidad de Solify en Google Drive](https://github.com/Solify-IT/docs/wiki/PO1-Manejo-de-unidad-de-Solify-en-Google-Drive)
 * [PO2 Evaluación de procesos](https://github.com/Solify-IT/docs/wiki/PO2-Evaluaci%C3%B3n-de-procesos)
 * [PO3 Manejo de la wiki de Solify](https://github.com/Solify-IT/docs/wiki/PO3-Manejo-de-la-wiki-de-Solify)
