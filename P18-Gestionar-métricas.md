@@ -1,4 +1,4 @@
-# P18: Gestionar métricas
+
 
 ## Objetivos
 
