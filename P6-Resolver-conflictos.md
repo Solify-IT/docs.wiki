@@ -53,13 +53,11 @@
       <td>Si no hay acuerdo, repetir el proceso con un comité</td>
       <td>Miembro del departamento involucrado</td>
 <td> PMC 2.2 PMC 2.3</td>
-
-    </tr>
+</tr>
   </tbody>
 </table>
 
 ## Salidas
 
   * Resolución del conflicto
-
 
