@@ -52,7 +52,7 @@
     </tr>
     <tr>
       <td rowspan=2>Creación de entorno de prueba</td>
-      <td>Decidir si se necesita un entorno de prueba en la nube o solamente descargar la rama con los cambios y probar localmente. Si se necesita un entorno en la nube, en el pipeline actual de Heroku crear dos nuevas aplicaciones: una para backend y otra para frontend. Apoyarse de su dueño de arquitectura para tener la configuración adecuada o siga el <a href="#">proceso para crear un entorno de verificación</a> (pendiente).</td>
+      <td>Decidir si se necesita un entorno de prueba en la nube o solamente descargar la rama con los cambios y probar localmente. Si se necesita un entorno en la nube, en el pipeline actual de Heroku crear dos nuevas aplicaciones: una para backend y otra para frontend. Apoyarse de su dueño de arquitectura para tener la configuración adecuada.</td>
       <td>VER1.2, CM2.1</td>
     </tr>
     <tr>
