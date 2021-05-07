@@ -35,7 +35,7 @@
     <tr>
       <td rowspan=2>Obtención</td>
       <td>Diaramente recolecta los datos que alimentan el repositorio de métricas, para tenerlo lo mas actualizado posible.</td>
-      <td rowspan=2>M&A2.1, M&A1.3</td>
+      <td rowspan=2>M&A2.1, M&A1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
     </tr>
     <tr>
       <td>Obtener las métricas generadas con los datos ingresados al repositorio de métricas.</td>
@@ -50,14 +50,14 @@
     </tr>
     <tr>
       <td>Compara los resultados actuales con los anteriores, y si hay una gráfica de tendencia, observa su comportamiento.</td>
-      <td>M&A1.4, PMC (aplican varias prácticas específicas)</td>
+      <td>M&A1.4, PMC SG1(1.1-1.7)</td>
     </tr>
     <tr>
       <td>Después de enteder el comportamiento de las tendencias de las métricas obtenidas, llena el historial de análisis y decisiones del repositorio de métricas con lo observado.</td>
-      <td rowspan=2>M&A2.3, PMC (aplican varias prácticas específicas)</td>
+      <td rowspan=2>M&A2.3, PMC 2.1, PMC 2.2</td>
     </tr>
     <tr>
-      <td>Después de documentar el análisis, tomen una decisión como equipoy regístrenla de igual manera en la misma fila del historial.</td>
+      <td>Después de documentar el análisis, tomen una decisión como equipo y regístrenla de igual manera en la misma fila del historial.</td>
     </tr>
     <tr>
       <td rowspan=2>Comunicación</td>
