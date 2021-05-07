@@ -66,7 +66,7 @@
   </tr>
   <tr>
   <td>  Descomponer las fases por paquetes de trabajo, utilizando como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
-  <td> PP 3.3 </td>
+  <td> PP 1.1 </td>
   </tr>
   <tr>
   <td>  Identificar las tareas y estimaciones de los paquetes de trabajo</td>
