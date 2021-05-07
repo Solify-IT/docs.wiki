@@ -33,49 +33,60 @@
       <td rowspan=6>Planificación</td>
       <td> Identificar al público </td>
       <td rowspan=6>Miembros</td>
-      <td rowspan=6> PP, PMC 1.5</td>
+      <td> PMC 1.5</td>
     </tr>
     <tr>
     <td> Establecer el propósito de la presentación </td>
+<td> PMC 1.6</td>
     </tr>
     <tr>
     <td> Definir cómo vamos a presentar el material </td>
+<td> </td>
     </tr>
     <tr>
     <td> Definir la duración de la presentación </td>
+<td> </td>
     </tr>
     <tr>
     <td> Establecer qué se va a presentar </td>
+<td> PMC 1.5 </td>
     </tr>
     <tr>
     <td> Definir cuándo y en dónde se llevará a cabo la presentación</td>
+<td> PMC 1.5</td>
     </tr>
     <tr>
       <td rowspan=5>Preparación</td>
       <td> Concentrar los datos de presentación  en un Canvan con la plantilla de presentaciones Solify establecido </td>
       <td>Encargados de Diseño</td>
-      <td rowspan=7> PP, PMC 1.5</td>
+      <td > </td>
     </tr>
     <tr>
     <td> Verificar y compartir el progreso por diapositiva con el resto</td>
     <td rowspan=4> Miembros </td>
+<td> PMC 1.6</td>
     </tr>
     <tr>
     <td> Escribir el diálogo de la presentación </td>
+<td> </td>
     </tr>
     <tr>
     <td> Hacer una revisión general del material</td>
+<td> </td>
     </tr>
     <tr>
     <td> Asignar a los presentadores las diapositivas correspondientes</td>
+<td> PMC 1.2</td>
     </tr>
     <tr>
       <td rowspan=2>Retroalimentación</td>
       <td> Ensayar la presentación con los compañeros </td>
       <td rowspan=2>Presentadores</td>
+<td> </td>
    </tr>
     <tr>
       <td> Recibir retroalimentación de los compañeros, evaluar cuál nos sirve y aplicarla. </td>
+<td> PMC 1.4, PMC 2.1, PMC 2.2, PMC 2.3</td>
    </tr>
 
   </tbody>
