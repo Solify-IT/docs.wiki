@@ -27,7 +27,7 @@
   <tr>
   <td> Entendimiento </td>
   <td> Comprender las necesidades del proyecto </td>
-  <td rowspan='11'> Team Member </td>
+  <td rowspan='12'> Team Member </td>
   <td> PP 2.1</td>
   </tr>
   <tr>
