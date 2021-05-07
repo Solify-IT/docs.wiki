@@ -1,4 +1,3 @@
-# P20 Gestionar requerimientos
 
 ## Objetivos
 
