@@ -60,7 +60,7 @@
     <tr>
       <td>Llevar registro de la reunión en la minuta previamente establecida.</td>
       <td>Miembros</td>
-<td >PMC 1.4, PMC 1.5</td>
+<td >PMC 1.6, PMC 1.5</td>
     </tr>
     <tr>
       <td rowspan=2>Conclusión</td>
