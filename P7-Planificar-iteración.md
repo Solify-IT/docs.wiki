@@ -28,49 +28,59 @@
       <td>Disponibilidad de Equipo</td>
       <td>Compartir la cantidad de horas disponibles para trabajar en el proyecto.</td>
       <td>Miembro del departamento involucrado</td>
-      <td rowspan=11>PP, PMC, RA, RM</td>
+      <td>PP 2.4</td>
     </tr>
     <tr>
       <td rowspan=7>Definición de Elemento de Trabajo</td>
       <td>Seleccionar un elemento de trabajo.</td>
       <td>Product Owner</td>
+      <td> </td>
    </tr>
       <tr>
 	      <td>Obtener los detalles del elemento de trabajo.</td>
 	      <td>Product Owner</td>
+	      <td></td>
 	   </tr>
     <tr>
       <td>Modelar una solución potencial.</td>
       <td>Miembros del equipo</td>
+      <td></td>
    </tr>
     <tr>
       <td>Descomponer el elemento de trabajo en tareas.</td>
       <td>Miembros del equipo</td>
+      <td>PP 1.1</td>
    </tr>
     <tr>
       <td>Asignar responsable del cumplimiento del elemento de trabajo</td>
       <td>Miembros del equipo</td>
+      <td>PP 3.3</td>
    </tr>
     <tr>
       <td>Agregar elemento de trabajo a la pila de tareas</td>
       <td>Miembros del equipo</td>
+      <td></td>
    </tr>
     <tr>
       <td>Actualización de la estimación.</td>
       <td>Miembro del departamento involucrado</td>
+      <td>PP 1.4</td>
    </tr>
    <tr>
     <td rowspan=3>Sanity Check</td>
     <td>Revisar la sensatez del plan (sanity check).</td>
     <td>Miembros del equipo</td>
+    <td>PMC</td>
   </tr>
     <tr>
       <td>Asignar de manera voluntaria una tarea a cada miembro para ser encargados de desarrollarla</td>
       <td>Miembro del departamento involucrado</td>
+      <td>PP 3.3</td>
    </tr>
     <tr>
       <td>Verificar si los miembros del equipo se compromenten a completar sus tareas.</td>
       <td>Team Leader</td>
+      <td>PP 3.3</td>
    </tr>
   </tbody>
 </table>
