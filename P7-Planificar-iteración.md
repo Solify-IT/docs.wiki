@@ -70,7 +70,7 @@
     <td rowspan=3>Sanity Check</td>
     <td>Revisar la sensatez del plan (sanity check).</td>
     <td>Miembros del equipo</td>
-    <td>PMC</td>
+    <td></td>
   </tr>
     <tr>
       <td>Asignar de manera voluntaria una tarea a cada miembro para ser encargados de desarrollarla</td>
