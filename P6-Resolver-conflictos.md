@@ -40,7 +40,7 @@
 <td> PMC 1.2 PMC 2.2 </td>
     </tr>
     <tr>
-      <td>Preguntar a la otra persona si desea una acción concreta de mi parte</td>
+      <td>Preguntar a la otra persona si desea una acción concreta de mi parte y comprometerme</td>
       <td>Miembro del departamento involucrado</td>
 <td> PMC 1.2 PMC 2.2, PP 3.3 </td>
     </tr>
