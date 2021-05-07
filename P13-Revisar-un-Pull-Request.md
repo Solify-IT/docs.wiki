@@ -44,7 +44,7 @@
         <td>
           Hablar con algún miembro del equipo (a excepción del dueño del PR) para hacer revisión en parejas.
         </td>
-        <td rowspan=10>Revisores.</td>
+        <td rowspan=11>Revisores.</td>
         <td>VER2.1</td>
     </tr>
     <tr>
@@ -78,11 +78,17 @@
       <td>VAL2.1, M&A2.1, M&A2.3</td>
     </tr>
     <tr>
-      <td rowspan=2>Post revisión.</td>
+      <td rowspan=3>Post revisión.</td>
         <td>
           Si encontraste defectos, una vez registrados en el Defect Log, solicita cambios en el PR para que sean atendidos por el dueño a la brevedad, comunicando los defectos registrados en el Defect Log. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
         </td>
         <td>M&A2.4</td>
+    </tr>
+    <tr>
+        <td>
+          Analiza los resultados de las métricas y toma decisiones a partir de esto. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
+        </td>
+        <td>VAR2.3, M&A2.4</td>
     </tr>
     <tr>
         <td>
