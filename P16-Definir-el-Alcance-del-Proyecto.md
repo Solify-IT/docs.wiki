@@ -69,7 +69,7 @@
   <td> PP 1.1 </td>
   </tr>
   <tr>
-  <td>  Identificar las tareas y estimaciones de los paquetes de trabajo</td>
+  <td>  Definir el modo de estimación de las tareas de los paquetes de trabajo</td>
   <td> PP 1.2 </td>
   </tr>
   <tr>
