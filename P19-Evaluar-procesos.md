@@ -82,6 +82,6 @@
 - Proceso corregido
 
 ## Referencias
-* [rúbrica de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961)
+* [Rúbrica de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961)
 
 
