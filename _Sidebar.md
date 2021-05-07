@@ -28,6 +28,7 @@
 * [P15 Programar en Parejas](https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas)
 * [P16 Definir el Alcance del Proyecto](https://github.com/Solify-IT/docs/wiki/P16-Definir-el-Alcance-del-Proyecto)
 * [P17 Plantear Matriz de Riesgo](https://github.com/Solify-IT/docs/wiki/P17:-Plantear-Matriz-de-Riesgos)
+* [P18 Gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
 
 
 ## Guías
