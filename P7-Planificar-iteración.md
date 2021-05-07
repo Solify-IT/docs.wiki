@@ -34,17 +34,17 @@
       <td rowspan=7>Definición de Elemento de Trabajo</td>
       <td>Seleccionar un elemento de trabajo.</td>
       <td>Product Owner</td>
-      <td> </td>
+      <td> RD, TS </td>
    </tr>
       <tr>
 	      <td>Obtener los detalles del elemento de trabajo.</td>
 	      <td>Product Owner</td>
-	      <td></td>
+	      <td>PP 2.1</td>
 	   </tr>
     <tr>
       <td>Modelar una solución potencial.</td>
       <td>Miembros del equipo</td>
-      <td></td>
+      <td> TS </td>
    </tr>
     <tr>
       <td>Descomponer el elemento de trabajo en tareas.</td>
