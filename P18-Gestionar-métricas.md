@@ -52,17 +52,18 @@
       <td>Compara los resultados actuales con los anteriores, y si hay una gráfica de tendencia, observa su comportamiento.</td>
       <td>M&A1.4, PMC (aplican varias prácticas específicas)</td>
     </tr>
+    <tr>
       <td>Después de enteder el comportamiento de las tendencias de las métricas obtenidas, llena el historial de análisis y decisiones del repositorio de métricas con lo observado.</td>
       <td rowspan=2>M&A2.3, PMC (aplican varias prácticas específicas)</td>
     </tr>
-    </tr>
+    <tr>
       <td>Después de documentar el análisis, tomen una decisión como equipoy regístrenla de igual manera en la misma fila del historial.</td>
     </tr>
-    </tr>
+    <tr>
       <td rowspan=2>Comunicación</td>
       <td>Documenta las métricas y decisiones obtenidas de esta gestión de métricas en el siguiente reporte de estado del departamento.</td>
       <td>M&A2.3</td>
-    </tr>
+    <tr>
       <td>Comunica las métricas y decisiones obtenidas en la siguiente presentación del reporte de estado del departamento.</td>
       <td>M&A2.4, PP3.1</td>
     </tr>
