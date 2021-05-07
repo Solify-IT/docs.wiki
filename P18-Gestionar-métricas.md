@@ -74,5 +74,5 @@
 
   * Repositorio de métricas actualizado.
 
-## Referencias
+## Enlaces
   * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas)
