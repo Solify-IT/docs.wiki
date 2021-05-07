@@ -10,7 +10,7 @@
  
 ## Entradas
 
-  * Proyecto ha desarrollar 
+  * Proyecto a desarrollar 
 
 ## Etapas y descripciones
 
@@ -20,7 +20,7 @@
       <th>Etapa</th>
       <th>Actividad</th>
       <th>Encargado</th>
-      <th>Área del CMMI</th>
+      <th>Práctica del CMMI</th>
     </tr>
   </thead>
   <tbody>
