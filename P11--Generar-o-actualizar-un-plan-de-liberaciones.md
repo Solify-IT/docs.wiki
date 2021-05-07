@@ -29,18 +29,14 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan=3>Identificación</td>
+      <td rowspan=2>Identificación</td>
       <td>Decide el número de liberaciones necesarias para poder validar la mayor cantidad de veces tu solución con el socio formador</td>
-      <td rowspan=3>Product Owner</td>
-      <td>PP</td>
+      <td rowspan=2>Product Owner</td>
+      <td>PP 1.3</td>
     </tr>
     <tr>
       <td>Identifica los milestones necesarios para completar el proyecto.</td>
-      <td>PP</td>
-    </tr>
-    <tr>
-      <td>Prioriza los milestones de acuerdo a las necesidades.</td>
-      <td>PP</td>
+      <td>PP 2.1</td>
     </tr>
     <tr>
       <td rowspan=3>Planeación</td>
