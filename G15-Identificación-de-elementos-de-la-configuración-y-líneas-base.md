@@ -137,6 +137,11 @@ Esta línea base es controlada directamente con el control de versiones que brin
   * Manuales de usuario
 
 
+## Mecanismos para gestionar niveles de control
+* No controlado = Cualquiera hace cambios.
+* En curso = Los autores controlan los cambios.
+* Liberado = Hay un responsable de los cambios.
+
 ## Comité de Control de la Configuración (CCB)
 
 El CCB es el comité responsable de asegurar que se esté cumpliendo con el plan de gestión de la configuración dentro de todo el departamento. Es importante que haya por lo menos un miembro del comité en cada equipo para poder asegurar que se esté cumpliendo la gestión de la configuración en ambos equipos.
