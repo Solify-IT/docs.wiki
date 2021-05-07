@@ -5,7 +5,6 @@
   * Llevar a cabo una reunión entre socios formadores y el departamento
   * Llegar a un acuerdo con los socios formadores
   * Identificar requisitos
-  * Presentar progreso, validarlo.
   * Resolver dudas
   * Tener un espacio para informar y actualizar a los socios formadores sobre el progreso del proyecto, para involucrarlos en el mismo.
 
