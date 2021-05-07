@@ -65,3 +65,4 @@
 ## Referencias
 
 [Reunion Stakeholders](https://github.com/Solify-IT/docs/wiki/P2-Realizar-juntas-con-socios-formadores)
+[Presentacion](https://github.com/Solify-IT/docs/wiki/P5-Crear-presentaci%C3%B3n-para-stakeholders)
