@@ -88,7 +88,7 @@
         <td>
           Analiza los resultados de las métricas y toma decisiones a partir de esto. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
         </td>
-        <td>VAR2.3, M&A2.4</td>
+        <td>VAR2.3, VER3.2, M&A2.4</td>
     </tr>
     <tr>
         <td>
