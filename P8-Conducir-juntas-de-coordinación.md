@@ -56,7 +56,7 @@
     </tr>
     </tr>
     <tr>
-      <td>Actualizar Tabla de Valor Ganado ingresando los datos correspondientes de cada tarea. 
+      <td>Actualizar Tabla de Valor Ganado ingresando los datos correspondientes de cada tarea. Revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso de gestión de métricas</a> si es necesario. 
 </td>
       <td>PP3.2, M&A2.3, PMC 1.4</td>
     </tr>
