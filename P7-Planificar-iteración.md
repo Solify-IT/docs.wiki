@@ -54,7 +54,7 @@
     <tr>
       <td>Asignar responsable del cumplimiento del elemento de trabajo</td>
       <td>Miembros del equipo</td>
-      <td>PP 3.3</td>
+      <td>PP 3.3, PMC 1.2</td>
    </tr>
     <tr>
       <td>Agregar elemento de trabajo a la pila de tareas</td>
@@ -70,12 +70,12 @@
     <td rowspan=3>Sanity Check</td>
     <td>Revisar la sensatez del plan (sanity check).</td>
     <td>Miembros del equipo</td>
-    <td></td>
+    <td>PMC 1.1, PMC 1.3</td>
   </tr>
     <tr>
       <td>Asignar de manera voluntaria una tarea a cada miembro para ser encargados de desarrollarla</td>
       <td>Miembro del departamento involucrado</td>
-      <td>PP 3.3</td>
+      <td>PP 3.3, PMC 1.2</td>
    </tr>
     <tr>
       <td>Verificar si los miembros del equipo se compromenten a completar sus tareas.</td>
