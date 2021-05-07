@@ -24,6 +24,12 @@
     </tr>
   </thead>
   <tbody>
+<tr>
+      <td>Pre-planificación</td>
+      <td>Revisar los planes que afectan al proyecto</td>
+      <td>PO, TM, AO</td>
+      <td>PP 3.1</td>
+    </tr>
    <tr>
       <td>Retroalimentación</td>
       <td>Tomar en cuenta el documento de lecciones aprendidas de la iteración anterior, para la nueva planeación.</td>
