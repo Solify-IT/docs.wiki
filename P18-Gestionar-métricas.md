@@ -1,17 +1,18 @@
+# P18: Gestionar métricas
 
 ## Objetivos
 
-  1. Generar un plan basado en las métricas obtenidas.
-  2. Asegurar la obtención, análisis, almacenamiento y comunicación de métricas de los proyectos. 
+  * Generar un plan basado en las métricas obtenidas.
+  * Asegurar la obtención, análisis, almacenamiento y comunicación de métricas de los proyectos. 
 
 ## Involucrados
-  1. Todos los miembros del equipo.
+  * Todos los miembros del equipo.
 
 ## Entradas
 
-  1. Datos generados en el periodo de tiempo que aplique para la métrica. 
-  2. [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas) (solo si es la primera gestión de la métrica). 
-  3. Repositorio de métricas. 
+  * Datos generados en el periodo de tiempo que aplique para la métrica. 
+  * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas) (solo si es la primera gestión de la métrica). 
+  * Repositorio de métricas. 
 
 ## Etapas y descripciones
 
@@ -29,7 +30,7 @@
       <td>Creación</td>
       <td>Si es la primera vez que se gestiona la métrica, regístrala en el reposiotorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
       <td rowspan=10>Miembros del equipo</td>
-      <td>M&A, CM</td>
+      <td>M&A1.1, M&A1.2, CM</td>
     </tr>
     <tr>
       <td rowspan=2>Obtención</td>
@@ -70,7 +71,7 @@
 
 ## Salidas
 
-  1. Repositorio de métricas actualizado.
+  * Repositorio de métricas actualizado.
 
 ## Referencias
   * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas)
