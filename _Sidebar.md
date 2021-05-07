@@ -45,7 +45,8 @@
 * [G11 Comunicación Efectiva](https://github.com/Solify-IT/docs/wiki/G11-Comunicaci%C3%B3n-Efectiva)
 * [G12 Plan de Gestión de Riesgos](https://github.com/Solify-IT/docs/wiki/Plan-de-Gesti%C3%B3n-de-Riesgos)
 * [G14 Creación de Métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas)
-
+* [G15 Identificación de elementos de la configuración y líneas base
+](https://github.com/Solify-IT/docs/wiki/G15-Identificaci%C3%B3n-de-elementos-de-la-configuraci%C3%B3n-y-l%C3%ADneas-base)
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
