@@ -33,7 +33,7 @@
       <td rowspan=6>Planificación</td>
       <td> Identificar al público </td>
       <td rowspan=6>Miembros</td>
-      <td> PMC 1.5</td>
+      <td> PMC 1.5, PP 2.6</td>
     </tr>
     <tr>
     <td> Establecer el propósito de la presentación </td>
