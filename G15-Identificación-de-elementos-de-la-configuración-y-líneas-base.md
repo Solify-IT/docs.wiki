@@ -1,5 +1,5 @@
 ## Descripción
-Esta guía busca explicar qué es un elemento de configuración y cuales serán serán puestos bajo gestión de la configuración dentro del departamento para poder así tener un mayor control de los productos que conforman una línea base.
+Esta guía busca explicar qué es un elemento de configuración y cuales serán puestos bajo gestión de la configuración dentro del departamento para poder así tener un mayor control de los productos que conforman una línea base.
 
 ## Objetivos
 * Conocer los elementos que serán puestos bajo gestión de configuración dentro del departamento y los criterios para identificarlos.
