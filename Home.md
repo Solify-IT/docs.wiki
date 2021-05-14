@@ -19,11 +19,12 @@ y estándares de calidad competitivos a nivel internacional.
 
 
 ## Objetivos
-1. Crear dos soluciones que satisfagan las necesidades del cliente en tiempo, costo y alcance aprobado mediante la firma de satisfacción del cliente; utilizando arquitecturas y prácticas con los atributos de calidad necesarios, para facilitar e impulsar el desarrollo de nuestros clientes durante el semestre escolar Febrero - Junio 2021.
+1. Crear dos soluciones que satisfagan las necesidades del cliente en tiempo, costo y alcance para Junio 2021.
 
-2. Formar un ambiente de trabajo que propicie motivación y confianza logrando un nivel satisfactorio en las encuestas realizadas a los miembros, esto mediante herramientas como Clockify que nos permitan monitorear el tiempo que cada uno destina a sus actividades y así obtener mejores resultados y no sentir el trabajo como una carga, con meta a cumplir para antes de empezar la fase de construcción.
+2. Formar un ambiente de trabajo que propicie motivación y confianza en el departamento.
 
-3. Consolidar Solify como un departamento de tecnologías de la información con mínimo un nivel de madurez 2 en CMMI, mediante practicas descritas en él y la continua mejora de procesos, para asegurar soluciones con altos estándares de calidad durante el semestre escolar Febrero - Junio 2021.
+3. Consolidar Solify como un departamento de tecnologías de la información con un nivel de madurez 3 en CMMI. 
+
 
 
 ## Valores
