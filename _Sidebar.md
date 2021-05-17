@@ -69,7 +69,7 @@
 * [PL0 Plantilla para procesos](https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos)
 * [PL1 Checklist fase de inicio](https://github.com/Solify-IT/docs/wiki/PL1-Checklist-fase-de-inicio)
 * [PL2 Plantilla Matriz de Riesgos](https://docs.google.com/spreadsheets/d/1r24sFOnDGjIt0TvR-WsYcckXOIqTnW4pbiQfAV7dN-0/edit#gid=0)
-
+* [PL3 Plantilla para politicas](https://github.com/Solify-IT/docs/wiki/Plantilla-para-pol%C3%ADticas)
 
 ## Inspecciones de código
 
