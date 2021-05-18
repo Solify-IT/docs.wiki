@@ -31,10 +31,9 @@
      <td> </td>
     </tr>
     <tr>
-     <td>Determinar que tipo de producto de trabajo se evaluará: Si es una Auditoría para un proceso se debe utilizar la plantilla para auditar procesos, 
+     <td>Determinar que tipo de producto de trabajo se evaluará: Si es una auditoría para procesos se debe utilizar la plantilla para auditar procesos, 
          si es un producto de trabajo se debe utilizar la plantilla para evaluar productos de trabajo, si se realizará pair programming, entonces se debe
-         consultar el proceso de * [Programar en parejas](https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas)
-         [modelo de ramas Driessen](https://nvie.com/posts/a-successful-git-branching-model/).
+         consultar el proceso de <a href="https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas">Programar en parejas</a> ó si se trata de un pull request entonces se debe cosultar el proceso para <a href="https://github.com/Solify-IT/docs/wiki/P13-Revisar-un-Pull-Request">Revisar un pull request</a>
      </td>
      <td> Team member 1 y Team member 2 </td>
      <td>  </td>
