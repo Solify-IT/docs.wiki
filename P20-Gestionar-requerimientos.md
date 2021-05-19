@@ -83,7 +83,7 @@ Esto promueve estar con los socios para conocer los criterios de su problema, po
     </tr>
     <tr>
       <td rowspan=2>Revisión</td>
-      <td>Evalúa los requerimientos en base a los criterios establecidos.</td>
+      <td>Evalúa los requerimientos con base en los criterios establecidos.</td>
       <td>PO, Miembros del Equipo</td>
       <td>RM 1.3, REQM</td>
     </tr>
@@ -91,6 +91,17 @@ Esto promueve estar con los socios para conocer los criterios de su problema, po
       <td>Documentar requisitos en Plan de valor ganado y matriz de trazabilidad.</td>
       <td>PO, Miembros del Equipo</td>
       <td>RM 1.3, REQM</td>
+    </tr>
+    <tr>
+      <td rowspan=2>Cambios</td>
+      <td>Al presentarse en la necesidad de hacer un cambio de los requerimientos, documentar dicho cambio en la Bitácora de Cambios de la Matriz de Trazabilidad.</td>
+      <td>PO, Miembros del Equipo</td>
+      <td>RM 1.3/1.5, REQM</td>
+    </tr>
+        <tr>
+      <td>La bitácora de cambios debe incluir la fecha del cambio, un resumen explicando el qué y por qué, el tipo de cambio (nuevo requisito, cambio), requerimientos afectados, impacto y notas.</td>
+      <td>PO, Miembros del Equipo</td>
+      <td>RM 1.3/1.5, REQM</td>
     </tr>
     <tr>
     <td rowspan=1>Aceptación</td>
