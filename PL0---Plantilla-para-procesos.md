@@ -2,19 +2,19 @@
 
 ## Objetivos
 
-  1. \<Objetivo 1 del proceso\>
-  2. \<Objetivo 2 del proceso\>
+  * \<Objetivo 1 del proceso\>
+  * \<Objetivo 2 del proceso\>
   ...
 
 ## Involucrados
-  1. \<Persona1\>
-  2. \<Persona2\>
+  * \<Persona1\>
+  * \<Persona2\>
   ...
 
 ## Entradas
 
-  1. <Entrada 1>
-  2. <Entrada 2>
+  * <Entrada 1>
+  * <Entrada 2>
   ...
 
 
@@ -58,8 +58,10 @@
 
 ## Salidas
 
-  1. \<Salida 1\>
-  2. \<Salida 2\>
+  * \<Salida 1\>
+  * \<Salida 2\>
   ...
 
 ## Enlaces
+
+  * Cualquier enlace que haya sido utilizado en el contenido del proceso se lista en esta sección en bullet points.
