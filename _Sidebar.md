@@ -8,6 +8,8 @@
 * [PO2 Evaluación de procesos](https://github.com/Solify-IT/docs/wiki/PO2-Evaluaci%C3%B3n-de-procesos)
 * [PO3 Manejo de la wiki de Solify](https://github.com/Solify-IT/docs/wiki/PO3-Manejo-de-la-wiki-de-Solify)
 * [PO4 Política de revisión en parejas](https://github.com/Solify-IT/docs/wiki/P04-Pol%C3%ADtica-de-revisi%C3%B3n-en-parejas)
+* [PO5 Política de auditorías](https://github.com/Solify-IT/docs/wiki/PO5-Pol%C3%ADtica-de-auditor%C3%ADas)
+
 
 ## Ética
 * [Código de Ética](https://drive.google.com/file/d/1c7z5rHN5rwLAT8tL74jsHMQQBJlrXi3e/view?usp=sharing)
