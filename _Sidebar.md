@@ -38,6 +38,7 @@
 * [P20 Gestionar Requerimientos](https://github.com/Solify-IT/docs/wiki/P20-Gestionar-requerimientos)
 * [P21 Actualizar o cambiar requerimientos del proyecto](https://github.com/Solify-IT/docs/wiki/P21-Actualizar-o-cambiar-requerimientos-del-proyecto)
 * [P23 Hacer un reporte de estado](https://github.com/Solify-IT/docs/wiki/P23-Hacer-un-reporte-de-estado)
+* [P24 Realizar auditoría](https://github.com/Solify-IT/docs/wiki/P24-Realizar-auditor%C3%ADa)
 
 
 
