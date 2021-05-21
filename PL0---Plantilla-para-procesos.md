@@ -65,3 +65,7 @@
 ## Enlaces
 
   * Cualquier enlace que haya sido utilizado en el contenido del proceso se lista en esta sección en bullet points.
+
+## Cambios
+
+- <fecha de creación en DD/MM/AAAA> - Se crea el proceso.
