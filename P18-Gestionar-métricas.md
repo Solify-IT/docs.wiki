@@ -28,7 +28,7 @@
   <tbody>
     <tr>
       <td>Creación</td>
-      <td>Si es la primera vez que se gestiona la métrica, regístrala en el reposiotorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
+      <td>Si es la primera vez que se gestiona la métrica, regístrala en el repositorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
       <td rowspan=10>Miembros del equipo</td>
       <td>M&A1.1, M&A1.2, CM</td>
     </tr>
