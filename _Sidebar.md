@@ -75,7 +75,7 @@
 * [PL1 Checklist fase de inicio](https://github.com/Solify-IT/docs/wiki/PL1-Checklist-fase-de-inicio)
 * [PL2 Plantilla Matriz de Riesgos](https://docs.google.com/spreadsheets/d/1r24sFOnDGjIt0TvR-WsYcckXOIqTnW4pbiQfAV7dN-0/edit#gid=0)
 * [PL3 Plantilla para politicas](https://github.com/Solify-IT/docs/wiki/Plantilla-para-pol%C3%ADticas)
-* [PL4 Plantilla de informe de auditoría](https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit)
+* [PL4 Plantilla de informe de auditoría](https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit?usp=sharing)
 * [PL5 Plantilla de criterios de auditoría de proceso](https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit?usp=sharing)
 * [PL6 Plantilla de no conformidades](https://docs.google.com/spreadsheets/d/1P-Xas2U-75T7mmUkr48rBJb1RE7R5jmV7j3Jo3NWhnE/edit#gid=1657165314)
 
