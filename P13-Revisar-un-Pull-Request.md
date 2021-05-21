@@ -83,7 +83,7 @@
         <td>
           Si encontraste defectos, una vez registrados en el Defect Log, solicita cambios en el PR para que sean atendidos por el dueño a la brevedad, comunicando los defectos registrados en el Defect Log. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
         </td>
-        <td>VER2.3, M&A2.4</td>
+        <td>VER3.2, VER2.3, M&A2.4</td>
     </tr>
     <tr>
         <td>
