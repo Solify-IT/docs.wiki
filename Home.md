@@ -19,7 +19,7 @@ y estándares de calidad competitivos a nivel internacional.
 
 
 ## Objetivos
-1. Crear dos soluciones que satisfagan las necesidades del cliente en tiempo, costo y alcance para Junio 2021.
+1. Crear dos soluciones que deleiten a los clientes, satisfaciendo y yendo más allá de las necesidades del cliente en tiempo, costo y alcance para Junio 2021.
 
 2. Formar un ambiente de trabajo que propicie motivación y confianza en el departamento.
 
