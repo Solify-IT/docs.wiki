@@ -68,4 +68,4 @@
 
 ## Cambios
 
-- <fecha de creación en DD/MM/AAAA> - Se crea el proceso.
+- <fecha de creación en DD/MM/AAAA> - Se define el proceso.
