@@ -2,7 +2,6 @@
 
 ## Objetivos
 
-  * Generar un plan basado en las métricas obtenidas.
   * Asegurar la obtención, análisis, almacenamiento y comunicación de métricas de los proyectos. 
 
 ## Involucrados
@@ -10,9 +9,7 @@
 
 ## Entradas
 
-  * Datos generados en el periodo de tiempo que aplique para la métrica. 
-  * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas) (solo si es la primera gestión de la métrica). 
-  * Repositorio de métricas. 
+  * Datos generados en el periodo de tiempo que aplique para la métrica.
 
 ## Etapas y descripciones
 
@@ -73,6 +70,7 @@
 ## Salidas
 
   * Repositorio de métricas actualizado.
+  * Action Items
 
 ## Enlaces
   * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas)
