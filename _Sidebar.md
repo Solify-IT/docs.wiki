@@ -9,7 +9,7 @@
 * [PO3 Manejo de la wiki de Solify](https://github.com/Solify-IT/docs/wiki/PO3-Manejo-de-la-wiki-de-Solify)
 * [PO4 Política de revisión en parejas](https://github.com/Solify-IT/docs/wiki/P04-Pol%C3%ADtica-de-revisi%C3%B3n-en-parejas)
 * [PO5 Política de auditorías](https://github.com/Solify-IT/docs/wiki/PO5-Pol%C3%ADtica-de-auditor%C3%ADas)
-* [PO6 Políticas del Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/P06-Plan-del-Proyecto)
+* [PO6 Políticas del Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto)
 
 
 ## Ética
