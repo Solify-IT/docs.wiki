@@ -79,8 +79,9 @@
 * [PL6 Plantilla de no conformidades](https://docs.google.com/spreadsheets/d/1P-Xas2U-75T7mmUkr48rBJb1RE7R5jmV7j3Jo3NWhnE/edit#gid=1657165314)
 * [PL7 Validación de productos de trabajo](https://github.com/Solify-IT/docs/wiki/PL07-Validaci%C3%B3n-de-productos-de-trabajo)
 * [PL8 Plantilla Matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1i_MUeXDYdBC0C0HPrj--DVzxDx8GVxod2I5DcM-PBGs/edit#gid=2108397575)
+* [PL9 Plantilla WBS](https://docs.google.com/spreadsheets/d/1i_MUeXDYdBC0C0HPrj--DVzxDx8GVxod2I5DcM-PBGs/edit#gid=2108397575)
 
 ## Inspecciones de código
 
-* [Historial de inspecciones](https://github.com/Solify-IT/docs/wiki/Historial-de-inspecciones-de-c%C3%B3digo)
+* [Historial de inspecciones](https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing)
 
