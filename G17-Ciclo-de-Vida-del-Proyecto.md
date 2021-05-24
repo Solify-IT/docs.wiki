@@ -6,7 +6,7 @@
 
 Para los proyectos de Desarrollo de Software, estamos siguiendo el ciclo de vida DAD Básico.
 
-![image](file:///C:/Users/mypri/Desktop/Screenshot_11.png)
+![Screenshot_11](https://user-images.githubusercontent.com/46755288/119383844-7a1a0880-bc89-11eb-9e15-044191ecb540.png)
 
 Las fases del modelo son:
 1. Inicio 
@@ -38,6 +38,7 @@ Los objetivos de cada una:
 * Asegurarme que la solución está lista para producción 
 * Desplegar la solución hacía producción
 
+<br><br>
 
 ### Ciclo de Vida Exploratorio
 Para el proyecto de Consolidación del Departamento, nuestro referente es el Ciclo de Vida Exploratorio.
