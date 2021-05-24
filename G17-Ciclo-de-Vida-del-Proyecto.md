@@ -42,4 +42,6 @@ Los objetivos de cada una:
 ### Ciclo de Vida Exploratorio
 Para el proyecto de Consolidación del Departamento, nuestro referente es el Ciclo de Vida Exploratorio.
 
+![Screenshot_12](https://user-images.githubusercontent.com/46755288/119383769-5e166700-bc89-11eb-9782-f0356929e22c.png)
+
 Su enfoque está en aprender algo. Prácticamente es como seguir el método científico para ver como están aceptando las ideas/propuestas de trabajo dentro del Departamento. 
