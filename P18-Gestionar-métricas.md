@@ -24,13 +24,12 @@
   </thead>
   <tbody>
     <tr>
-      <td>Creación</td>
+      <td rowspan=2>Obtención</td>
       <td>Si es la primera vez que se gestiona la métrica, regístrala en el repositorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
       <td rowspan=10>Team Leader</td>
       <td>M&A1.1, M&A1.2, CM</td>
     </tr>
     <tr>
-      <td rowspan=2>Obtención</td>
       <td>Diaramente recolecta los datos que alimentan el repositorio de métricas, para tenerlo lo mas actualizado posible.</td>
       <td rowspan=2>M&A2.1, M&A1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
     </tr>
