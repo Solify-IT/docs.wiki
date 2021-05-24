@@ -34,7 +34,7 @@
     </tr>
     <tr>
       <td>Identifica cualquier riesgo relacionado al plan actual del proyecto y documéntalo con su posible mitigación.</td>
-      <td rowspan=5>Miembros del equipo</td>
+      <td rowspan=4>Miembros del equipo</td>
       <td>PP2.2, RKM2.1, RKM3.1</td>
     </tr>
     <tr>
@@ -42,11 +42,7 @@
       <td>PP2.7</td>
     </tr>
     <tr>
-      <td>Identifica y registra la prioridad, valor y tamaño (story points) del item de trabajo.</td>
-      <td>PP1.2</td>
-    </tr>
-    <tr>
-      <td>Estima el esfuerzo necesario para completar el ítem y regístralo.</td>
+      <td>Usando el WBS, identifica y registra la prioridad, tamaño (story points) y costo del item de trabajo.</td>
       <td>PP1.4</td>
     </tr>
     <tr>
@@ -59,4 +55,3 @@
 ## Salidas
 
   * Una lista de ítems de trabajo priorizada
-
