@@ -24,7 +24,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan=2>Obtención</td>
+      <td rowspan=3>Obtención</td>
       <td>Si es la primera vez que se gestiona la métrica, regístrala en el repositorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
       <td rowspan=10>Team Leader</td>
       <td>M&A1.1, M&A1.2, CM</td>
