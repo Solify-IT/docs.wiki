@@ -64,7 +64,7 @@
     <td rowspan="3">PMC1.6, M&amp;A2.1</td>
   </tr>
   <tr>
-    <td>Utilizar la herramienta [Fluky](https://fluky.io/) para determinar quién empieza con las preguntas</td>
+    <td>Utilizar la herramienta Fluky para determinar quién empieza con las preguntas</td>
     <td>TL</td>
   </tr>
   <tr>
