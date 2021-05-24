@@ -6,6 +6,7 @@
 
 Para los proyectos de Desarrollo de Software, estamos siguiendo el ciclo de vida DAD Básico.
 
+![image](file:///C:/Users/mypri/Desktop/Screenshot_11.png)
 
 Las fases del modelo son:
 1. Inicio 
