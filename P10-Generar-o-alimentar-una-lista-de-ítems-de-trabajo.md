@@ -42,7 +42,7 @@
       <td>PP2.7</td>
     </tr>
     <tr>
-      <td>Usando el WBS, identifica y registra la prioridad, tamaño (story points) y costo del item de trabajo.</td>
+      <td>Usando el <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view">WBS</a>, identifica y registra la prioridad, tamaño (story points) y costo del item de trabajo.</td>
       <td>PP1.4</td>
     </tr>
     <tr>
