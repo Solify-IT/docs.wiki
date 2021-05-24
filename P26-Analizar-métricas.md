@@ -1,5 +1,3 @@
-# P26: Analizar métricas
-
 ## Objetivos
 
   * Analizar comportamientos de métricas para poder tomar mejores decisiones. 
