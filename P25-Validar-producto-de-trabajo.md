@@ -1,4 +1,3 @@
-# P25: Validar producto de trabajo.
 
 ## Objetivos
 
