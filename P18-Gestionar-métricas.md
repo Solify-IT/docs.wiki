@@ -27,11 +27,11 @@
       <td rowspan=3>Obtención</td>
       <td>Si es la primera vez que se gestiona la métrica, regístrala en el repositorio de métricas, asignando id, nombre, objetivos y pregunta que responde. Para mas detalles, consulta la <a href="https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas">Guía de creación de métricas</a>.</td>
       <td rowspan=10>Team Leader</td>
-      <td>M&A1.1, M&A1.2, CM</td>
+      <td>M&A 1.1, M&A 1.2, CM</td>
     </tr>
     <tr>
       <td>Diaramente recolecta los datos que alimentan el repositorio de métricas, para tenerlo lo mas actualizado posible.</td>
-      <td rowspan=2>M&A2.1, M&A1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
+      <td rowspan=2>M&A 2.1, M&A 1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
     </tr>
     <tr>
       <td>Obtener las métricas generadas con los datos ingresados al repositorio de métricas.</td>
@@ -39,7 +39,7 @@
     <tr>
       <td rowspan=5>Análisis</td>
       <td>Identifica los objetivos y preguntas clave de relacionadas a la métrica.</td>
-      <td rowspan=2>M&A2.2, M&A1.4</td>
+      <td rowspan=2>M&A 2.2, M&A 1.4</td>
     </tr>
     <tr>
       <td>Responder a las preguntas definidas en el repositorio de métricas.</td>
@@ -50,7 +50,7 @@
     </tr>
     <tr>
       <td>Después de enteder el comportamiento de las tendencias de las métricas obtenidas, llena el historial de análisis y decisiones del repositorio de métricas con lo observado.</td>
-      <td rowspan=2>M&A2.3, PMC 2.1, PMC 2.2</td>
+      <td rowspan=2>M&A 2.3, PMC 2.1, PMC 2.2</td>
     </tr>
     <tr>
       <td>Después de documentar el análisis, tomen una decisión como equipo y regístrenla de igual manera en la misma fila del historial.</td>
@@ -58,10 +58,10 @@
     <tr>
       <td rowspan=2>Comunicación</td>
       <td>Documenta las métricas y decisiones obtenidas de esta gestión de métricas en el siguiente reporte de estado del departamento.</td>
-      <td>M&A2.3</td>
+      <td>M&A 2.3</td>
     <tr>
       <td>Comunica las métricas y decisiones obtenidas en la siguiente presentación del reporte de estado del departamento.</td>
-      <td>M&A2.4, PP3.1</td>
+      <td>M&A 2.4, PP 3.1</td>
     </tr>
   </tbody>
 </table>
