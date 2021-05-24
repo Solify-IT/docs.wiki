@@ -69,7 +69,7 @@
   <td> PP 1.1 </td>
   </tr>
   <tr>
-  <td>  [Definir el modo de estimación de las tareas de los paquetes de trabajo](https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto)</td>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto">Definir el modo de estimación de las tareas de los paquetes de trabajo</a></td>
   <td> PP 1.2 </td>
   </tr>
   <tr>
