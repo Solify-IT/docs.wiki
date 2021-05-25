@@ -30,7 +30,7 @@
       <td rowspan=6>Identificación</td>
       <td>Organiza prioridades de las necesidades.</td>
       <td>Product Owner</td>
-      <td>PP2.7, RQM1.3</td>
+      <td>PP2.7, REQM1.3</td>
     </tr>
     <tr>
       <td>Identifica cualquier riesgo relacionado al plan actual del proyecto y documéntalo con su posible mitigación.</td>
