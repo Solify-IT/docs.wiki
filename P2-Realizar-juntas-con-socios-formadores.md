@@ -63,10 +63,15 @@
 <td >PMC 1.6, PMC 1.5, PP 3.2</td>
     </tr>
     <tr>
-      <td rowspan=2>Conclusión</td>
+      <td rowspan=3>Conclusión</td>
       <td>Resolver posibles dudas que hayan surgido durante el desarrollo de la reunión.</td>
       <td>Miembros</td>
 <td >PMC 1.5</td>
+    </tr>
+    <tr>
+      <td>Obtener los compromisos del socio formador </td>
+      <td>PO</td>
+      <td>PP 3.3</td>
     </tr>
     <tr>
       <td>Establecer fecha y hora de la próxima reunión.</td>
