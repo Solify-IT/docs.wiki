@@ -57,7 +57,7 @@
   </tr>
   <tr>
   <td rowspan='5'> Definición </td>
-  <td> Definir las fases del ciclo de vida del proyecto </td>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto"> Definir las fases del ciclo de vida del proyecto </a></td>
   <td> PP 1.3 </td>
   </tr>
   <tr>
