@@ -62,7 +62,7 @@
   <td> PP 1.2 </td>
   </tr>
   <tr>
-  <td> Definir el equipo de trabajo </td>
+  <td> Definir el equipo de trabajo con base a los requerimientos y el alcance del proyecto </td>
   <td> PP 2.4 </td>
   </tr>
   <tr>
