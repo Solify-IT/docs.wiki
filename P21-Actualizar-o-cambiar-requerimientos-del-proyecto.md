@@ -30,29 +30,29 @@
     <tr>
       <td>Identificación de las necesidades del socio</td>
       <td>PO, Miembros del Equipo</td>
-      <td>RM 1.1</td>
+      <td>REQM 1.1</td>
     </tr>
     <tr>
       <td rowspan=2>Analisis</td>
       <td>Comparar necesidad del requerimiento </td>
       <td>PO, Miembros del Equipo</td>
-      <td>RM 1.2 </td>
+      <td>REQM 1.2 </td>
     </tr>
     <tr>
       <td>Establecer los criterios para la aceptación de requerimiento</td>
       <td>PO,Miembros del Equipo</td>
-      <td>RM 1.2</td>
+      <td>REQM 1.2</td>
     </tr>
     <tr>
       <td rowspan=2>Revision</td>
       <td>Evaluación del requerimiento con base en los criterios establecidos</td>
       <td>PO, Miembros del Equipo</td>
-      <td>RM 1.3</td>
+      <td>REQM 1.3</td>
     </tr>
     <tr>
       <td>Validacion y entendimiento de los requerimiento</td>
       <td>PO,Miembros del Equipo</td>
-      <td>RM 1.4</td>
+      <td>REQM 1.4</td>
     </tr>
      
   </tbody>
