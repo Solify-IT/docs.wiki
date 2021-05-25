@@ -36,7 +36,7 @@
   <td> PP 2.1 </td>
   </tr>
   <tr>
-  <td> Establecer las habilidades técnicas requeridas  </td>
+  <td> Identificar restricciones en el calendario.  </td>
   <td> PP 2.5 </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@
   <td> PP 1.3 </td>
   </tr>
   <tr>
-  <td>  Definir los objetivos del proyecto </td>
+  <td>  Definir los objetivos SMART del proyecto </td>
   <td> PP 3.3 </td>
   </tr>
   <tr>
