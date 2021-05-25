@@ -37,7 +37,7 @@
   </tr>
    <tr>
   <td> Identificar los riesgos del proyecto </td>
-  <td rowspan='7'> Team Member </td>
+  <td rowspan='8'> Equipo de Trabajo </td>
   <td> PP 2.2, RSKM </td>
   </tr>
   <tr>
@@ -49,17 +49,21 @@
   <td> PP 2.1 </td>
   </tr>
   <tr>
-  <td rowspan='3'> Definición </td>
+  <td rowspan='4'> Definición </td>
   <td> <a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto"> Establecer las fases del ciclo de vida del proyecto </a></td>
   <td> PP 1.3 </td>
   </tr>
   <tr>
-  <td>  Descomponer las fases por paquetes de trabajo de ingenería, utilizando como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
+  <td>  Descomponer las fases por paquetes de trabajo de ingeniería, utilizando como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
   <td> PP 1.1 </td>
   </tr>
   <tr>
   <td> <a href="https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto">Establecer el método de estimación de las tareas de los paquetes de trabajo de ingeniería</a></td>
   <td> PP 1.2 </td>
+  </tr>
+  <tr>
+  <td> Definir el equipo de trabajo </td>
+  <td> PP 2.4 </td>
   </tr>
   <tr>
   <td rowspan='3'> Solución </td>
