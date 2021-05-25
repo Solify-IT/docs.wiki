@@ -32,11 +32,12 @@
   </tr>
   <tr>
   <td> Identificar las habilidades necesarias por los integrantes del equipo </td>
-  <td rowspan='8'> Team Member </td>
+  <td> Architecture Owner, Team Leader </td>
   <td> PP 2.5 </td>
   </tr>
    <tr>
   <td> Identificar los riesgos del proyecto </td>
+  <td rowspan='7'> Team Member </td>
   <td> PP 2.2, RSKM </td>
   </tr>
   <tr>
