@@ -25,14 +25,18 @@
   </thead>
   <tbody>
   <tr>
-  <td rowspan='4'> Identificación </td>
+  <td rowspan='5'> Identificación </td>
   <td> Identificar el equipamiento físico </td>
   <td> Architecture Owner </td>
   <td> PP 2.4 </td>
   </tr>
+  <tr>
+  <td> Identificar las habilidades necesarias por los integrantes del equipo </td>
+  <td rowspan='8'> Team Member </td>
+  <td> PP 2.5 </td>
+  </tr>
    <tr>
   <td> Identificar los riesgos del proyecto </td>
-  <td rowspan='7'> Team Member </td>
   <td> PP 2.2, RSKM </td>
   </tr>
   <tr>
