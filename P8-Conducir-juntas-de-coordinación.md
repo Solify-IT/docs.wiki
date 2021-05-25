@@ -35,12 +35,12 @@
   <tr>
     <td>Según la política del equipo, estar presentes a la hora correspondiente</td>
     <td>Miembro del Equipo</td>
-    <td>PP</td>
+    <td>PP </td>
   </tr>
   <tr>
     <td>Tener listo el <a href="https://fluky.io/" target="_blank" rel="noopener noreferrer">Fluki</a>, el tablero Kanban, y la tabla de valor ganado.</td>
     <td>Team Leader</td>
-    <td>PP</td>
+    <td>PP 2.4</td>
   </tr>
   <tr>
     <td rowspan="10">Coordinación de Actividades</td>
