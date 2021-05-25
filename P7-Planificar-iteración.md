@@ -59,7 +59,7 @@
       <td> TS </td>
    </tr>
     <tr>
-      <td>Descomponer el elemento de trabajo en tareas.</td>
+      <td>Descomponer el elemento de trabajo en tareas. Utilizando como apoyo el <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a></td>
       <td>Miembros del equipo</td>
       <td>PP 1.1</td>
    </tr>
@@ -74,7 +74,7 @@
       <td></td>
    </tr>
     <tr>
-      <td>Actualización de la estimación.</td>
+      <td> Estimar las tareas del ítem de trabajo. Utilizando como apoyo el <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a></td>
       <td>Miembro del departamento involucrado</td>
       <td>PP 1.4</td>
    </tr>
