@@ -66,7 +66,7 @@
     <tr>
       <td>Asignar responsable del cumplimiento del elemento de trabajo</td>
       <td>Miembros del equipo</td>
-      <td>PP 3.3, PMC 1.2 RM 1.2</td>
+      <td>PP 3.3, PMC 1.2 REQM 1.2</td>
    </tr>
     <tr>
       <td>Agregar elemento de trabajo a la pila de tareas</td>
@@ -87,7 +87,7 @@
     <tr>
       <td>Asignar de manera voluntaria una tarea a cada miembro para ser encargados de desarrollarla</td>
       <td>Miembro del departamento involucrado</td>
-      <td>PP 3.3, PMC 1.2 RM 1.2</td>
+      <td>PP 3.3, PMC 1.2 REQM 1.2</td>
    </tr>
     <tr>
       <td>Verificar si los miembros del equipo se compromenten a completar sus tareas.</td>
