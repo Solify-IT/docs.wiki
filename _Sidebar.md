@@ -41,7 +41,7 @@
 * [P23 Hacer un reporte de estado](https://github.com/Solify-IT/docs/wiki/P23-Hacer-un-reporte-de-estado)
 * [P24 Realizar auditoría](https://github.com/Solify-IT/docs/wiki/P24-Realizar-auditor%C3%ADa)
 * [P25 Validar producto de trabajo](https://github.com/Solify-IT/docs/wiki/P25-Validar-producto-de-trabajo)
-* [P26 Definir Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/P25-Validar-producto-de-trabajo)
+* [P26 Definir Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/P26-Definir-el-Plan-del-Proyecto)
 
 ## Guías
 * [G1 Uso de Calendario de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
