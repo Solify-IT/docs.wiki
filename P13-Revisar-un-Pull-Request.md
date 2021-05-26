@@ -9,7 +9,7 @@
 
 ## Entradas
 
-  * Un PR listo para revisión. 
+  * Pull Request
 
 ## Etapas y descripciones
 
