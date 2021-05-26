@@ -32,7 +32,7 @@
     <tr>
       <td rowspan=6>Planificación</td>
       <td> Identificar al público </td>
-      <td rowspan=6>Team Leader</td>
+      <td rowspan=6>Team Leader o Program Manager</td>
       <td> PMC 1.5, PP 2.6</td>
     </tr>
     <tr>
