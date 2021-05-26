@@ -48,10 +48,6 @@
   <td> PP 1.3 </td>
   </tr>
   <tr>
-  <td><a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto">Identificar los principales hitos del proyecto</a>  </td>
-  <td> PP 2.1 </td>
-  </tr>
-  <tr>
   <td>  Definir los paquetes de trabajo de ingeniería, Para su captura utilizar como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
   <td> PP 1.1 </td>
   </tr>
@@ -62,6 +58,10 @@
   <tr>
   <td> Definir el equipo de trabajo con base a los requerimientos y el alcance del proyecto </td>
   <td> PP 2.4 </td>
+  </tr>
+  <tr>
+  <td><a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto">Identificar los principales hitos del proyecto</a>  </td>
+  <td> PP 2.1 </td>
   </tr>
   <tr>
   <td rowspan='3'> Solución </td>
