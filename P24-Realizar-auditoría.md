@@ -83,7 +83,7 @@
       <td>PPQA SP1.1, PPQA SP2.1, PPQA SP2.2, VER SP 3.2, CM SP 2.1</td>
     </tr>
   <tr>
-      <td>Registrar las recomendaciones en el <a href="https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit">Informe de auditoría</a>para que la persona encargada de la resolución de las no conformidades tenga mayor contexto</td>
+      <td>Registrar las recomendaciones en el <a href="https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit"> Informe de auditoría</a> para que la persona encargada de la resolución de las no conformidades tenga mayor contexto</td>
       <td> Auditor 2</td>
       <td>PPQA SP1.1, PPQA SP2.2, VER SP 3.2, CM SP 2.1</td>
     </tr>
