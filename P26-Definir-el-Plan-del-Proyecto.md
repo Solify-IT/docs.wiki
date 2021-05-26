@@ -1,3 +1,4 @@
+
 ## Objetivos
 
   * Definir el plan inicial del proyecto.
@@ -22,13 +23,13 @@
   </thead>
   <tbody>
   <tr>
-  <td rowspan='5'> Identificación </td>
+  <td rowspan='4'> Identificación </td>
   <td> Identificar el equipamiento físico </td>
   <td> Architecture Owner </td>
   <td> PP 2.4 </td>
   </tr>
   <tr>
-  <td> Identificar las habilidades necesarias por los integrantes del equipo.  </td>
+  <td> Identificar las habilidades necesarias por los integrantes del equipo</td>
   <td> Architecture Owner, Team Leader </td>
   <td> PP 2.5 </td>
   </tr>
@@ -42,13 +43,13 @@
   <td> PP 2.6 </td>
   </tr>
   <tr>
-  <td> Identificar los principales hitos </td>
-  <td> PP 2.1 </td>
-  </tr>
-  <tr>
-  <td rowspan='4'> Definición </td>
+  <td rowspan='5'> Definición </td>
   <td> <a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto"> Establecer las fases del ciclo de vida del proyecto </a></td>
   <td> PP 1.3 </td>
+  </tr>
+  <tr>
+  <td><a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto">Identificar los principales hitos del proyecto</a>  </td>
+  <td> PP 2.1 </td>
   </tr>
   <tr>
   <td>  Definir los paquetes de trabajo de ingeniería, Para su captura utilizar como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
