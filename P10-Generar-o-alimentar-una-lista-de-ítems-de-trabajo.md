@@ -2,7 +2,7 @@
 ## Objetivos
 
   * Tener una lista con los ítems de trabajo de un proyecto 
-  * Conocer a un mayor detalle los requisitos de un proyecto
+  * Conocer a mayor detalle los requisitos de un proyecto
 
 ## Involucrados
   * Todos los miembros del equipo de trabajo
