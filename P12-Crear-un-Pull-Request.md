@@ -7,7 +7,7 @@
 
 ## Entradas
 
-  * Cambios en el código
+  * Cambios en el código revisado individualmente con el [checklist de código](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental).
   * Necesidad de revisión de código. 
 
 ## Etapas y descripciones
@@ -51,12 +51,8 @@
       <td>VER1.3, CM2.1</td>
     </tr>
     <tr>
-      <td rowspan=2>Creación de entorno de prueba</td>
-      <td>Decidir si se necesita un entorno de prueba en la nube o solamente descargar la rama con los cambios y probar localmente. Si se necesita un entorno en la nube, en el pipeline actual de Heroku crear dos nuevas aplicaciones: una para backend y otra para frontend. Apoyarse de su dueño de arquitectura para tener la configuración adecuada.</td>
-      <td>VER1.2, CM2.1</td>
-    </tr>
-    <tr>
-      <td>Notificar en el medio de comunicación adecuado que se ha creado un nuevo PR y que está listo para revisión. Así mismo, notificar si es necesario o no el entorno de pruebas en la nube.</td>
+      <td>Notificación</td>
+      <td>Notificar en el medio de comunicación adecuado que se ha creado un nuevo PR y que está listo para revisión.</td>
       <td>VER2.1, CM2.1</td>
     </tr>
 
@@ -65,8 +61,7 @@
 
 ## Salidas
 
-  * Pull Request completo
-  * Entorno de pruebas (ya sea en la nube o local). 
+  * Pull Request
 
 ## Referencias
 [Conventional Commits V1.0.0 (CC)][1]
