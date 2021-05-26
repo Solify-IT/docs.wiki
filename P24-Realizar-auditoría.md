@@ -34,7 +34,7 @@
       <td> VER SP1.1, CM SP1.1</td>
     </tr>
     <tr>
-      <td>Hacer una copia de la última versión del <a href="https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit">Informe de auditoría</a> y nombrarla con el identificador:  AU(Número de 
+      <td>Hacer una copia de la última versión del <a href="https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit">Informe de auditoría</a> y nombrarla con el identificador:  AU(Número de 
                 auditoría)_(Nombre del proceso a auditar) y guardarla en la carpeta Auditorías</td>
       <td >Auditor 1</td>
       <td> PPQA SP2.2, VER SP1.2, CM SP2.1</td>
@@ -45,13 +45,13 @@
       <td> VER SP1.2</td>
     </tr>
  <tr>
-      <td>De acuerdo al <a href="https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit">Informe de auditoría</a> plantilla, llenar los campos correspondientes para iniciar con la auditoría </td>
+      <td>De acuerdo al <a href="https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit">Informe de auditoría</a> plantilla, llenar los campos correspondientes para iniciar con la auditoría </td>
       <td >Auditor 1 y Auditor 2</td>
       <td>VER SP1.2</td>
     </tr>
     <tr>
       <td rowspan=2>Preparación</td>
-      <td>Abrir el documento donde se encuentra la plantilla <a href="https://docs.google.com/document/d/1tL0oHrttKqHvtn7hW4eL29pJxbjIE-APwM65ENuBpA4/edit">Criterios de auditoría</a> correspondiente al elemento de configuración a auditar: ( <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1686741355">proceso</a>,<a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=26989366">guía</a>, <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1607334260">política</a>, <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1505476367">checklist</a>,  <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1396401321">plantilla</a> )  , hacer una copia en el mismo documento y colocarla en una hoja nueva, nombrarla con el nombre de su informe de auditoría correspondiente</td>
+      <td>Abrir el documento donde se encuentra la plantilla <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1686741355">Criterios de auditoría</a> correspondiente al elemento de configuración a auditar: ( <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1686741355">proceso</a>,<a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=26989366">guía</a>, <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1607334260">política</a>, <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1505476367">checklist</a>,  <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=1396401321">plantilla</a> )  , hacer una copia en el mismo documento y colocarla en una hoja nueva, nombrarla con el nombre de su informe de auditoría correspondiente</td>
       <td>Auditor 1 </td>
 <td>VER SP1.2</td>
     </tr>
