@@ -1,9 +1,6 @@
-
-
-
 ## Objetivos
 
-  * Definir el plan del proyecto.
+  * Definir el plan inicial del proyecto.
  
 ## Involucrados
   * Team Members
@@ -31,7 +28,7 @@
   <td> PP 2.4 </td>
   </tr>
   <tr>
-  <td> Identificar las habilidades necesarias por los integrantes del equipo </td>
+  <td> Identificar las habilidades necesarias por los integrantes del equipo.  </td>
   <td> Architecture Owner, Team Leader </td>
   <td> PP 2.5 </td>
   </tr>
@@ -54,7 +51,7 @@
   <td> PP 1.3 </td>
   </tr>
   <tr>
-  <td>  Descomponer las fases por paquetes de trabajo de ingeniería, utilizando como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
+  <td>  Definir los paquetes de trabajo de ingeniería, Para su captura utilizar como recurso la plantilla <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a> </td>
   <td> PP 1.1 </td>
   </tr>
   <tr>
