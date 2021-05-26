@@ -35,7 +35,7 @@
     </tr>
     <tr>
       <td>Hacer una copia de la última versión del <a href="https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit">Informe de auditoría</a> y nombrarla con el identificador:  AU(Número de 
-                auditoría)_(Nombre del proceso a auditar) y guardarla en la carpeta Auditorías</td>
+                auditoría)_(Nombre del proceso a auditar) y guardarla en la carpeta Auditorías y posteriormente en la carpeta AU(número de auditoría a realizar)</td>
       <td >Auditor 1</td>
       <td> PPQA SP2.2, VER SP1.2, CM SP2.1</td>
     </tr>
