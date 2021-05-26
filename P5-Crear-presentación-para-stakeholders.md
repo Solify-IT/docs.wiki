@@ -97,4 +97,4 @@
 
 ## Cambios
 
-- 26/05/2021 - Se corrigen los encargados de las actividades. 
+- 26/05/2021 - Se corrigen los encargados de las actividades y se añade N/A a actividades que no aplican a CMMI.
