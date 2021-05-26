@@ -29,7 +29,7 @@
   <tbody>
     <tr>
       <td rowspan=4>Análisis</td>
-      <td>Definir el <a href="https://github.com/Solify-IT/docs/wiki/G15-Identificaci%C3%B3n-de-elementos-de-la-configuraci%C3%B3n-y-l%C3%ADneas-base">elemento de la configuración</a> (proceso, guía, platilla, checklist o política) que se va a auditar</td>
+      <td>Definir el <a href="https://github.com/Solify-IT/docs/wiki/G15-Identificaci%C3%B3n-de-elementos-de-la-configuraci%C3%B3n-y-l%C3%ADneas-base">elemento de la configuración</a> (proceso, guía, platilla, checklist o política) que se va a auditar de acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/PO5-Pol%C3%ADtica-de-auditor%C3%ADas">política de auditorías</a> </td>
       <td>Auditor 1 y Auditor 2</td>
       <td> VER SP1.1, CM SP1.1</td>
     </tr>
