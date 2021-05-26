@@ -95,5 +95,7 @@
 ## Salidas
 
   * Presentación completa y practicada
-  
 
+## Cambios
+
+- 26/05/2021 - Se corrigen los encargados de las actividades. 
