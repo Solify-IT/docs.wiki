@@ -25,17 +25,17 @@
   <tbody>
     <tr>
       <td rowspan=64>Acercamiento</td>
-      <td>Reunirse con la persona del conflicto.</td>
+      <td>Reunirse con la persona del conflicto</td>
       <td>Miembro del departamento involucrado</td>
       <td>PMC 1.2</td>
     </tr>
     <tr>
-      <td>Describir la situación y el sentimiento que genera.</td>
+      <td>Describir la situación y el sentimiento que genera</td>
       <td>Miembro del departamento involucrado</td>
 <td> PMC 2.1</td>
     </tr>
     <tr>
-      <td>Pedir la acción concreta que se desea de la otra persona.</td>
+      <td>Pedir la acción concreta que se desea de la otra persona</td>
       <td>Miembro del departamento involucrado</td>
 <td> PMC 1.2 PMC 2.2 </td>
     </tr>
