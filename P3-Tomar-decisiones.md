@@ -32,11 +32,11 @@
       <td rowspan=2>Introducción</td>
       <td>Esperar a todos los integrantes de la reunión</td>
       <td rowspan=4>Team Leader</td>
-      <td ></td>
+      <td > OPD 1.7</td>
     </tr>
     <tr>
       <td>Presentar tema/introducción de la reunión</td>
-<td ></td>
+<td > PP 3.1</td>
     </tr>
     <tr>
       <td rowspan=9>Desarrollo</td>
