@@ -62,10 +62,15 @@
 
 ## Salidas
 
-  1. Bitácora de validación de productos.
-  2. Posible nueva fecha de validación.
+  1. Producto Validado.
+  2. Retroalimentación.
+  3. Posible nueva fecha de validación.
 
 ## Enlaces
 
 * [PL7 Validación de productos de trabajo](https://github.com/Solify-IT/docs/wiki/PL07-Validaci%C3%B3n-de-productos-de-trabajo)
 * [Guía de Validación de productos de trabajo](https://github.com/Solify-IT/docs/wiki/G16-Validaci%C3%B3n-de-productos-de-trabajo)
+
+## Cambios
+
+- 27/05/2021 - Se corrigen las salidas.
