@@ -30,7 +30,7 @@
   <tbody>
     <tr>
       <td rowspan=2>Introducción</td>
-      <td>Esperar a todos los integrantes de la reunión</td>
+      <td>Según las <a href="https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas"> políticas del departamento. </a> Esperar a todos los integrantes de la reunión</td>
       <td rowspan=4>Team Leader</td>
       <td > OPD 1.7</td>
     </tr>
