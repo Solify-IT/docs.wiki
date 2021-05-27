@@ -43,6 +43,7 @@
 * [P25 Validar producto de trabajo](https://github.com/Solify-IT/docs/wiki/P25-Validar-producto-de-trabajo)
 * [P26 Definir Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/P26-Definir-el-Plan-del-Proyecto)
 * [P27 Convertir retroalimentación a tareas del plan](https://github.com/Solify-IT/docs/wiki/P27-Convertir-retroalimentaci%C3%B3n-a-tareas-del-plan)
+* [P28 Analizar métricas](https://github.com/Solify-IT/docs/wiki/P28-Analizar-m%C3%A9tricas)
 
 ## Guías
 * [G1 Uso de Calendario de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
