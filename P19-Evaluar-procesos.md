@@ -68,7 +68,7 @@
       <td> PPQA SP2.1</td>
     </tr>
     <tr>
-      <td>En la junta de coordinación diaria se debe asignar a responsables de hacer las correcciones en los procesos</td>
+      <td>En la junta de coordinación de departamento se debe asignar a responsables de hacer las correcciones en los procesos</td>
       <td>Evaluador</td>
       <td>PPQA SP2.2, CM SP2.2, VER SP3.2</td>
     </tr>
