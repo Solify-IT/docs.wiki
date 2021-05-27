@@ -26,7 +26,7 @@
     <tr>
       <td rowspan=3>Pre revisión.</td>
         <td>
-          De acuerdo al checklist del dueño del PR definido al escribir la descripción, realiza la verificación de los items escritos. Si algo no se encuentra presente, registra el defecto en el Defect Log actual y corrige a la brevedad. 
+          De acuerdo al checklist del dueño del PR definido al escribir la descripción, realiza la verificación de los ítems escritos. Si algo no se encuentra presente, registra el defecto en el Defect Log actual y corrige a la brevedad. 
         </td>
         <td rowspan=3>Autor del PR.</td>
         <td>VER1.1, M&A2.1, M&A2.3</td>
@@ -109,6 +109,8 @@
 ## Referencias
 
 [Proceso para gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
+[Bitácora de defectos - Soolers](https://docs.google.com/spreadsheets/d/1MVEE5b19y5CxzQJxFSf31RyKIn8mhyHfYt4_y15_M5A/edit#gid=1880816928)
+[Bitácora de defectos - Snorlax](https://docs.google.com/spreadsheets/d/1x022IPg3fytUQ_NxFjkgHFoTU2oBt1hXvNUFo9ZFTHs/edit#gid=848731056)
 
 ## Cambios
 
