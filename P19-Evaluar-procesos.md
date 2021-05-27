@@ -31,7 +31,7 @@
       <td>CM SP1.1, VER SP1.1</td>
     </tr>
     <tr>
-      <td>Leer detalladamente la rúbrica de evaluación
+      <td>Leer detalladamente la <a href="https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961">rúbrica de evaluación</a>
       <td>Evaluador</td>
       <td> CM SP1.1, VER SP1.3</td>
     </tr>
