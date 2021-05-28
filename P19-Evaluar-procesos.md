@@ -1,16 +1,16 @@
-
 ## Objetivos
 
-- Evaluar los procesos de la wiki para que se encuentren estructurados de manera correcta
+- Institucionalizar un proceso dentro de la wiki de Solify
 - Monitorear la corrección y estado de los procesos de la wiki
 
 
 ## Involucrados
+- Autor
 - Evaluador
 
 
 ## Entradas
--  Procesos a evaluar
+-  Propuesta de proceso o PIP
 
 ## Etapas y descripciones
 
@@ -24,51 +24,72 @@
     </tr>
   </thead>
   <tbody>
+<tr>
+      <td rowspan=3>Propuesta</td>
+      <td>Abre un nuevo issue en la wiki de Solify con el nombre del proceso identificado</td>
+      <td>Autor</td>
+      <td>OPD SP1.1</td>
+    </tr>
+    <tr>
+      <td>Verifica que cumpla con el Check List para evaluar procesos y la plantilla publicada en la wiki. </td>
+      <td>Autor</td>
+      <td> OPD SP1.1, VER SP1.3</td>
+    </tr>
+    <tr>
+      <td>Solicita la revisión para que realicen la revisión del nuevo proceso</td>
+      <td >Autor</td>
+      <td> OPD SP1.3 </td>
+   </tr>
     <tr>
       <td rowspan=4>Análisis</td>
-      <td>Leer detalladamente el proceso a evaluar</td>
+      <td>Lee detalladamente el proceso a evaluar</td>
       <td>Evaluador</td>
       <td>CM SP1.1, VER SP1.1</td>
     </tr>
     <tr>
-      <td>Leer detalladamente la <a href="https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961">rúbrica de evaluación</a>
+      <td>Lee detalladamente la rúbrica de evaluación
       <td>Evaluador</td>
       <td> CM SP1.1, VER SP1.3</td>
     </tr>
     <tr>
-      <td> Crear un documento con el nombre "Evaluación de procesos (número de evaluación) <fecha de evaluación></td>
+      <td> Crea un documento con el nombre "Evaluación de procesos (número de evaluación) <fecha de evaluación></td>
       <td >Evaluador</td>
       <td> CM SP2.2, VER SP1.2</td>
    </tr>
  <tr>
-      <td> Copiar la rúbrica de evaluación al documento creado para cada proceso </td>
+      <td> Copia la rúbrica de evaluación al documento creado para cada proceso </td>
       <td >Evaluador</td>
       <td> CM SP2.2,  VER SP1.2</td>
    </tr>
     <tr>
-      <td rowspan=3>Evaluación</td>
-      <td>Revisar el contenido del proceso con cada criterio de evaluación de la rúbrica</td>
+      <td rowspan=4>Evaluación</td>
+      <td>Revisa el contenido del proceso con cada criterio de evaluación de la rúbrica</td>
       <td>Evaluador</td>
       <td> PPQA SP1.1</td>
     </tr>
     <tr>
-      <td>Si se identifica que está incorrecto, entonces marcar la casilla "Cumple" con la opción "No" y la casilla "Estado" con la opción "Identificado"</td>
+      <td>Si se identifica que está incorrecto, entonces marca la casilla "Cumple" con la opción "No" y la casilla "Estado" con la opción "Identificado"</td>
       <td>Evaluador</td>
       <td>PPQA SP1.1, PPQA SP1.2, VER SP3.1</td>
     </tr>
 <tr>
-      <td>Si se identifica que está incorrecto, entonces en la casilla "Comentarios" el evaluador debe escribir sus observaciones para corrección</td>
+      <td>Si se identifica que está incorrecto, entonces en la casilla "Comentarios" escribe las observaciones para su corrección</td>
       <td>Evaluador</td>
       <td>CM SP2.1, PPQA SP1.1, PPQA SP1.2, VER SP3.1</td>
     </tr>
+<tr>
+      <td>Documenta los resultados de la revisión de acuerdo con el Check List como un comentario del issue para su historial</td>
+      <td>Evaluador</td>
+      <td>PPQA SP2.2</td>
+    </tr>
   <tr>
       <td rowspan=2>Comunicación</td>
-      <td>El evaluador debe comunicar al departamento por medio del canal de slack Solify-evaluación-procesos</td>
+      <td>Se Comunica al departamento por medio del canal de slack #solify-centro-de-notificaciones, de forma automática.</td>
       <td>Evaluador</td>
       <td> PPQA SP2.1</td>
     </tr>
     <tr>
-      <td>En la junta de coordinación de departamento se debe asignar a responsables de hacer las correcciones en los procesos</td>
+      <td>En la junta de coordinación diaria se debe asignar a responsables de hacer las correcciones en los procesos</td>
       <td>Evaluador</td>
       <td>PPQA SP2.2, CM SP2.2, VER SP3.2</td>
     </tr>
@@ -78,9 +99,11 @@
 
 ## Salidas
 
-- Proceso corregido
+- Nuevo proceso implementado o corregido
 
 ## Referencias
-* [Rúbrica de evaluación](https://docs.google.com/spreadsheets/d/1TRzQsf1-qVT5h8O2V9JvlKqz_viUyDT3_Vio_nlFJuU/edit#gid=1392648961)
+* [Checklist para revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
+* [Plantilla para procesos](https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos)
+
 
 
