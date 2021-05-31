@@ -45,6 +45,7 @@
 * [P27 Convertir retroalimentación a tareas del plan](https://github.com/Solify-IT/docs/wiki/P27-Convertir-retroalimentaci%C3%B3n-a-tareas-del-plan)
 * [P28 Analizar métricas](https://github.com/Solify-IT/docs/wiki/P28-Analizar-m%C3%A9tricas)
 * [P29 Convertir retroalimentación en tareas del plan](https://github.com/Solify-IT/docs/wiki/P29-Convertir-retroalimentaci%C3%B3n-en-tareas-del-plan)
+* [P30 Identificar necesidades del cliente](https://github.com/Solify-IT/docs/wiki/P30-Identificar-necesidades-del-cliente)
 
 ## Guías
 * [G1 Uso de Calendario de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
