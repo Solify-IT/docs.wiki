@@ -42,7 +42,7 @@
       <td rowspan=3>Planeación</td>
       <td>De acuerdo a la arquitectura actual de la solución y las prioridades identificadas en el paso anterior, organiza y los milestones a construir y las posibles dependencias entre dichos milestones.</td>
       <td rowspan=3>Product Owner, Architect Owner, Team Leader</td>
-      <td>PP 2.7, TS</td>
+      <td>PP 2.7</td>
     </tr>
     <tr>
       <td>De acuerdo a la duración de cada iteración de construcción (definida en la forma de trabajo de cada equipo), define la duración y fecha de finalización de los milestones.</td>
