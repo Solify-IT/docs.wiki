@@ -37,8 +37,8 @@
     <tr>
       <td rowspan=3>Obtención</td>
       <td>Recolecta periódicamente los datos que alimentan el repositorio de métricas, para tenerlo lo mas actualizado posible. En tu repositorio de métricas está especificado cada cuánto se debe medir.</td>
-      <td rowspan=3>M&A2.1, M&A1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
       <td>Miembros del equipo</td>
+      <td rowspan=3>M&A2.1, M&A1.3, PMC 1.4, PMC 1.6, PMC 1.7</td>
     </tr>
     <tr>
       <td>Obtener las métricas generadas con los datos ingresados al repositorio de métricas, apoyándote de la ubicación de la métrica y más datos en el repositorio de métricas.</td>
@@ -51,8 +51,9 @@
     <tr>
       <td rowspan=2>Comunicación</td>
       <td>Documenta y comunica esta gestión de métricas en el siguiente reporte de estado del departamento.</td>
-      <td>M&A2.3</td>
       <td>Miembros del equipo</td>
+      <td>M&A2.3</td>
+      
   </tbody>
 </table>
 
