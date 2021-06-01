@@ -51,8 +51,8 @@
     <tr>
       <td rowspan=2>Comunicación</td>
       <td>Documenta y comunica esta gestión de métricas en el siguiente reporte de estado del departamento.</td>
-       <td>Miembros del equipo</td>
       <td>M&A2.3</td>
+      <td>Miembros del equipo</td>
   </tbody>
 </table>
 
