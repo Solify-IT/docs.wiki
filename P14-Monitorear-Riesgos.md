@@ -6,12 +6,12 @@
 
 
 ## Involucrados
-  * Equipo del Proyecto.
+  * Equipo del proyecto.
  
 ## Entradas
 
   * Proyecto
-  * Matriz de Riesgos
+  * Matriz de riesgos
 
 
 ## Etapas y descripciones
@@ -27,7 +27,7 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan=4>Seguimiento de Riesgos</td>
+      <td rowspan=4>Seguimiento de riesgos</td>
       <td>1.1 Dar a conocer los riesgos que han sucedido, su estado actual y resultados.</td>
       <td>Miembro</td>
       <td>MA 2.4 PMC 1.3</td>
@@ -53,7 +53,7 @@
 
 ## Salidas
 
-  * Matriz de Riesgos actualizada.
+  * Matriz de riesgos actualizada.
   * Decisiones para la forma de trabajo
 
 
