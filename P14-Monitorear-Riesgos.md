@@ -29,17 +29,17 @@
     <tr>
       <td rowspan=4>Seguimiento de Riesgos</td>
       <td>1.1 Dar a conocer los riesgos que han sucedido, su estado actual y resultados.</td>
-      <td>Todos</td>
+      <td>Miembro</td>
       <td>MA 2.4 PMC 1.3</td>
     </tr>
     <tr>
       <td>1.2 Identificar los riesgos nuevos y eliminados de acuerdo con la discusión.</td>
-      <td>Todos</td>
+      <td>Miembro</td>
       <td> PMC 1.3 PMC 1.7 PMC 2.2 RSKM 2.2 RSKM 3.1 RSKM 3.2</td>
     </tr>
     <tr>
       <td>1.3 Revaluación de los riesgos restantes para verificar su prioridad y probabilidad, así como su seguimiento.</td>
-      <td>Todos</td>
+      <td>Miembro</td>
       <td>PMC 1.7 PMC 2.2 RSKM 2.2 </td>
     </tr>
     <tr>
