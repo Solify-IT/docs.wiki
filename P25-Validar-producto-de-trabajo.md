@@ -3,6 +3,7 @@
 
   1. Validar que los productos desarrollados sean los correctos.
   2. Informar a los interesados sobre el estado de los productos de trabajo.
+  3. Obtener compromisos de los interesados en el proyecto.
 
 ## Involucrados
   1. Miembros del equipo.
