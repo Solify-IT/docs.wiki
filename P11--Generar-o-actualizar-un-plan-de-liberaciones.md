@@ -30,22 +30,22 @@
   <tbody>
     <tr>
       <td rowspan=2>Identificación</td>
-      <td>Decide el número de liberaciones necesarias para poder validar la mayor cantidad de veces tu solución con el socio formador</td>
-      <td rowspan=2>Product Owner</td>
-      <td>PP 1.3</td>
-    </tr>
-    <tr>
       <td>Identifica los milestones necesarios para completar el proyecto.</td>
+      <td rowspan=2>Product Owner</td>
       <td>PP 2.1</td>
     </tr>
     <tr>
+      <td>Define la cantidad de de veces que se puede realizar una entrega de valor del sistema al socio formador(liberación).</td>
+      <td>PP 1.3</td>
+    </tr>
+    <tr>
       <td rowspan=3>Planeación</td>
-      <td>De acuerdo a la arquitectura actual de la solución y las prioridades identificadas en el paso anterior, organiza y los milestones a construir y las posibles dependencias entre dichos milestones.</td>
+      <td>Organiza y los milestones y las posibles dependencias entre los mismos</td>
       <td rowspan=3>Product Owner, Architect Owner, Team Leader</td>
       <td>PP 2.7 TS 1.2</td>
     </tr>
     <tr>
-      <td>De acuerdo a la duración de cada iteración de construcción (definida en la forma de trabajo de cada equipo), define la duración y fecha de finalización de los milestones.</td>
+      <td>Define la duración y fecha de finalización de los milestones.</td>
       <td>PP 2.7</td>
     </tr>
     <tr>
