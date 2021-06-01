@@ -30,7 +30,7 @@
       <td rowspan=2>Recolección</td>
       <td>Recolecta la retroalimentación a ser analizada de acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-para-atender-retroalimentaci%C3%B3n">Guía para atender retroalimentación.</a>.</td>
       <td rowspan=5>Team Leader o Program Manager</td>
-      <td rowspan=2>PMC2.1</td>
+      <td rowspan=2>PMC2.1, OPF1.3</td>
     </tr>
     <tr>
       <td>Basandote en la <a href="https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-para-atender-retroalimentaci%C3%B3n">guía</a>, determina si los elementos son elegibles para una acción correctiva.</td>
