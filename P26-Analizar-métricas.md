@@ -52,7 +52,8 @@
 ## Salidas
 
   * Repositorio de métricas actualizado.
-  * Posible reporte de inconsistencias en métricas.
+  * Análisis de métricas.
+  * Posibles decisiones.
 
 ## Enlaces
   * [Guía de creación de métricas](https://github.com/Solify-IT/docs/wiki/G14-Creaci%C3%B3n-de-M%C3%A9tricas)
