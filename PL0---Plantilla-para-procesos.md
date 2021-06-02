@@ -1,4 +1,4 @@
-``` md
+
 # \<ID del proceso\> : \<Nombre del proceso\>
 
 ## Objetivos
@@ -70,4 +70,3 @@ _Los resultados obtenidos al completar el proceso. Deben de estar alineados con 
 _Aquí se documentan las fechas de creación, así como los cambios efectuados._
 
 - <fecha de creación en DD/MM/AAAA> - Se define el proceso.
-```
