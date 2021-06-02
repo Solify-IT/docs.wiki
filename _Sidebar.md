@@ -73,8 +73,8 @@
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
 * [CL2 Revisión de guías](https://github.com/Solify-IT/docs/wiki/CL2-Revisión-de-gu%C3%ADas)
 * [CL3 Revisión de código](https://github.com/Solify-IT/docs/wiki/Checklist-de-código-departamental)
-* [CL4 Criterio de aceptación para lista de Requisitos](https://github.com/Solify-IT/docs/wiki/CL4-Criterio-de-aceptaci%C3%B3n-para-lista-de-requerimientos)
-* [CL5 Checklist para Documentación de Cambios de Requisitos](https://github.com/Solify-IT/docs/wiki/CL5---Checklist-para-Documentación-de-Cambios-de-Requerimientos)
+* [CL4 Criterio de aceptación para lista de requisitos](https://github.com/Solify-IT/docs/wiki/CL4-Criterio-de-aceptaci%C3%B3n-para-lista-de-requisitos)
+* [CL5 Checklist para Documentación de Cambios de Requisitos](https://github.com/Solify-IT/docs/wiki/CL5---Checklist-para-Documentaci%C3%B3n-de-Cambios-de-Requisitos)
 
 ## Recursos generales
 * [RE1 Recursos educativos](https://github.com/Solify-IT/docs/wiki/RE1-Recursos-educativos) 
