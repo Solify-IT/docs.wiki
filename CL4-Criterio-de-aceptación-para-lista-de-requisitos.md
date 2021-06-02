@@ -1,6 +1,6 @@
 - [ ] Claros y correctamente enunciados.
 
-- [ ] Hay consistencia entre los requerimientos
+- [ ] Hay consistencia entre los requisitos
 
 - [ ] Tienen identificadores únicos
 
