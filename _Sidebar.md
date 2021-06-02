@@ -67,7 +67,7 @@
 * [G16 Gestión de plan de valor ganado](https://github.com/Solify-IT/docs/wiki/G16-Gesti%C3%B3n-de-plan-de-valor-ganado)
 * [G17 Ciclo de Vida del Proyecto](https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto)
 * [G18 Demostración y validación con socio formador](https://github.com/Solify-IT/docs/wiki/G18-Demostración-y-validación-con-socio-formador)
-* [G19 Guia para el manejo del tiempo de desarrollo](https://github.com/Solify-IT/docs/wiki/G19-Guia-para-el-manejo-del-tiempo-de-desarrollo)
+* [G19 Manejo del tiempo de desarrollo](https://github.com/Solify-IT/docs/wiki/G19-Manejo-del-tiempo-de-desarrollo)
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
