@@ -59,10 +59,19 @@ compromiso de escuchar, ser pacientes y ponernos en el lugar de la
 persona.
 
 ## Nuestra Forma de Trabajo
-En Solify trabajamos bajo un esquema Ágil, que quiere decir que aprovechamos todo lo mejor de la gente, de nuestros procesos y de la tecnología para llevar a cabo nuestros proyectos. Nuestro trabajo tiene un flujo definido, y este está definido en nuestro mapa de procesos:
+En Solify aprovechamos todo lo mejor de la gente, de nuestros procesos y de la tecnología para llevar a cabo nuestros proyectos. Cuando iniciamos un proyecto nuevo, hacemos uso de uno de los ciclos de vida mencionados en [G17 Ciclo de Vida del Proyecto](https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto).
 
+## Nuestras Herramientas de Trabajo
+En Solify, hacemos uso de las siguientes herramientas para el desarrollo de los proyectos:
 
-![](https://i.imgur.com/c2LJcvt.png)
+- [Github](https://github.com)
+- [Zoom](https://zoom.us)
+- [Discord](https://discord.com)
+- [Miro](https://miro.com/)
+- [Google Drive](https://www.google.com/drive)
 
+## Lecturas 
 
-
+Las 2 lecturas indispensables para el departamento Solify son:
+- [CMMI for Development 1.3](https://resources.sei.cmu.edu/asset_files/TechnicalReport/2010_005_001_15287.pdf)
+- [Choose your WoW!](https://www.amazon.com/Choose-your-WoW-Disciplined-Optimizing-ebook/dp/B087CF2D97) de Mark Lines and Scott Ambler
