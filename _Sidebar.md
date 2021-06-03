@@ -92,6 +92,7 @@
 * [PL7 Validación de productos de trabajo](https://github.com/Solify-IT/docs/wiki/PL07-Validaci%C3%B3n-de-productos-de-trabajo)
 * [PL8 Plantilla Matriz de trazabilidad](https://docs.google.com/spreadsheets/d/1i_MUeXDYdBC0C0HPrj--DVzxDx8GVxod2I5DcM-PBGs/edit#gid=2108397575)
 * [PL9 Plantilla WBS](https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing)
+* [PL10 Plantilla de Checklists SCAMPI](https://docs.google.com/spreadsheets/d/1VeQ-4VDZKUfrcKXS09EYEAmBFbDaSttBZ_FQwrTXxJI/edit?usp=sharing)
 
 ## Inspecciones de código
 
