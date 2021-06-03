@@ -1,5 +1,3 @@
-
-
 ## Objetivos
 
   * Adoptar prácticas que permitan lograr nuestros objetivos
@@ -26,39 +24,48 @@
   </thead>
   <tbody>
   <tr>
-  <td rowspan=2> Análisis </td>
-  <td> Discutir viabilidad </td>
-  <td rowspan=10> Miembro del Equipo </td>
-  <td rowspan=10> PPQA </td>
+  <td rowspan=2> Conocimiento de nuestras herramientas </td>
+  <td> Conoce las políticas, mapa de procesos, procesos, guías y herramientas de la wiki del departamento. </td>
+  <td> Team Member </td>
+  <td> OPF 3.1 </td>
   </tr>
   <tr>
-  <td> Definir los objetivos </td>
+  <td> Pregunta dudas acerca de la información consultada anteriormente. </td>
+  <td> Team Member </td>
+  <td> OPF 3.1 </td>
   </tr>
   <tr>
-  <td rowspan=8> Definición </td>
-  <td> Nombrar el proceso </td>
+  <td rowspan=5> Definición </td>
+  <td> Define los objetivos del proyecto en puerta apegada a la misión del departamento. </td>
+  <td> Team Member </td>
+  <td> OPF 1.1 </td>
   </tr>
   <tr>
-  <td> Definir las entradas e involucrados </td>
+  <td> Define fechas y hora para juntas de planificación de iteración, coordinación, retrospectiva y  reporte de estado,monitoreo de riesgos y métricas. </td>
+  <td> Team Member </td>
+  <td> PP 2.5, PP 2.6,PP 2.7</td>
   </tr>
   <tr>
-  <td> Definir las etapas </td>
+  <td> Toma decisiones con base en las métricas generadas día a día e implementa experimentos para mejorar la forma de trabajo. </td>
+  <td> Team Leader </td>
+  <td> OPF 3.3, MA 2.2, MA 2.3, MA 2.4  </td>
   </tr>
   <tr>
-  <td> Listar las actividades de cada etapa </td>
+  <td> Mejora los procesos identificados a partir de las decisiones que han sido beneficas. </td>
+  <td> Team Member </td>
+  <td> OPF, 2.1, OPF 3.2,OPF 3.3,  </td>
   </tr>
   <tr>
-  <td> Identificar las prácticas de CMMI </td>
-  </tr>
-  <tr>
-  <td> Definir salidas del proceso </td>
-  </tr>
-  <tr>
-  <td> Adjuntar referencias</td>
+  <td> Institucionaliza nuevos procesos importantes en la wiki. </td>
+  <td> Team Member </td>
+  <td> OPD 1.1 </td>
   </tr>
   </tbody>
 </table>
 
 ## Salidas
 
-  * Una nueva propuesta de mejora en la forma de trabajo
+  * Forma de trabajo y mejoras en la forma de trabajo
+  * Procesos y/o mejoras en los procesos.
+
+
