@@ -1,5 +1,3 @@
-# P10: Generar o alimentar una lista de historias de usuario
-
 ## Objetivos
 
   * Crear lista de historias de usuario priorizada
