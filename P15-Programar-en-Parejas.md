@@ -68,8 +68,17 @@
 
   * Funcionalidad completa de la User Story (Código)
   * Pruebas
-  * Defect log actualizado 
+  * Defect log actualizado .
 
+## Cambios
+- fecha de creación en 07/04/2021 - Se define el proceso.
+- fecha de modificación en 07/04/2021 - Modificación de proceso
+- fecha de modificación  en 07/04/2021 - Modificación de proceso.
+- fecha de modificación en 07/04/2021 - Modificación de proceso.
+- fecha de modificación en 07/04/2021 - Modificación de proceso.
+- fecha de modificación en 03/06/2021 - Modificación de proceso.
 
 ## Referencias
 * [Técnica de Pomodoro](https://github.com/Solify-IT/psyche-ing/wiki/Guia-para-el-manejo-del-tiempo-de-desarrollo)
+* [Defect log de Soolers](https://docs.google.com/spreadsheets/d/1MVEE5b19y5CxzQJxFSf31RyKIn8mhyHfYt4_y15_M5A/edit#gid=1880816928)
+* [Defect log de Rocket](https://docs.google.com/spreadsheets/d/1x022IPg3fytUQ_NxFjkgHFoTU2oBt1hXvNUFo9ZFTHs/edit#gid=848731056)
