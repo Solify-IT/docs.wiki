@@ -57,7 +57,7 @@
   </tr>
  <tr>
     <td >Documentar</td>
-    <td>Alimenta la matriz de trazabilidad con las nuevas historias de usuario priorizadas.</td>
+    <td>Alimenta la matriz de trazabilidad con las nuevas historias de usuario priorizadas. En la sección de <a href="https://github.com/Solify-IT/docs/wiki/P10-Generar-o-alimentar-una-lista-de-historias-de-usuario#enlaces-y-referencias">enlaces</a> encontrarás referencia a la matriz de trazabilidad de cada equipo.</td>
     <td>PO</td>
     <td>RM 1.4, RD 2.1</td>
   </tr>
