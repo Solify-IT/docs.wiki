@@ -68,3 +68,7 @@
 
 - Una lista de historias de usuario priorizada
 - Matriz de trazabilidad actualizada
+
+## Cambios
+
+- 03/06/2021 - Se menciona cómo crear una historia de usuario bien redactada, así como referencia a áreas de RD y RM.
