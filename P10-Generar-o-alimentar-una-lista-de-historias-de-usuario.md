@@ -59,7 +59,7 @@
     <td >Documentar</td>
     <td>Alimenta la matriz de trazabilidad con las nuevas historias de usuario priorizadas.</td>
     <td>PO</td>
-    <td>RM 1.4</td>
+    <td>RM 1.4, RD 2.1</td>
   </tr>
   </tbody>
 </table>
@@ -68,6 +68,11 @@
 
 - Una lista de historias de usuario priorizada
 - Matriz de trazabilidad actualizada
+
+## Enlaces y referencias
+
+- [Matriz de trazabilidad - Rocket](https://docs.google.com/spreadsheets/d/1852Y68jWZbUh6NZGy9h3M8zFc0yOBpL3Np04zEJvlQA/edit#gid=0)
+- [Matriz de trazabilidad - Soolers](https://docs.google.com/spreadsheets/d/1d1Xoovni1NMP6kdRcVcF63uMi7vCh7L5i_9vEs-EmSg/edit?usp=drive_web&ouid=102712609088591364962)
 
 ## Cambios
 
