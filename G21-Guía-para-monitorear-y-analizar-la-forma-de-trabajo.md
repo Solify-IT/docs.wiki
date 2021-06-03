@@ -1,5 +1,3 @@
-# G17 Guía para monitorear y analizar la forma de trabajo
-
 ## Descripción
 Esta guía busca explicar cómo llevar el monitoreo y el análisis de la forma de trabajo actual.
 
