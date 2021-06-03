@@ -1,5 +1,3 @@
-# Gestión de métricas de defectos
-
 ## Objetivos
 
 * Profundizar en el uso de la hoja de monitoreo de defectos.
