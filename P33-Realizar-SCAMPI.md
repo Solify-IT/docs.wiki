@@ -26,7 +26,7 @@
       <td rowspan=2>Solicitud</td>
       <td>Comunícate con el evaluador o la evaluadora para agendar fecha y hora de entrega.</td>
       <td rowspan=4>Program Manager</td>
-      <td rowspan=7>OPF 1.2, VER 1.1, VER 1.2, VER 1.3</td>
+      <td rowspan=7>OPF 1.2, VER 1.1, VER 1.2, VER 1.3, VAL 1.1, VAL 1.2</td>
     </tr>
     <tr>
       <td>Comunica al departamento la fecha y hora de entrega de evidencia.</td>
@@ -66,7 +66,7 @@
     <tr>
       <td rowspan=2>Entrega</td>
       <td>Envía el enlace al entregable al evaluador o la evaluadora para iniciar la evaluación.</td>
-      <td rowspan=4>OPF 1.2, VER 3.2</td>
+      <td rowspan=4>OPF 1.2, VAL 2.1, VAL 2.2</td>
     </tr>
     <tr>
       <td>El evaluador o la evaluadora indicará la fecha de sesión de retroalimentación. Agéndala en el calendario del departamento. Comunica la fecha y hora.</td>
@@ -87,4 +87,5 @@
 
 ## Cambios
 
-- 02/06/2021 - Se define el proceso.
+- 03/06/2021 - Se añaden referencias a VER y VAL.
+- 03/06/2021 - Se define el proceso.
