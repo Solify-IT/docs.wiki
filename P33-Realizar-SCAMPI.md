@@ -26,7 +26,7 @@
       <td rowspan=2>Solicitud</td>
       <td>Comunícate con el evaluador o la evaluadora para agendar fecha y hora de entrega.</td>
       <td rowspan=4>Program Manager</td>
-      <td rowspan=7>OPF 1.2</td>
+      <td rowspan=7>OPF 1.2, VER 1.1, VER 1.2, VER 1.3</td>
     </tr>
     <tr>
       <td>Comunica al departamento la fecha y hora de entrega de evidencia.</td>
@@ -54,7 +54,7 @@
       <td rowspan=3>Verificación de áreas de proceso</td>
       <td>Realiza la revisión de acuerdo a la checklist del área de proceso que tienes asignada. Si cumple, llena la casilla de "¿Cumple?".</td>
       <td rowspan=2>Equipo encargado del área de proceso</td>
-      <td rowspan=3>OPF 1.2, VER, PPQA</td>
+      <td rowspan=3>OPF 1.2, VER 2.2, VER 3.1, PPQA</td>
     </tr>
     <tr>
       <td>Comunica al PM sobre la finalización de la verificación.</td>
@@ -66,7 +66,7 @@
     <tr>
       <td rowspan=2>Entrega</td>
       <td>Envía el enlace al entregable al evaluador o la evaluadora para iniciar la evaluación.</td>
-      <td rowspan=4>OPF 1.2</td>
+      <td rowspan=4>OPF 1.2, VER 3.2</td>
     </tr>
     <tr>
       <td>El evaluador o la evaluadora indicará la fecha de sesión de retroalimentación. Agéndala en el calendario del departamento. Comunica la fecha y hora.</td>
