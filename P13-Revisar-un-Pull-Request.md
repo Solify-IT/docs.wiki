@@ -1,3 +1,5 @@
+# P13
+
 ## Objetivos
 
   * Verificar los cambios del Pull Request (PR).
@@ -68,28 +70,28 @@
     <tr>
       <td rowspan=3>Revisión con el cambio corriendo.</td>
       <td>Si el ambiente de verificación/validación es local, descarga los cambios, aplica migraciones y cualquier otra configuración establecida en la descripción del PR. Si el ambiente es en la nube, solamente abre el link proporcionado.</td>
-      <td>VER1.2, CM2.1</td>
+      <td>VER1.2, RD 3.4, RD 3.5, CM2.1</td>
     </tr>
     <tr>
       <td>Verifica que los criterios de aceptación estén presentes y se cumplan. Si alguno no se cumple, registralo en el Defect Log actual.</td>
-      <td>VER3.1, M&A2.1, M&A2.3</td>
+      <td>VER3.1, RD 3.4, RD 3.5, M&A2.1, M&A2.3</td>
     </tr>
     <tr>
       <td>Verifica que los modelos de interfaz gráfica se cumplan. Si alguno no se cumple, registralo en el Defect Log actual.</td>
-      <td>VER3.1</td>
+      <td>VER3.1, RD 3.4, RD 3.5</td>
     </tr>
     <tr>
       <td rowspan=3>Post revisión.</td>
         <td>
-          Si encontraste defectos, una vez registrados en el Defect Log, solicita cambios en el PR para que sean atendidos por el dueño a la brevedad, comunicando los defectos registrados en el Defect Log. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
+          Si encontraste defectos o crees que la solición no satisface las necesidades del socio formador, solicita cambios en el PR para que sean atendidos por el dueño a la brevedad, comunicando los defectos registrados en el Defect Log. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario.
         </td>
-        <td>VER3.2, VER2.3, M&A2.4</td>
+        <td>VER3.2, VER2.3, RD 3.3, M&A2.4</td>
     </tr>
     <tr>
         <td>
           Analiza los resultados de las métricas y toma decisiones a partir de esto. Se recomienda que el análisis sea semanal para tener suficientes datos. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario. También, consulta la guía de análisis de defectos.
         </td>
-        <td>VER3.2, VER2.3, M&A2.4</td>
+        <td>VER3.2, VER2.3, RD 3.4, M&A2.4</td>
     </tr>
     <tr>
         <td>
@@ -108,10 +110,11 @@
 
 ## Referencias
 
-[Proceso para gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
-[Bitácora de defectos - Soolers](https://docs.google.com/spreadsheets/d/1MVEE5b19y5CxzQJxFSf31RyKIn8mhyHfYt4_y15_M5A/edit#gid=1880816928)
-[Bitácora de defectos - Snorlax](https://docs.google.com/spreadsheets/d/1x022IPg3fytUQ_NxFjkgHFoTU2oBt1hXvNUFo9ZFTHs/edit#gid=848731056)
+- [Proceso para gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
+- [Bitácora de defectos - Soolers](https://docs.google.com/spreadsheets/d/1MVEE5b19y5CxzQJxFSf31RyKIn8mhyHfYt4_y15_M5A/edit#gid=1880816928)
+- [Bitácora de defectos - Snorlax](https://docs.google.com/spreadsheets/d/1x022IPg3fytUQ_NxFjkgHFoTU2oBt1hXvNUFo9ZFTHs/edit#gid=848731056)
 
 ## Cambios
 
+- 03/06/2021 - Se añaden referencias a RD.
 - 21/05/2021 - Se añaden detalles para el entorno de validación.
