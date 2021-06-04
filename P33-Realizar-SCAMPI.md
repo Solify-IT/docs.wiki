@@ -54,7 +54,7 @@
       <td rowspan=3>Verificación de áreas de proceso</td>
       <td>Realiza la revisión de acuerdo a la checklist del área de proceso que tienes asignada. Si cumple, llena la casilla de "¿Cumple?".</td>
       <td rowspan=2>Equipo encargado del área de proceso</td>
-      <td rowspan=3>OPF 1.2, VER 2.2, VER 3.1, PPQA</td>
+      <td rowspan=3>OPF 1.2, VER 2.2, VER 3.1, PPQA 1.1, PPQA 1.2, PPQA 2.1</td>
     </tr>
     <tr>
       <td>Comunica al PM sobre la finalización de la verificación.</td>
@@ -66,7 +66,7 @@
     <tr>
       <td rowspan=2>Entrega</td>
       <td>Envía el enlace al entregable al evaluador o la evaluadora para iniciar la evaluación.</td>
-      <td rowspan=4>OPF 1.2, VAL 2.1, VAL 2.2</td>
+      <td rowspan=4>OPF 1.2, VAL 2.1, VAL 2.2, PPQA 2.1</td>
     </tr>
     <tr>
       <td>El evaluador o la evaluadora indicará la fecha de sesión de retroalimentación. Agéndala en el calendario del departamento. Comunica la fecha y hora.</td>
@@ -87,5 +87,5 @@
 
 ## Cambios
 
-- 03/06/2021 - Se añaden referencias a VER y VAL.
+- 03/06/2021 - Se añaden referencias a VER, VAL y PPQA.
 - 03/06/2021 - Se define el proceso.
