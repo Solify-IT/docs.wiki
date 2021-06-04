@@ -1,3 +1,5 @@
+# P7
+
 ## Objetivos
 
   * Establecer y mantener planes que definan las actividades de la iteración
@@ -43,7 +45,7 @@
       <td>PP 2.4</td>
     </tr>
     <tr>
-      <td rowspan=7>Definición de Elemento de Trabajo</td>
+      <td rowspan=10>Definición de Elemento de Trabajo</td>
       <td>Seleccionar un elemento de trabajo.</td>
       <td>Product Owner</td>
       <td> RD, TS </td>
@@ -54,9 +56,38 @@
 	      <td>PP 2.1</td>
 	   </tr>
     <tr>
-      <td>Modelar una solución potencial.</td>
+      <td>
+        Modelar soluciones potenciales para el requerimiento. Estos modelos pueden ser:
+        <ul>
+          <li>Diagramas de comunicación</li>
+          <li>Diagramas de casos de uso</li>
+          <li>Modelo relacional y modelo entidad-relación</li>
+          <li>Diagramas de interacción, entre otros.</li>
+        </ul>
+      </td>
+      <td>Architecture Owner</td>
+      <td>TS 1.1</td>
+   </tr>
+    <tr>
+      <td>
+        Discutan las ventajas y desventajas de cada solución modelada.
+      </td>
       <td>Miembros del equipo</td>
-      <td> TS </td>
+      <td>TS 1.2</td>
+   </tr>
+    <tr>
+      <td>
+        Después de discutir sobre cada modelo y solución, elijan la más adecuada para el socio formador, tomando en cuenta costos y tiempos de desarrollo de la solución modelada. La solución acordada deberá ser modelada y diseñada a detalle, tomando en cuenta la mayor cantidad de escenarios posibles con la solución.
+      </td>
+      <td>Architecture Owner</td>
+      <td>TS 1.3, TS 2.1</td>
+   </tr>
+    <tr>
+      <td>
+        Una vez diseñada y modelada la solución viable, añade dichos productos a la matriz de trazabilidad correspondiente del proyecto.
+      </td>
+      <td>Product Owner</td>
+      <td>RD 2.1</td>
    </tr>
     <tr>
       <td>Descomponer el elemento de trabajo en tareas. Utilizando como apoyo el <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a></td>
@@ -102,3 +133,15 @@
   * Plan de la iteración
   * Pila de tareas
   * Sanity check
+  * Modelos y diseños de solución
+  * Matriz de trazabilidad actualizada
+
+## Enlaces y referencias
+
+- [Matriz de trazabilidad - Rocket](https://docs.google.com/spreadsheets/d/1852Y68jWZbUh6NZGy9h3M8zFc0yOBpL3Np04zEJvlQA/edit#gid=0)
+- [Matriz de trazabilidad - Soolers](https://docs.google.com/spreadsheets/d/1d1Xoovni1NMP6kdRcVcF63uMi7vCh7L5i_9vEs-EmSg/edit?usp=drive_web&ouid=102712609088591364962)
+
+## Cambios
+
+- 03/06/2021 - Se desglozan prácticas de RD.
+- 03/06/2021 - Se desglozan prácticas de TS.
