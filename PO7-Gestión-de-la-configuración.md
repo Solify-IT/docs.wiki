@@ -1,5 +1,3 @@
-# PO7 Gestión de la configuración
-
 ## Objetivos
  - Establecer lineamientos para la gestión de la configuración de las lineas bases y los productos que los conforman.  
 
