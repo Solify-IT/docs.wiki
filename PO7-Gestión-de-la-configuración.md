@@ -8,7 +8,7 @@
 	 - Ultima version disponible del producto
 	 - Ubicación o liga de la ultima version del producto
 	 - Fecha de ultima modificación
-	 - Especificar si el producto sigue siendo utilizado.
+	 - Especificar si el producto sigue siendo utilizado
  2. Tanto las lineas bases identificadas como los elementos de la configuración que las conforman deberán ser versionados con un identificador único.
  3. Se deberá tener un mecanismo de "rollbacks" o recuperación de versiones anteriores de los productos bajo gestión de la configuración.
  4. Las peticiones de cambios a los productos bajo gestión de la configuración deberán ser registradas y deberán seguir un proceso de verificación y validación antes de ser integrada a la linea base a la que corresponde.
