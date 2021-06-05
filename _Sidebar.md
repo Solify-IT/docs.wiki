@@ -72,6 +72,8 @@
 * [G19 Manejo del tiempo de desarrollo](https://github.com/Solify-IT/docs/wiki/G19-Manejo-del-tiempo-de-desarrollo)
 * [G20 Gestión de métricas de defectos](https://github.com/Solify-IT/docs/wiki/G20-Gesti%C3%B3n-de-m%C3%A9tricas-de-defectos)
 * [G21 Guía para monitorear y analizar la forma de trabajo](https://github.com/Solify-IT/docs/wiki/G21-Gu%C3%ADa-para-monitorear-y-analizar-la-forma-de-trabajo)
+* [G22 Realizar una auditoria de configuración
+](https://github.com/Solify-IT/docs/wiki/G22-Realizar-una-auditoria-de-configuraci%C3%B3n)
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
