@@ -3,13 +3,14 @@
 * [Home](https://github.com/Solify-IT/docs/wiki)
 
 ## Políticas
-* [PO0 Politicas del departamento](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
+* [PO0 Políticas del departamento](https://github.com/Solify-IT/docs/wiki/Pol%C3%ADticas)
 * [PO1 Manejo de unidad de Solify en Google Drive](https://github.com/Solify-IT/docs/wiki/PO1-Manejo-de-unidad-de-Solify-en-Google-Drive)
 * [PO2 Evaluación de procesos](https://github.com/Solify-IT/docs/wiki/PO2-Evaluaci%C3%B3n-de-procesos)
 * [PO3 Manejo de la wiki de Solify](https://github.com/Solify-IT/docs/wiki/PO3-Manejo-de-la-wiki-de-Solify)
 * [PO4 Revisión en parejas](https://github.com/Solify-IT/docs/wiki/PO4-Revisión-en-parejas)
 * [PO5 Auditorías](https://github.com/Solify-IT/docs/wiki/PO5-Auditor%C3%ADas)
 * [PO6 Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto)
+* [PO7 Gestión de la configuración](https://github.com/Solify-IT/docs/wiki/PO7-Gesti%C3%B3n-de-la-configuraci%C3%B3n)
 
 
 ## Ética
