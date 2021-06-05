@@ -1,5 +1,3 @@
-
-
 ### Introducción
 
 Al inicio de un nuevo proyecto, siempre es necesario considerar los riesgos que podrían afectar el desarrollo del producto hasta tal grado que no podamos concluir en tiempo y forma, por lo cual, este plan de gestión de riesgos es necesario para establecer una metodología en el cual los miembros identificarán riesgos , realizarán la evaluación que a continuación se describirá y se desarrollarán estrategias para mitigar o prevenir estos riesgos.
@@ -11,6 +9,19 @@ Acordar la planificación de los riesgos, para llegar al éxito del proyecto y p
 ### Definición de Riesgo
 
 Un riesgo es una situación en la cual si llegara a ocurrir impactaría con el avance del proyecto; teniendo como consecuencia máxima la cancelación del proyecto, por lo cual, es todo aquello que nos pondría en peligro como equipo y departamento.
+
+
+### Clasificación de Riesgos:
+
+Son parámetros de donde provienen los riegos, primero de ello dividimos entre **internos** y **externos**, por su naturaleza los internos son aquellos que su incidencia se debe a un asunto entre miembros del equipo y/o cliente, mientras que los externos son aquellos que por su naturaleza la ocurrencia no fue provocado por nosotros.
+
+### Fuente de Riesgos:
+
+Las fuentes de riesgos a considerar son las siguientes:
+
+1. **Riesgo Técnico:** Son aquellos que su origen puede ser a partir de la definición del alcance, requisitos, estimaciones, procesos técnicos y todo lo relacionado a la tecnología.
+2. **Riesgo de Gestión:** Su origen se debió principalmente a la comunicación, organización, dotación de recursos y la dirección del proyecto.
+3. **Riesgo Externo:** Parte de aquellos que su origen se deben a situaciones ajenas, como cambios en las legislaciones o normatividad, al sitio, conectividad, entre otros.
 
 ### Responsable de los Riesgos
 
@@ -69,4 +80,7 @@ Los riesgos al ser identificados y puesto en la matriz de riesgos podemos cambia
 
 De acuerdo con la reunión de riesgos se acordó que se llevará a cabo cada semana en el día Jueves para realizar las actualizaciones, así como análisis de los riesgos que ocurrieron, eliminamos y nuevos que se detectaron.
 
+Fecha de creación: 01/05/2021
+Fecha de modificación: 05/06/2021
 
+Versión 2.0
