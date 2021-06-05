@@ -50,7 +50,7 @@
    </td>
    </tr>
    <tr>
-   <td> Registrar dichas lineas base liberadas dentro del [Repositorio de Configuración](https://github.com/Solify-IT/docs/wiki/PO7-Gesti%C3%B3n-de-la-configuraci%C3%B3n), respetando la descripción descrita en el <a href="https://github.com/Solify-IT/docs/wiki/PO7-Gesti%C3%B3n-de-la-configuraci%C3%B3n">artículo 1 de PO7</a>.
+   <td> Registrar dichas lineas base liberadas dentro del <a href="https://docs.google.com/spreadsheets/d/1YnTN8DSZtOVkFe2Qu8CP7nKevdkIRtRnCI64G4yEHuM/edit?usp=sharing">Repositorio de Configuración</a>, respetando la descripción descrita en el <a href="https://github.com/Solify-IT/docs/wiki/PO7-Gesti%C3%B3n-de-la-configuraci%C3%B3n">artículo 1 de PO7</a>.
    </td>
    <td> Miembros del Departamento
    </td>
