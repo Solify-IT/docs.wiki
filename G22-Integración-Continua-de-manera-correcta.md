@@ -4,7 +4,7 @@
   * [¿Qué es integración continua?](#qué-es-integración-continua)
     + [Definición](#definición)
   * [¿Qué **NO** es CI?](#qué-no-es-ci)
-  * [Buenas prácticas de CI](#buenas-prácticas-de-ci)
+  * [Estrategias para implementar CI](#estrategias-para-implementar-ci)
   * [Recursos extras](#recursos-extras)
 
 
@@ -26,11 +26,17 @@ Podemos complementar con que CI es una de las buenas prácticas de [DevOps](http
 
 Existen muchos modelos de ramas para los sistemas de versiones (ejemplo: Git) que recomiendan la implementación de [_Feature Branches_](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) o _Ramas de Características_ en las que se implementan _features_ o _características_ completas del sistema. En este modelo, el tiempo de vida de una rama (código separado de la "realidad") va desde un par de días hasta semanas o meses. Este extenso tiempo de vida impide que se integren los cambios a la base de código (code base) de manera continua. Por lo tanto, Feature Branches **no son** Integración Continua.
 
-## Buenas prácticas de CI
+## Estrategias para implementar CI
 
-Para verdaderamente realizar entrega continua, las ramas en nuestros repositorios deben tener una vida de máximo un día, y realizar merges (integraciones a la línea base, main, master, trunk, etc.) periódicamente. 
+Para verdaderamente realizar entrega continua, las ramas en nuestros repositorios deben tener una vida de máximo un día, y realizar merges (integraciones a la línea base, main, master, trunk, etc.) periódicamente. Una de las preocupaciones mas usuales con la verdadera integración continua es tener características y funcionalidades incompletas en el producto en producción, pero esto puede ser resuelto de muchas maneras.
 
-Una de las preocupaciones mas usuales con la verdadera integración continua es tener características y funcionalidades incompletas en el producto en producción, pero esto puede ser resuelto de muchas maneras. Una de estas soluciones (además de las mas sencillas) es implementar el uso de [_Feature Toggles_](https://martinfowler.com/articles/feature-toggles.html) o _Feature Flags_. Si hacemos integración de una funcionalidad parcial, podemos ocultarla de manera muy sencilla con una simple condición, y así se evita el mal funcionamiento al usuario final de nuestros sistemas. 
+### Feature Toggles
+
+Una de estas soluciones (además de las mas sencillas) es implementar el uso de [_Feature Toggles_](https://martinfowler.com/articles/feature-toggles.html) o _Feature Flags_. Si hacemos integración de una funcionalidad parcial, podemos ocultarla de manera muy sencilla con una simple condición, y así se evita el mal funcionamiento al usuario final de nuestros sistemas. 
+
+### Dark Releases
+
+Otra manera de implementar CI es con los llamados [Dark Releases](https://www.split.io/glossary/dark-launch/) o Entregas Oscuras. Muy parecido a las Feature Toggles, las entregas oscuras ocultan la nueva funcionalidad (porque está incompleta o no está lista para ser usada) a los usuarios finales, con el propósito de tener una integración continua con ramas de muy corta vida. Esto puede ser logrado con componentes de la interfaz de usuario construidos de manera que ningún usuario final pueda encontrar o acceder a ellos. 
 
 ## Recursos extras
 
