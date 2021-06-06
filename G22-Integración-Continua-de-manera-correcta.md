@@ -5,6 +5,8 @@
     + [Definición](#definición)
   * [¿Qué **NO** es CI?](#qué-no-es-ci)
   * [Estrategias para implementar CI](#estrategias-para-implementar-ci)
+    * [Feature Toggles](#feature-toggles)
+    * [Dark Releases](#dark-releases)
   * [Recursos extras](#recursos-extras)
 
 
