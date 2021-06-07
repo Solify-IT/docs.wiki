@@ -8,7 +8,7 @@
 
 ## Entradas
 
-  * User Story a desarrollar
+  * Coordinación de trabajo diario
 
 ## Etapas y descripciones
 
