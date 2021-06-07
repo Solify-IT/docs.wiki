@@ -12,9 +12,7 @@
 
 ## Entradas
 
-  * Necesidades de un socio formador
-  * Una fecha estimada de entrega final de proyecto
-  * Forma de trabajo del equipo con respecto a las iteraciones de construcción
+  * Plan Inicial
 
 ## Etapas y descripciones
 
