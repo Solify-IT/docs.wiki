@@ -54,9 +54,9 @@
     <td>PP3.2, M&amp;A2.2, PMC 1.4</td>
   </tr>
   <tr>
-    <td>Si se encontraron desviaciones significativas, registrarlo con las acciones correspondientes a su solución en la bitácora de desviaciones del proyecto y cambiar el plan actual.</td>
+    <td>Si se encontraron desviaciones o inconsistencias significativas, registrarlo con las acciones correspondientes a su solución en la bitácora de desviaciones del proyecto y actualizar el plan de trabajo.</td>
     <td>Miembros del Equipo</td>
-    <td>PMC 2.1</td>
+    <td>PMC 2.1, REQM 1.2</td>
   </tr>
   <tr>
     <td>Si todo va en orden, felicitar al equipo por el logro y continuar</td>
@@ -68,16 +68,16 @@
     <td>TL</td>
   </tr>
   <tr>
-    <td>Cada miembro del equipo responde a la pregunta: ¿Qué hice ayer?</td>
+    <td>Cada miembro del equipo responde a la pregunta: ¿Qué hice ayer? Actualizando documentos relevantes y cuestionando cualquier desviación del plan de iteración.</td>
     <td>Miembro del Equipo</td>
   </tr>
   <tr>
-    <td>Cada miembro del equipo responde a la pregunta: ¿Qué voy a hacer hoy?</td>
+    <td>Cada miembro del equipo responde a la pregunta: ¿Qué voy a hacer hoy? Apegándose al plan establecido y cubriendo los pendientes en cuanto a tareas.</td>
     <td>Miembro del Equipo</td>
-    <td>PP2.1, PP3.3, PMC1.2</td>
+    <td>PP2.1, PP3.3, PMC1.2, REQM 1.2</td>
   </tr>
   <tr>
-    <td>Cada miembro del equipo responde a la pregunta: ¿Qué bloqueos tengo?</td>
+    <td>Cada miembro del equipo responde a la pregunta: ¿Qué bloqueos tengo? Incluyendo una estrategia para solucionarlos.</td>
     <td>Miembro del Equipo</td>
     <td>PP2.2, PP2.5, PMC1.3</td>
   </tr>
