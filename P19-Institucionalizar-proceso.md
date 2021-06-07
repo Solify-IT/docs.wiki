@@ -99,7 +99,7 @@
 
 ## Salidas
 
-- Nuevo proceso implementado o corregido
+- Nuevo proceso para mejora del WoW
 
 ## Referencias
 * [Checklist para revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
