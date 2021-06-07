@@ -8,8 +8,7 @@
  
 ## Entradas
 
-  * Actividad/necesidad 
-  * Área de oportunidad 
+  * Propuesta de mejora al WoW.
 
 ## Etapas y descripciones
 
