@@ -11,8 +11,7 @@
 
 ## Entradas
 
-  1. Necesidad de validación.
-  2. Productos de trabajo a ser validados.
+  1. Productos de trabajo a ser validados.
 
 ## Etapas y descripciones
 
