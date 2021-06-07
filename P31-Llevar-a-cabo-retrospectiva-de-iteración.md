@@ -76,7 +76,7 @@
 <tr>
     <td>Asignen responsables a cada tarea generada de esta manera.</td>
     <td>Team Leader</td>
-    <td>RM1.2</td>
+    <td>RM1.2, PP 3.3</td>
 </tr>
   </tbody>
 </table>
