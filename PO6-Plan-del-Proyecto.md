@@ -15,7 +15,7 @@
 	
 2. La manera de estimar el costo de cada ítem de trabajo será por horas destinadas. 
 
-	2.1 A continuación hacemos una descripción de como hacer una estimación del costo para la primera vez que se realizan las tareas, posteriormente se pueden usar los históricos de las mismas. 
+	2.1 A continuación hacemos una descripción de como hacer una estimación del costo para la primera vez que se realizan las tareas, posteriormente se pueden usar los históricos de las mismas. En caso que ya se hayan hecho las primeras estimaciones favor de leer la guía <a href="https://github.com/Solify-IT/docs/wiki/G26-Estimar-costo-y-tiempo-de-tareas-e-historias-de-usuario">Estimar costo y tiempo de tareas e historias de usuario.</a>
 
 	*  1  - Una hora  o menos de trabajo.
 	*  3  - Medio dia trabajo.
