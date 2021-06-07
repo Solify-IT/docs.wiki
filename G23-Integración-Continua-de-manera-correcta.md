@@ -3,13 +3,12 @@
   * [Objetivos](#objetivos)
   * [¿Qué es integración continua?](#qué-es-integración-continua)
     + [Definición](#definición)
-  * [¿Qué **NO** es CI?](#qué-no-es-ci)
+    + [¿Qué **NO** es CI?](#qué-no-es-ci)
   * [Estrategias para implementar CI](#estrategias-para-implementar-ci)
     * [Feature Toggles](#feature-toggles)
     * [Dark Releases](#dark-releases)
   * [Herramientas](#herramientas)
   * [Recursos extras](#recursos-extras)
-
 
 ## Objetivos
 
@@ -25,7 +24,7 @@ Una de las definiciones más completas es [la de Atlassian](https://www.atlassia
 
 Podemos complementar con que CI es una de las buenas prácticas de [DevOps](https://www.atlassian.com/devops), ya que permite a los desarrolladores mezclar sus cambios a un repositorio central en donde las construcciones (builds) y pruebas (tests) son ejecutadas.
 
-## ¿Qué **NO** es CI?
+### ¿Qué **NO** es CI?
 
 Existen muchos modelos de ramas para los sistemas de versiones (ejemplo: Git) que recomiendan la implementación de [_Feature Branches_](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) o _Ramas de Características_ en las que se implementan _features_ o _características_ completas del sistema. En este modelo, el tiempo de vida de una rama (código separado de la "realidad") va desde un par de días hasta semanas o meses. Este extenso tiempo de vida impide que se integren los cambios a la base de código (code base) de manera continua. Por lo tanto, Feature Branches **no son** Integración Continua.
 
