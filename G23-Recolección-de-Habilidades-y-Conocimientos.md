@@ -38,3 +38,8 @@ Para crear una encuesta de recolección de habilidades:
 ![image](https://user-images.githubusercontent.com/46755288/121060640-8b363f80-c788-11eb-960f-4be5601d3977.png)
 
 5. Por último, click en **Start discussion**.
+
+
+
+## Pila de cambios
+* 25/05/2021 - Se crea la guía.
