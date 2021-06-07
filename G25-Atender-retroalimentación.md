@@ -10,7 +10,7 @@ Es muy importante que las personas involucradas en atender la retroalimentación
 1. Abrir el registro de la retroalimentación recibida, pueden ser notas de las personas que evaluaron el producto de trabajo o notas de los miembros de equipo registradas en reportes de retroalimentación, minutas o videos.
 2. Leer detalladamente e identificar cada uno de los puntos retroalimentados
 3. Establecer si el elemento retroalimentado puede ser acreedor a una acción correctiva de acuerdo a los siguientes criterios:
-   * Determinar si el elemento retroalimentado pertenece a <a href="https://github.com/Solify-IT/docs/wiki/G15-Identificaci%C3%B3n-de-elementos-de-la-configuraci%C3%B3n-y-l%C3%ADneas-base">los elementos de la configuración</a>
+   * Determinar si el elemento retroalimentado pertenece o es un producto de <a href="https://github.com/Solify-IT/docs/wiki/G15-Identificaci%C3%B3n-de-elementos-de-la-configuraci%C3%B3n-y-l%C3%ADneas-base">los elementos de la configuración</a>
    * Determinar si el elemento es necesario para enriquecer la forma de trabajo del departamento o puede ser eliminado (consultar en la junta de coordinación diaria departamental)
 
 ## Registro
