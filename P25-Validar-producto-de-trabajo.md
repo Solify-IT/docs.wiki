@@ -12,7 +12,7 @@
 ## Entradas
 
   1. Necesidad de validación.
-  2. Componentes a ser validados.
+  2. Productos de trabajo ser validados.
 
 ## Etapas y descripciones
 
