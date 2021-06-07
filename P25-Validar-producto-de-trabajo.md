@@ -74,4 +74,5 @@
 
 ## Cambios
 
+- 07/06/2021 - Cambiar enfoque a productos ya desarrollados.
 - 27/05/2021 - Se corrigen las salidas.
