@@ -82,4 +82,4 @@
 
 ## Salidas
 
-  * Se llegó a un acuerdo para la solución
+  * Se llegó a un propuesta de mejora al WoW.
