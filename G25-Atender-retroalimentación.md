@@ -20,7 +20,7 @@ Cada cambio en el producto de trabajo se convierte en una nueva tarea a ser regi
 
 Para el registro en el plan de valor ganado se hará de la siguiente forma:
                                                      
-R(número del cambio)-(nombre del producto de trabajo)  
+(Id de la tarea)-(nombre del producto de trabajo)  
 
 Tomar en cuenta que si la configuración del producto de trabajo es urgente, se debe incorporar al plan en curso, de lo contrario las tareas se asignan a la pila de pendientes en la siguiente planeación de la iteración en el caso de los equipos de desarrollo y en el caso de tareas de departamento se asignan en la junta de coordinación diaria. 
 
