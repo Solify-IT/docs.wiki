@@ -28,7 +28,7 @@
   <tbody>
     <tr>
       <td rowspan=2>Recolección</td>
-      <td>Recolecta la retroalimentación a ser analizada de acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n">Guía para atender retroalimentación.</a>.</td>
+      <td>Recolecta la retroalimentación a ser analizada de acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n">Guía para atender retroalimentación</a>.</td>
       <td rowspan=5>Team Leader o Program Manager</td>
       <td rowspan=2>PMC2.1</td>
     </tr>
