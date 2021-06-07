@@ -24,10 +24,15 @@
   </thead>
   <tbody>
   <tr>
-  <td rowspan='4'> Identificación </td>
+  <td rowspan='5'> Identificación </td>
   <td> <a href="https://github.com/Solify-IT/docs/wiki/G24-Identificación-de-recursos-y-habilidades-para-el-proyecto">Identificar el equipamiento físico</a> </td>
   <td> Architecture Owner </td>
   <td> PP 2.4 </td>
+  </tr>
+    <tr>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/G23-Recolección-de-Habilidades-y-Conocimientos">Recolección de habilidades y conocimientos de los integrantes del equipo </a></td>
+  <td> Architecture Owner, Team Leader </td>
+  <td> PP 2.5 </td>
   </tr>
   <tr>
   <td> <a href="https://github.com/Solify-IT/docs/wiki/G24-Identificación-de-recursos-y-habilidades-para-el-proyecto">Identificar las habilidades necesarias por los integrantes del equipo </a></td>
