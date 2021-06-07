@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <td rowspan="10">Coordinación de Actividades</td>
-    <td>Revisar el plan del proyecto y los planes que afectan al mismo</td>
+    <td>Revisar el plan del proyecto y los planes que afectan al mismo.</td>
     <td>Miembro del Equipo</td>
     <td>PMC1.6, M&amp;A2.1, PP3.1</td>
   </tr>
