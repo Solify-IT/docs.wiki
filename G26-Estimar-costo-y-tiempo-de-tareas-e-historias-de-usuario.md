@@ -11,6 +11,7 @@ Para poder estimar el costo y tiempo de nuestras tareas es necesario utilizar lo
 Utilizaremos el promedio de tareas previamente realizadas del mismo tipo. Favor de ir a tareas realizadas de iteraciones pasadas y obtener el costo real de las tareas. Pasaremos a sumar el costo real y luego dividiremos por el número de tareas sumadas.
 
 <strong>Fórmula de Promedio</strong>
+
 Promedio = Suma del Costo Real de las Tareas / Número de Tareas
  
 Ese valor es un estimado de lo que nos costará la tarea, a medida que pase el tiempo las habilidades del equipo crecen, por lo que es probable que el estimado obtenido tenga un margen de error, es importante checar al mismo tiempo el margen de error de costo y multiplicar nuestras tareas por este porcentaje para tener un estimado todavía más acertado.
