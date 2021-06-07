@@ -37,7 +37,7 @@
     </tr>
     <tr>
       <td rowspan=4>Corrección</td>
-      <td>De acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-para-atender-retroalimentaci%C3%B3n">Guía para atender retroalimentación</a>, determina y documenta las acciones a realizar en los elementos identificados.</td>
+      <td>De acuerdo a la <a href="https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n">Guía para atender retroalimentación</a>, determina y documenta las acciones a realizar en los elementos identificados.</td>
       <td rowspan=2>PMC2.2</td>
     </tr>
     <tr>
@@ -52,7 +52,7 @@
 
 ## Enlaces
 
-  * [Guía para atender retroalimentación](https://github.com/Solify-IT/docs/wiki/G7-Gu%C3%ADa-para-atender-retroalimentaci%C3%B3n)
+  * [Guía para atender retroalimentación](https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n)
 
 ## Cambios
 
