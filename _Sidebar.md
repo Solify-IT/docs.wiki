@@ -75,6 +75,7 @@
 * [G21 Guía para monitorear y analizar la forma de trabajo](https://github.com/Solify-IT/docs/wiki/G21-Gu%C3%ADa-para-monitorear-y-analizar-la-forma-de-trabajo)
 * [G22 Realizar una auditoria de configuración
 ](https://github.com/Solify-IT/docs/wiki/G22-Realizar-una-auditoria-de-configuraci%C3%B3n)
+* [G23 Recolección de Habilidades y Conocimientos](https://github.com/Solify-IT/docs/wiki/G23-Recolecci%C3%B3n-de-Habilidades-y-Conocimientos)
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
