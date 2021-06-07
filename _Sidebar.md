@@ -43,7 +43,7 @@
 * [P26 Definir Plan del Proyecto](https://github.com/Solify-IT/docs/wiki/P26-Definir-el-Plan-del-Proyecto)
 * [P27 Convertir retroalimentación a tareas del plan](https://github.com/Solify-IT/docs/wiki/P27-Convertir-retroalimentaci%C3%B3n-a-tareas-del-plan)
 * [P28 Analizar métricas](https://github.com/Solify-IT/docs/wiki/P28-Analizar-m%C3%A9tricas)
-* [P29 Identificar necesidades del cliente](https://github.com/Solify-IT/docs/wiki/P30-Identificar-necesidades-del-cliente)
+* [P30 Identificar necesidades del cliente](https://github.com/Solify-IT/docs/wiki/P30-Identificar-necesidades-del-cliente)
 * [P31 Definir trazabilidad de requerimiento](https://github.com/Solify-IT/docs/wiki/P31-Definir-Trazabilidad-de-Requerimiento)
 * [P32 Llevar a cabo retrospectiva de iteración](https://github.com/Solify-IT/docs/wiki/P31-Llevar-a-cabo-retrospectiva-de-iteración)
 * [P33 Realizar SCAMPI](https://github.com/Solify-IT/docs/wiki/P33-Realizar-SCAMPI)
