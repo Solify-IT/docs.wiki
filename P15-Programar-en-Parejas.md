@@ -65,10 +65,10 @@
 </table>
 
 ## Salidas
-
-  * Funcionalidad completa de la User Story (Código)
+  * Código a revisar
+  * Funcionalidad completa de la User Story
   * Pruebas
-  * Defect log actualizado .
+  * Defect log actualizado 
 
 ## Cambios
 - fecha de creación en 07/04/2021 - Se define el proceso.
