@@ -8,6 +8,7 @@
 Para poder estimar el costo y tiempo de nuestras tareas es necesario utilizar los históricos almacenados en nuestro tablero de tareas o plan de valor ganado. En caso de ser la primera vez que estimamos tareas para nuestro proyecto favor de consultar el artículo 2.2 encontrado en la política <a href="https://github.com/Solify-IT/docs/wiki/PO6-Plan-del-Proyecto">Plan del Proyecto</a>.
 
 ¿Cómo obtenemos el costo de una tarea? 
+
 Utilizaremos el promedio de tareas previamente realizadas del mismo tipo. Favor de ir a tareas realizadas de iteraciones pasadas y obtener el costo real de las tareas. Pasaremos a sumar el costo real y luego dividiremos por el número de tareas sumadas.
 
 <strong>Fórmula de Promedio</strong>
