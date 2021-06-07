@@ -12,8 +12,8 @@
   * Stakeholder o Mentor (si aplica y participa como observador)
 
 ## Entradas
-  * Lista de tareas realizadas con sus respectivos puntos ágiles y tiempos de realización
-  * Lista de tareas no realizadas y el blocker de las mismas (si aplica)
+  * Lista de tareas del día realizadas con sus respectivos puntos ágiles y tiempos de realización
+  * Lista de tareas del día no realizadas y el blocker de las mismas (si aplica)
 
 ## Etapas y descripciones
 <table>
@@ -100,6 +100,7 @@
 </table>
 
 ## Salidas
+Coordinación de trabajo diario:
   * Tareas a realizar durante el día
   * Impedimentos resueltos
   * Tablero de tareas actualizado
