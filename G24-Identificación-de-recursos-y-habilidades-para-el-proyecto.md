@@ -41,7 +41,7 @@ Con base a la [experiencia recolectada](https://github.com/Solify-IT/docs/wiki/G
 * Jira
 * Zoom
 
-## Equipamiento
+## Equipamiento Físico
 * Computadora 
 * Micrófono
 * Cámara 
