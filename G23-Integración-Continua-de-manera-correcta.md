@@ -7,6 +7,7 @@
   * [Estrategias para implementar CI](#estrategias-para-implementar-ci)
     * [Feature Toggles](#feature-toggles)
     * [Dark Releases](#dark-releases)
+  * [Herramientas](#herramientas)
   * [Recursos extras](#recursos-extras)
 
 
@@ -39,6 +40,14 @@ Una de estas soluciones (además de las mas sencillas) es implementar el uso de 
 ### Dark Releases
 
 Otra manera de implementar CI es con los llamados [Dark Releases](https://www.split.io/glossary/dark-launch/) o Entregas Oscuras. Muy parecido a las Feature Toggles, las entregas oscuras ocultan la nueva funcionalidad (porque está incompleta o no está lista para ser usada) a los usuarios finales, con el propósito de tener una integración continua con ramas de muy corta vida. Esto puede ser logrado con componentes de la interfaz de usuario construidos de manera que ningún usuario final pueda encontrar o acceder a ellos. 
+
+## Herramientas
+
+Cuando implementamos Integración Continua (CI) pueden surgir problemas relacionados al tiempo invertido en probar que los nuevos cambios de cada integrante del equipo funcionen con la línea base del código. Por estos problemas de tiempo, es recomendado construir un CI Pipeline. Estos pipelines o "tuberías" de integración continua automatizan las pruebas ejecutadas para comprobar que los nuevos cambios funcionan con la base de código mas reciente. A la hora de implementar CI Pipelines contamos con decenas de opciones diferentes, pero de funcionamiento muy similar. A continuación, enlistamos unas de las herramientas más usadas:
+
+* [CircleCI](https://circleci.com/): cuenta con el soporte de diversos VCS (Version Control Systems) como Github y Bitbucket. Permite realizar pruebas automatizadas, mandar notificaciones y automatizar despliegues. Cuenta con una versión gratuita y de paga con muchas características mas. No necesitas un servidor propio para usar CircleCI.
+
+* [Jenkins](https://www.jenkins.io/): Escrito en Java, Jenkins es un programa listo para instalarse en un servidor propio con una configuración muy sencilla que permite realizar tareas automatizadas como: pruebas funcionales, pruebas de sistema, empaquetamientos y entregas contínuas. Jenkins es "open source" y puedes descargar su código fuente para hacer "builds" personalizadas. 
 
 ## Recursos extras
 
