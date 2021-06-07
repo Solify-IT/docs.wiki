@@ -9,7 +9,7 @@
   * Persona del conflicto
 
 ## Entradas
-  * Conflicto
+  * Reporte de una denuncia o conflicto
 
 ## Etapas y descripciones
 
