@@ -33,7 +33,6 @@
 * [P14 Monitorear Riesgos](https://github.com/Solify-IT/docs/wiki/P14-Monitorear-Riesgos)
 * [P15 Programar en Parejas](https://github.com/Solify-IT/docs/wiki/P15-Programar-en-Parejas)
 * [P16 Definir Objetivos del Proyecto](https://github.com/Solify-IT/docs/wiki/P16-Definir-Objetivos-del-Proyecto)
-* [P17 Plantear Matriz de Riesgo](https://github.com/Solify-IT/docs/wiki/P17:-Plantear-Matriz-de-Riesgos)
 * [P18 Gestionar métricas](https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas)
 * [P19 Institucionalizar procesos](https://github.com/Solify-IT/docs/wiki/P19-Institucionalizar-proceso)
 * [P21 Actualizar o cambiar requerimientos del proyecto](https://github.com/Solify-IT/docs/wiki/P21-Actualizar-o-cambiar-requerimientos-del-proyecto)
