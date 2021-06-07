@@ -1,5 +1,3 @@
-# P7
-
 ## Objetivos
 
   * Establecer y mantener planes que definan las actividades de la iteración
