@@ -28,7 +28,7 @@
   <tbody>
     <tr>
       <td rowspan=3>Selección de componentes.</td>
-      <td>Identifica los productos que estén listos para validación con los stakeholders.</td>
+      <td>Identifica los productos de trabajo desarrollados que estén listos para validación con los stakeholders.</td>
       <td rowspan=8>Product Owner</td>
       <td>VAL1.1</td>
     </tr>
