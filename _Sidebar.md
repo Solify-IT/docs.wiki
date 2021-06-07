@@ -75,6 +75,8 @@
 ](https://github.com/Solify-IT/docs/wiki/G22-Realizar-una-auditoria-de-configuraci%C3%B3n)
 * [G23 Recolección de Habilidades y Conocimientos](https://github.com/Solify-IT/docs/wiki/G23-Recolecci%C3%B3n-de-Habilidades-y-Conocimientos)
 * [G24 Identificación de de recursos y habilidades para el proyecto](https://github.com/Solify-IT/docs/wiki/G24-Identificaci%C3%B3n-de-recursos-y-habilidades-para-el-proyecto)
+* [G25 Atender retroalimentación](https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n)
+
 
 ## Checklists
 * [CL1 Revisión de procesos](https://github.com/Solify-IT/docs/wiki/CL1---Revisión-de-procesos)
