@@ -28,7 +28,7 @@
     <tr>
       <td rowspan=3>Pre revisión.</td>
         <td>
-          De acuerdo al checklist del dueño del PR definido al escribir la descripción o en su defecto con la <a href="https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental"> checklist de código departamental</a>., realiza la verificación de los ítems escritos de acuerdo a la Si algo no se encuentra presente, registra el defecto en el Defect Log actual y corrige a la brevedad. 
+          De acuerdo al checklist del dueño del PR definido al escribir la descripción o en su defecto con la <a href="https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental"> checklist de código departamental</a>, realiza la verificación de los ítems escritos de acuerdo a la Si algo no se encuentra presente, registra el defecto en el Defect Log actual y corrige a la brevedad. 
         </td>
         <td rowspan=3>Autor del PR.</td>
         <td>VER1.1, M&A2.1, M&A2.3</td>
