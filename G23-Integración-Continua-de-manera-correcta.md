@@ -8,6 +8,11 @@
     * [Feature Toggles](#feature-toggles)
     * [Dark Releases](#dark-releases)
   * [Herramientas](#herramientas)
+  * [Puntos importantes](#puntos-importantes)
+    + [Inspecciones estáticas de código](#inspecciones-estáticas-de-código)
+    + [Inspecciones dinámicas](#inspecciones-dinámicas)
+    + [Pruebas de sistema](#pruebas-de-sistema)
+    + [Builds](#builds)
   * [Recursos extras](#recursos-extras)
 
 ## Objetivos
@@ -44,9 +49,38 @@ Otra manera de implementar CI es con los llamados [Dark Releases](https://www.sp
 
 Cuando implementamos Integración Continua (CI) pueden surgir problemas relacionados al tiempo invertido en probar que los nuevos cambios de cada integrante del equipo funcionen con la línea base del código. Por estos problemas de tiempo, es recomendado construir un CI Pipeline. Estos pipelines o "tuberías" de integración continua automatizan las pruebas ejecutadas para comprobar que los nuevos cambios funcionan con la base de código mas reciente. A la hora de implementar CI Pipelines contamos con decenas de opciones diferentes, pero de funcionamiento muy similar. A continuación, enlistamos unas de las herramientas más usadas:
 
-* [CircleCI](https://circleci.com/): Cuenta con el soporte de diversos VCS (Version Control Systems) como Github y Bitbucket. Permite realizar pruebas automatizadas, mandar notificaciones y automatizar despliegues. Cuenta con una versión gratuita y de paga con muchas características mas. No necesitas un servidor propio para usar CircleCI.
+* [CircleCI](https://circleci.com/): Cuenta con el soporte de diversos VCS (Version Control Systems) como Github y Bitbucket. Permite realizar pruebas automatizadas, mandar notificaciones y automatizar despliegues. Cuenta con una versión gratuita y de paga con muchas características mas. No necesitas un servidor propio para usar CircleCI. 
 
-* [Jenkins](https://www.jenkins.io/): Escrito en Java, Jenkins es un programa listo para instalarse en un servidor propio con una configuración muy sencilla que permite realizar tareas automatizadas como: pruebas funcionales, pruebas de sistema, empaquetamientos y entregas contínuas. Jenkins es "open source" y puedes descargar su código fuente para hacer "builds" personalizadas. 
+* [Github Actions](https://docs.github.com/en/actions): Una de las herramientas más recientes en la industria, cuenta con miles de extensiones y acciones pre programadas para facilitar la vida de los ingenieros que quieren integrar su trabajo. Permite automatizar, personalizar y ejecutar flujos de trabajo en tu mismo repositorio de Github.
+
+* [Jenkins](https://www.jenkins.io/): Escrito en Java, Jenkins es un programa listo para instalarse en un servidor propio con una configuración muy sencilla que permite realizar tareas automatizadas como: pruebas funcionales, pruebas de sistema, empaquetamientos y entregas contínuas. Jenkins es "open source" y puedes descargar su código fuente para hacer "builds" personalizadas.
+
+## Puntos importantes
+
+Tener una buena herramienta para realizar nuestra integración continua no es suficiente, necesitamos tener tareas específicas en nuestro CI Pipeline que nos aseguren que los nuevos cambios se integrarán de manera correcta con la línea base de nuestro proyecto. Por eso, recomendamos los siguientes tipos de tarea que creemos siempre deben añadirse a nuestros flujos de verificación de integración:
+
+### Inspecciones estáticas de código
+
+Las inspecciones estáticas del código son un tipo de tareas que no debes faltar en cualquier CI Pipeline. Una inspección estática se encarga de encontrar errores comunes tanto de estándares como defectos. Algunas herramientas que recomendamos son:
+
+  * Lints: son programas que se encargan de analizar y encontrar problemas con el código de manera automática. También permiten arreglar algunos problemas de manera automática.
+  * Typechecks: programas encargados de encontrar problemas e inconsistencias entre los diferentes tipos de variables, constantes y objetos de tu base de código. 
+
+### Inspecciones dinámicas
+
+Además de inspecciones estáticas, queremos tener revisiones dinámicas que encuentren problemas con el código corriendo y detecten defectos lo más temprano posible. Algunos tipos de inspecciones dinámicas son:
+
+  * Pruebas unitarias: son tipo de inspección dinámica que prueban una unidad o parte muy pequeña de los sistemas de manera independiente y con entornos y escenarios controlados. 
+
+  * Pruebas de integración: muy parecidas a las unitarias, las inspecciones de integración nos ayudan a decidir si nuestros nuevos cambios funcionan a la perfección con otras partes de la base de código. Por lo general prueban la integración de varias unidades del sistema y cómo interactúan entre ellas. 
+
+### Pruebas de sistema
+
+Estas son muy parecidas a las inspecciones dinámicas, la diferencia es que no prueban el funcionamiento como tal del proyecto, sino sus capacidades de funcionamiento.
+
+### Builds
+
+Este tipo de actividades se encargan de correr "builds" o "construcciones" de cada aplicación de tu proyecto. Para esta parte, se recomienda el uso de scripts de construcción e instalación para automatizar los procesos. Si se usa un sistema de contenedores (como Docker), las builds se facilitan demasiado, al tener un sistema de ayuda para construir y probar las construcciones de las aplicaciones en un entorno lo más parecido al de producción.
 
 ## Recursos extras
 
