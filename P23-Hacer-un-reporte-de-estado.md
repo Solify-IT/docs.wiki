@@ -1,3 +1,4 @@
+
 ## Objetivos
 
 * Actualizar a todos los miembros del departamento sobre el estado actual de cada uno de los proyectos en curso.
@@ -70,6 +71,12 @@
 			<td>Todo el departamento</td>
 			<td>M&amp;A 2.2, 2.4, PMC 1.1</td>
 		</tr>
+				<tr>
+		<td>Evaluación de la Forma de Trabajo</td>
+		<td>Comparar la forma de trabajo con los patrones y antipatrones identificados de la fase correspondiente.</td>
+		<td>Equipo</td>
+		<td>PMC 1.6 </td>
+		</tr>
 		<tr>
 			<td rowspan="2">Presentaci&oacute;n</td>
 			<td>Presentar reporte a asesores para obtener retroalimentaci&oacute;n.</td>
@@ -78,7 +85,7 @@
 		</tr>
 		<tr>
 			<td>Registrar retroalimentaci&oacute;n obtenida de los asesores para atender para el siguiente reporte de estado.</td>
-			<td>Todo el departamento</td>
+			<td>PM</td>
 			<td>SP 1.2</td>
 		</tr>
 	</tbody>
@@ -92,4 +99,4 @@
 
 ## Cambios
 
-* 26/05/2021 - Agregar datos anteriores a la tabla y salidas.
+* 07/06/2021 - Agregar antipatrones y patrones
