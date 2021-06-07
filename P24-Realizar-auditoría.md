@@ -9,7 +9,7 @@
   * Encargado de proceso
   
 ## Entradas
-
+  * Procesos de la Wiki
   * <a href="https://docs.google.com/document/d/1bnhbKhOfc3_8kkgxEkm3x2rIHhSajy0tjh1b-unmdDQ/edit">Plantilla de informe de auditoría</a>
   * <a href="https://docs.google.com/spreadsheets/d/1P-Xas2U-75T7mmUkr48rBJb1RE7R5jmV7j3Jo3NWhnE/edit#gid=0">Bitácora de auditorías y no conformidades</a>
   * <a href="https://docs.google.com/spreadsheets/d/1_KIhmVJvDel9i-Et1jryszM8FFvb53lXBMxy_-eRjY0/edit#gid=0">Plantilla de criterios de auditoría</a>
@@ -135,4 +135,5 @@
 
   1. Informe de auditoría
   2. Bitácora de auditoría y no conformidades llena
+  3. Tareas a resolver
 
