@@ -39,6 +39,13 @@ Con base a la [experiencia recolectada](https://github.com/Solify-IT/docs/wiki/G
 * Clockify
 * Slack
 * Jira
+* Zoom
+
+## Equipamiento
+* Computadora 
+* Micrófono
+* Cámara 
+
 
 
 ## Pila de cambios 
