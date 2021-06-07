@@ -6,7 +6,7 @@
   * Todo el equipo de desarrollo
 
 ## Entradas
-
+  * Código a revisar.
   * Cambios en el código revisado individualmente con el [checklist de código](https://github.com/Solify-IT/docs/wiki/Checklist-de-c%C3%B3digo-departamental).
   * Necesidad de revisión de código. 
 
