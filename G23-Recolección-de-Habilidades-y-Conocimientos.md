@@ -31,7 +31,9 @@ Para crear una encuesta de recolección de habilidades:
 ![image](https://user-images.githubusercontent.com/46755288/121058887-7a84ca00-c786-11eb-8db0-f4f406ec4375.png)
 
 3. Se elige una nueva categoría:
+
 ![image](https://user-images.githubusercontent.com/46755288/121059304-f121c780-c786-11eb-800d-1247cc8b6598.png)
+
 4. Escribe el título y el contenido para la discusión.
 ![image](https://user-images.githubusercontent.com/46755288/121060640-8b363f80-c788-11eb-960f-4be5601d3977.png)
 
