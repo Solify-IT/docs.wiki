@@ -15,8 +15,6 @@
 ## Entradas
 
   * Necesidad del departamento o del socio formador a resolver
-  * Integrantes del departamento
-  * Socios formadores
 
 ## Etapas y descripciones
 
