@@ -75,4 +75,4 @@
 
 ## Salidas
 
-  * Plan de proyecto 
+  * Plan Inicial de proyecto 
