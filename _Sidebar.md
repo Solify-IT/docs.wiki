@@ -45,7 +45,7 @@
 * [P28 Analizar métricas](https://github.com/Solify-IT/docs/wiki/P28-Analizar-m%C3%A9tricas)
 * [P30 Identificar necesidades del cliente](https://github.com/Solify-IT/docs/wiki/P30-Identificar-necesidades-del-cliente)
 * [P31 Definir trazabilidad de requerimiento](https://github.com/Solify-IT/docs/wiki/P31-Definir-Trazabilidad-de-Requerimiento)
-* [P32 Llevar a cabo retrospectiva de iteración](https://github.com/Solify-IT/docs/wiki/P32-Llevar-a-cabo-retrospectiva-de-iteraci%C3%B3n
+* [P32 Llevar a cabo retrospectiva de iteración](https://github.com/Solify-IT/docs/wiki/P32-Llevar-a-cabo-retrospectiva-de-iteraci%C3%B3n)
 * [P33 Realizar SCAMPI](https://github.com/Solify-IT/docs/wiki/P33-Realizar-SCAMPI)
 * [P34 Liberar una línea base](https://github.com/Solify-IT/docs/wiki/P34-Liberar-una-l%C3%ADnea-base)
 
