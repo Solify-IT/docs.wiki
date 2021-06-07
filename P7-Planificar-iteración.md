@@ -1,3 +1,4 @@
+
 ## Objetivos
 
   * Establecer y mantener planes que definan las actividades de la iteración
@@ -103,7 +104,7 @@
       <td></td>
    </tr>
     <tr>
-      <td> Estimar las tareas del ítem de trabajo. Utilizando como apoyo el <a href="https://drive.google.com/file/d/1OZCMMx2OAaVrAYu9RvZf53wzjy5egOUP/view?usp=sharing">WBS</a></td>
+      <td> Estimar las tareas del ítem de trabajo. Utilizando como apoyo la guía <a href="https://github.com/Solify-IT/docs/wiki/G26-Estimar-costo-y-tiempo-de-tareas-e-historias-de-usuario">Estimar costo y tiempo de tareas e historias de usuario</a></td>
       <td>Miembro del departamento involucrado</td>
       <td>PP 1.4</td>
    </tr>
@@ -143,3 +144,4 @@
 
 - 03/06/2021 - Se desglozan prácticas de RD.
 - 03/06/2021 - Se desglozan prácticas de TS.
+- 07/06/2021 - Se agrega guía para estimación de tareas.
