@@ -11,7 +11,7 @@
 
 ## Entradas
 
-  1. Proyecto
+  1. Plan Inicial
 
 ## Etapas y descripciones
 
