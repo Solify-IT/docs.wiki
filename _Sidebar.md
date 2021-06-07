@@ -75,6 +75,7 @@
 * [G23 Recolección de Habilidades y Conocimientos](https://github.com/Solify-IT/docs/wiki/G23-Recolecci%C3%B3n-de-Habilidades-y-Conocimientos)
 * [G24 Identificación de de recursos y habilidades para el proyecto](https://github.com/Solify-IT/docs/wiki/G24-Identificaci%C3%B3n-de-recursos-y-habilidades-para-el-proyecto)
 * [G25 Atender retroalimentación](https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n)
+* [G26 Estimar costo y tiempo de tareas e historias de usuario](https://github.com/Solify-IT/docs/wiki/G26-Estimar-costo-y-tiempo-de-tareas-e-historias-de-usuario)
 
 
 ## Checklists
