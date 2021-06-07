@@ -8,8 +8,7 @@ Esta guía existe con el propósito de establecer lineamientos a seguir para pro
 
 
 ## Objetivos
-  * Mejorar continuamente la forma en que se llevan acabo las actividades del departamento
-
+  * Aprendizaje continuo y experimentación.
 
 ## Involucrados
   * Dueño de la propuesta
