@@ -103,10 +103,7 @@
 </table>
 
 ## Salidas
-
-  * Posible aprobación de PR.
-  * Posibles cambios solicitados al PR. 
-  * Posibles nuevas entradas al Defect Log.
+  * Productos a validar.
 
 ## Referencias
 
