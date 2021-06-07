@@ -39,3 +39,7 @@ Con base a la [experiencia recolectada](https://github.com/Solify-IT/docs/wiki/G
 * Clockify
 * Slack
 * Jira
+
+
+## Pila de cambios 
+07/06/2021 se creo la guía.
