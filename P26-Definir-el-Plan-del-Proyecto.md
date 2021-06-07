@@ -1,4 +1,5 @@
 
+
 ## Objetivos
 
   * Definir el plan inicial del proyecto.
@@ -24,12 +25,12 @@
   <tbody>
   <tr>
   <td rowspan='4'> Identificación </td>
-  <td> Identificar el equipamiento físico </td>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/G24-Identificación-de-recursos-y-habilidades-para-el-proyecto">Identificar el equipamiento físico</a> </td>
   <td> Architecture Owner </td>
   <td> PP 2.4 </td>
   </tr>
   <tr>
-  <td> Identificar las habilidades necesarias por los integrantes del equipo</td>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/G24-Identificación-de-recursos-y-habilidades-para-el-proyecto">Identificar las habilidades necesarias por los integrantes del equipo </a></td>
   <td> Architecture Owner, Team Leader </td>
   <td> PP 2.5 </td>
   </tr>
@@ -39,7 +40,7 @@
   <td> PP 2.2, RSKM </td>
   </tr>
   <tr>
-  <td> Identificar a los interesados en el proyecto </td>
+  <td> Identificar a los interesados en el proyecto en todas las fases del mismo. Usar como recurso <a href="https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto">Guia del Ciclo de Vida del Proyecto</a> </td>
   <td> PP 2.6 </td>
   </tr>
   <tr>
@@ -56,7 +57,7 @@
   <td> PP 1.2 </td>
   </tr>
   <tr>
-  <td> Definir el equipo de trabajo con base a los requerimientos y el alcance del proyecto </td>
+  <td> <a href="https://github.com/Solify-IT/docs/wiki/G24-Identificación-de-recursos-y-habilidades-para-el-proyecto">Definir el equipo de trabajo con base a los requerimientos y el alcance del proyecto</a> </td>
   <td> PP 2.4 </td>
   </tr>
   <tr>
