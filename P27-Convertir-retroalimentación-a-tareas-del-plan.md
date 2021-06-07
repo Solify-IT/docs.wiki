@@ -56,4 +56,5 @@
 
 ## Cambios
 
+- 07/06/2021 - Actualizar los links de la guía.
 - 20/05/2021 - Se define el proceso.
