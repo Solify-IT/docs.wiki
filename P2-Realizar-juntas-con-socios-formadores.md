@@ -85,6 +85,7 @@
 
   * Minuta de reunión
   * Próxima reunión agendada
+  * Retroalimentación
 
 ## Recursos
   * [Zoom de Solify ](https://itesm.zoom.us/my/solify)
