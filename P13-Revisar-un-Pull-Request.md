@@ -89,7 +89,7 @@
     </tr>
     <tr>
         <td>
-         Analiza las métricas semanalmente para tener suficientes datos que permitan la toma de decisiones a partir de los resultados obtenidos. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario. También, consulta la guía de análisis de defectos.
+         Analiza las métricas sobre defectos semanalmente para tener suficientes datos que permitan la toma de decisiones a partir de los resultados obtenidos. Puedes revisar el <a href="https://github.com/Solify-IT/docs/wiki/P18-Gestionar-m%C3%A9tricas">Proceso para gestionar métricas</a> si es necesario. También, consulta la guía de análisis de defectos.
         </td>
         <td>VER3.2, VER2.3, RD 3.4, M&A2.4</td>
     </tr>
