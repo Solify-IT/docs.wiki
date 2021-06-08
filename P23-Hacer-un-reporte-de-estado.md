@@ -41,10 +41,10 @@
 			<td colspan="1" rowspan="8">Ejecuci&oacute;n</td>
 			<td>Hacer copia de archivo de presentaci&oacute;n de reporte anterior.</td>
 			<td>PM</td>
-			<td colspan="1" rowspan="5">M&amp;A 2.2, 2.4, PMC 1.1</td>
+			<td colspan="1" rowspan="5">M&amp;A 2.2, 2.4, PMC 1.1, PMC 1.6, PMC 1.7</td>
 		</tr>
 		<tr>
-			<td>Analizar datos obtenidos de las m&eacute;tricas, comparando con resultados de an&aacute;lisis anteriores para observar tendencias y tomar nuevas decisiones. Con este an&aacute;lisis se busca responder a las preguntas clave: &iquest;D&oacute;nde estoy?, &iquest;D&oacute;nde deber&iacute;a estar?, &iquest;Cu&aacute;nto me ha costado?, &iquest;Por qu&eacute; estoy d&oacute;nde estoy? y &iquest;C&oacute;mo est&aacute; la calidad?</td>
+			<td>Analizar datos obtenidos de las métricas, comparando con resultados de análisis anteriores para observar tendencias y tomar nuevas decisiones. Estos datos nos dan información del progreso, los problemas y el desempeño de los proyectos. Con este análisis y revisión se busca responder a las preguntas clave: ¿Dónde estoy?, ¿Dónde debería estar?, ¿Cuánto me ha costado?, ¿Por qué estoy dónde estoy?, ¿Cómo está la calidad? y ¿Cómo puedo mejorar?</td>
 			<td>PM, Cada equipo</td>
 		</tr>
 		<tr>
