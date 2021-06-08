@@ -83,7 +83,7 @@
    </tr>
     <tr>
       <td>
-        Después de discutir sobre cada modelo y solución, elijan la más adecuada para el socio formador, tomando en cuenta costos y tiempos de desarrollo de la solución modelada. La solución acordada deberá ser modelada y diseñada a detalle, tomando en cuenta la mayor cantidad de escenarios posibles con la solución.
+        Después de discutir sobre cada modelo y solución, elijan la más adecuada para el socio formador, tomando en cuenta costos y tiempos de desarrollo de la solución modelada. La solución acordada deberá ser modelada y diseñada a detalle, tomando en cuenta la mayor cantidad de escenarios posibles con la solución. Se recomienda que se elija al menos una solución de bajo nivel (funcionalidad del sistema) y una de alto nivel (interfaz gráfica), para facilitar el desarrollo de la tarea.
       </td>
       <td>Architecture Owner</td>
       <td>TS 1.3, TS 2.1</td>
