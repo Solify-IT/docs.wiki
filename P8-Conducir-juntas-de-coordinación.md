@@ -56,7 +56,7 @@
   <tr>
     <td>Si se encontraron desviaciones o inconsistencias significativas, registrarlo con las acciones correspondientes a su solución en la bitácora de desviaciones del proyecto y actualizar el plan de trabajo.</td>
     <td>Miembros del Equipo</td>
-    <td>PMC 2.1, REQM 1.2</td>
+    <td>PMC 2.1, REQM 1.2, REQM 1.5</td>
   </tr>
   <tr>
     <td>Si todo va en orden, felicitar al equipo por el logro y continuar</td>
