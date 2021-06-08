@@ -4,6 +4,7 @@
 
 
 ## Checklist
+- [ ] El proceso es nuevo y no repite actividades de otros procesos.
 - [ ] El título del proceso tiene un identificador único, un nombre como verbo en infinitivo y es descriptivo
 - [ ] Estructura organizada, siguiendo los lineamientos establecidos en la [plantilla de procesos](https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos)
 - [ ] Para cada actividad tener asignada una práctica de CMMI de manera completa y correcta
