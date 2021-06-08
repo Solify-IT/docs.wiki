@@ -12,7 +12,7 @@
 
 ## Entradas
 
-  * Iteración actual terminada
+  * Datos de la iteración recién terminada
 
 
 ## Etapas y descripciones
@@ -83,8 +83,7 @@
 
 ## Salidas
 
-  * Elementos de trabajo para la siguiente iteración
-  * Tablero de retrospectiva completado
+  * Propuesta de mejora de WoW
 
 ## Enlaces
 
