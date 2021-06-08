@@ -86,4 +86,5 @@
 
 ## Cambios
 
-- fecha de creación en 25/05/2021 - Se define el proceso.
+- Fecha de creación en 25/05/2021 - Se define el proceso.
+- Fecha de edición en 07/06/2021 
