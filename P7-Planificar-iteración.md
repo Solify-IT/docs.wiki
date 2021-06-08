@@ -62,6 +62,13 @@
           <li>Diagramas de casos de uso</li>
           <li>Modelo relacional y modelo entidad-relación</li>
           <li>Diagramas de interacción, entre otros.</li>
+          <li>Wireframes para la interfaz gráfica</li>
+        </ul>
+        Algunas herramientas que puedes usar son:
+        <ul>
+          <li><a href="https://www.figma.com/">Figma</a></li>
+          <li><a href="https://app.diagrams.net/">Draw.io</a></li>
+          <li><a href="https://www.adobe.com/products/xd.html">Adobe XD</a></li>
         </ul>
       </td>
       <td>Architecture Owner</td>
