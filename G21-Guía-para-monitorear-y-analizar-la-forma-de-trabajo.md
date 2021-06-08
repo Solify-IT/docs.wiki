@@ -13,6 +13,12 @@ Esta guía busca explicar cómo llevar el monitoreo y el análisis de la forma d
 Para llevar el monitoreo de la forma de trabajo es importante tener un registro de los cambios que se hacen a la forma de trabajo. No es fácil llevar monitoreo de la forma de trabajo si no se lleva un registro físico. En el documento de [Repositorio de Métricas](https://docs.google.com/spreadsheets/d/1ZEUXSo0LrmqnJTHx2xrcmL-rcAsgTSesZFuTCGmkGBE/edit#gid=358377326) del departamento, en la pestaña: historial de propuestas de WoW se anotan las propuestas de cambios para la forma de trabajo al igual que una fecha donde se pueda hacer el análisis de resultados. 
 Al llegar la fecha de análisis se deben anotar resultados que se puedan observar por el cambio en la forma de trabajo. Estos resultados deben ser objetivos y deben de mostrar datos en los que se puedan ver resultados ya sean positivos o negativos para la propuesta dada anteriormente y así poder tomar decisiones con base en ellos.
 
+También es necesario indicar que tipo de mejora estamos atendiendo de acuerdo con los siguientes principios.
+
+1. Mejorar el flujo de valor.
+2. Reducir el tiempo de los ciclos de retroalimentación.
+3. Aprendizaje continuo y experimentación.
+
 ## Análisis
 
 ### Evaluación de la propuesta
