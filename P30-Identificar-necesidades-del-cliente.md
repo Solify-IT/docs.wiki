@@ -49,7 +49,7 @@
     <tr>
       <td>Escucha la forma de trabajo del cliente e identifica las necesidades o ideas importantes y pregunta dudas al final.</td>
       <td>Team member</td>
-      <td>RD 1.1, PP 3.3/td>
+      <td>RD 1.1, PP 3.3</td>
     </tr>
     <tr>
       <td>Documenta en la minuta del día</td>
