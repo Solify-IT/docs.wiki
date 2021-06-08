@@ -46,6 +46,7 @@
 * [P32 Llevar a cabo retrospectiva de iteración](https://github.com/Solify-IT/docs/wiki/P32-Llevar-a-cabo-retrospectiva-de-iteraci%C3%B3n)
 * [P33 Realizar SCAMPI](https://github.com/Solify-IT/docs/wiki/P33-Realizar-SCAMPI)
 * [P34 Liberar una línea base](https://github.com/Solify-IT/docs/wiki/P34-Liberar-una-l%C3%ADnea-base)
+* [P35 Definir Trazabilidad de Requerimiento](https://github.com/Solify-IT/docs/wiki/P35:-Definir-Trazabilidad-de-Requerimiento)
 
 ## Guías
 * [G1 Uso de Calendario de Solify](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
