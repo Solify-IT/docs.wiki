@@ -79,6 +79,7 @@
 ## Salidas
 
   * Lista de necesidades del stakeholder
+  * Requerimientos
 
 ## Enlaces
   * [Guía de Calendario](https://github.com/Solify-IT/docs/wiki/G1-Uso-de-Calendario-de-Solify)
