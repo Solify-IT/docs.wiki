@@ -61,6 +61,9 @@ persona.
 ## Nuestra Forma de Trabajo
 En Solify aprovechamos todo lo mejor de la gente, de nuestros procesos y de la tecnología para llevar a cabo nuestros proyectos. Cuando iniciamos un proyecto nuevo, hacemos uso de uno de los ciclos de vida mencionados en [G17 Ciclo de Vida del Proyecto](https://github.com/Solify-IT/docs/wiki/G17-Ciclo-de-Vida-del-Proyecto).
 
+## Mapa de procesos
+![mapa de procesos](https://github.com/Solify-IT/docs/raw/master/mapa_de_procesos.jpeg)
+
 ## Nuestras Herramientas de Trabajo
 En Solify, hacemos uso de las siguientes herramientas para el desarrollo de los proyectos:
 
