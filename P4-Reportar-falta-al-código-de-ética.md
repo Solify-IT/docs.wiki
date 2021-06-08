@@ -1,5 +1,3 @@
-
-
 ## Objetivos
 
   * Dar a conocer al comité de ética una falta al código
@@ -27,22 +25,30 @@
   </thead>
   <tbody>
     <tr>
-      <td>Redactar la denuncia</td>
-      <td>Escribir la denuncia. Debe incluir a los involucrados y el dilema ético.</td>
-      <td rowspan=4>Miembro</td>
-      <td rowspan=4>RSKM</td>
+      <td rowspan=2>Generar Reporte</td>
+      <td>Identificar el problema e involucrados.</td>
+      <td>Resopnsable del reporte</td>
+      <td>RSKM 2.1</td>
     </tr>
     <tr>
-      <td rowspan=3>Denunciar</td>
-      <td>Instalar AnonymityBot en Slack.</td>
+      <td>Escribir la problemática; debe ser puntual y lo más específica posible.</td>
+      <td>Resopnsable del reporte</td>
+      <td>RSKM 2.2</td>
+    </tr>
+    <tr>
+      <td rowspan=3>Crear denuncia</td>>
+      <td>En Slack, en el canal #solify-denuncias se debe postear el reporte. Se puede hacer de manera anónima. </td>
+      <td>Resopnsable del reporte</td>
+      <td rowspan=2>RSKM 3.1</td>
       </tr>
     <tr>
-      <td>En tu propio chat o en la pestaña de mensajes de esta aplicación se debe de escribir el comando:
-/anon #solify-denuncias [mensaje]
-</td>
+      <td>Firmar o no la denuncia. El reporte puede ir o no firmado. En caso de estar firmado, el comité se comunicará lo antes posible para confirmar de recibido. De otra forma, se recibirá la denuncia anónima y se trabajará como tal. No se enviará mensaje de confirmación. </td>
+      <td>Resopnsable del reporte</td>
     </tr>
        <tr>
-      <td>Firmar o no la denuncia. El reporte puede ir o no firmado. En caso de estar firmado, el comité se comunicará lo antes posible para confirmar de recibido. De otra forma, se recibirá la denuncia anónima y se trabajará como tal. No se enviará mensaje de confirmación.</td>
+      <td>Asistir al comité de ética en la manera que sea solicitada. El comité de ética puede pedir ayuda, más opiniones o incluso testimonios para llevar a cabo el seguimiento de la problemática. </td>
+      <td>Resopnsable del reporte</td>
+      <td>RSKM 3.2</td>
     </tr>
   </tbody>
 </table>
