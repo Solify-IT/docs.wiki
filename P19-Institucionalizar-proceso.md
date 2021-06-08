@@ -31,7 +31,7 @@
       <td>OPD SP1.1</td>
     </tr>
     <tr>
-      <td>Verifica que cumpla con el Check List para evaluar procesos y la plantilla publicada en la wiki. </td>
+      <td>Verifica que cumpla con el <a href="https://github.com/Solify-IT/docs/wiki/CL1---Revisi%C3%B3n-de-procesos"> CL1 Revisión de procesos y <a href="https://github.com/Solify-IT/docs/wiki/PL0---Plantilla-para-procesos"> PL0 Plantilla para procesos. </td>
       <td>Autor</td>
       <td> OPD SP1.1, VER SP1.3</td>
     </tr>
