@@ -75,6 +75,7 @@
 * [G24 Identificación de de recursos y habilidades para el proyecto](https://github.com/Solify-IT/docs/wiki/G24-Identificaci%C3%B3n-de-recursos-y-habilidades-para-el-proyecto)
 * [G25 Atender retroalimentación](https://github.com/Solify-IT/docs/wiki/G25-Atender-retroalimentaci%C3%B3n)
 * [G26 Estimar costo y tiempo de tareas e historias de usuario](https://github.com/Solify-IT/docs/wiki/G26-Estimar-costo-y-tiempo-de-tareas-e-historias-de-usuario)
+* [G27 Guía para Identificar Inconsistencias](https://github.com/Solify-IT/docs/wiki/G27-Gu%C3%ADa-para-la-Identificaci%C3%B3n-de-Inconsistencias)
 
 
 ## Checklists
