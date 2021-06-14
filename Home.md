@@ -1,4 +1,4 @@
-¡Bienvenido al Wiki del departamento Solify!
+¡Bienvenido a la Wiki del departamento Solify!
 
 En este sitio podrás encontrar documentación importante acerca de nuestras políticas, procesos, guías y plantillas.
 
