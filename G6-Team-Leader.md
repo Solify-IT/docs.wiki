@@ -38,6 +38,10 @@ Un *Team Leader* es aquel que crea y mantiene las condiciones que permiten al eq
 
 El team leader debe mantener un canal de comunicación abierto con el departamento. Debe constantemente mantener informados al PM y al otro equipo de lo que se ha hecho y está haciendo el equipo. Desde el estado de los integrantes del equipo hasta el estado del proyecto. Al comunicarse con el otro equipo se pueden sacar ideas para implementar en el propio equipo, además de sugerir y compartir la ya implementadas en el propio. Se debe tomar en cuenta que no todo lo que funciona en un equipo puede funcionar en otro pero no se pierde nada intentando.
 
+## Mejora Continua
+
+Recuerda que el desempeño del equipo se basa en la mejora continua, siempre hay que estar buscando cómo mejorar lo que ya estamos haciendo, es necesario entender porque no funciona, y medir la propuesta con métricas ya que de esta manera es la única con la que podemos decir que si fue una mejora lo que propusimos. 
+
 ## Objetivos
 
 Al comenzar el rol es una buena práctica el establecer los objetivos que tiene la persona dentro de ese rol, que le gustaría ver que al finalizar el rol. Nuevos objetivos se pueden crear a lo largo del tiempo y se pueden ir cumpliendo a lo largo del tiempo del rol.
